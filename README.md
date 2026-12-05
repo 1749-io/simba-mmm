@@ -2,14 +2,14 @@
 
 <a id="simply-bayesian-ai"></a>
 
-# Bayesian measurement and planning
+# Simba documentation
 
 [![Website](https://img.shields.io/badge/Website-getsimba.ai-blue)](https://getsimba.ai)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)](#license)
 [![Built With](https://img.shields.io/badge/Built%20on-PyMC-orange)](https://www.pymc.io/)
 [![Security](https://img.shields.io/badge/Security-Cyber%20Essentials%20Certified-green)](#security--compliance)
 
-**Measure media effectiveness, optimize budgets, and forecast marketing ROI with Bayesian marketing mix modeling in the platform.** You can build and review models without writing code.
+**Measure media effectiveness, optimize budgets, and forecast marketing ROI with Bayesian marketing mix modeling in Simba.** You can build and review models without writing code.
 
 Built on the open-source [PyMC](https://www.pymc.io/) framework, the platform combines the rigor of Bayesian statistics with an intuitive no-code interface — giving marketing teams enterprise-grade marketing mix modeling without writing a single line of code.
 
@@ -98,7 +98,7 @@ Learn more: [Bayesian Modeling Explained](docs/core-concepts/bayesian-modeling.m
 ## Documentation
 
 ### Getting Started
-- [What is the platform?](docs/getting-started/what-is-simba.md) — Product overview and positioning
+- [What is Simba?](docs/getting-started/what-is-simba.md) — Product overview and positioning
 - [Quick Start Guide](docs/getting-started/quick-start-guide.md) — Build your first marketing mix model in 15 minutes
 - [Account Setup](docs/getting-started/account-setup.md) — Registration, plans, and project configuration
 - [Platform Overview](docs/getting-started/platform-overview.md) — UI walkthrough and navigation
