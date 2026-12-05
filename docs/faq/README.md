@@ -93,7 +93,7 @@ PyMC-Marketing is the leading open-source library for Bayesian marketing analyti
 
 ### How does the Data Validator work?
 
-After uploading a CSV, choose **Start Validator Agent** and choose a validation AI model to request a data review. The agent reports issues and suggestions for you to inspect before modelling. Uploading alone does not start the agent, and its findings do not certify that the data is suitable for causal inference.
+After uploading a CSV, choose **Start Validator Agent** and choose a validation AI model to request a data review. The agent reports issues and suggestions for you to inspect before modeling. Uploading alone does not start the agent, and its findings do not certify that the data is suitable for causal inference.
 
 → [Data Validator Guide](../platform-guide/data-auditor.md)
 
@@ -141,7 +141,7 @@ Yes — a 28-day free trial with full platform access, 10 saved models, 10 optim
 
 ### Can I cancel anytime?
 
-Yes. All plans can be cancelled at any time with no cancellation fees.
+Yes. All plans can be canceled at any time with no cancellation fees.
 
 ## Support
 

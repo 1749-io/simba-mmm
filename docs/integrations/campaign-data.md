@@ -1,6 +1,6 @@
 # Campaign data
 
-Simba models at channel level. **Campaign data** brings the campaigns and ad sets behind each channel into Simba for campaign-level reports and [campaign incrementality](./campaign-incrementality.md). It includes spend, impressions, clicks and the conversions and value reported by each ad platform, one row per campaign per day. The data arrives through an existing pipeline, and you choose which model channel each campaign counts towards.
+Simba models at channel level. **Campaign data** brings the campaigns and ad sets behind each channel into Simba for campaign-level reports and [campaign incrementality](./campaign-incrementality.md). It includes spend, impressions, clicks and the conversions and value reported by each ad platform, one row per campaign per day. The data arrives through an existing pipeline, and you choose which model channel each campaign counts toward.
 
 ## The shape
 
@@ -24,7 +24,7 @@ Column names are matched without regard to case, spaces or dashes. Unknown colum
 
 ## Where it comes from
 
-**From your warehouse.** The dbt project in the integration guide builds `campaign_daily_facts` in exactly this shape from Fivetran's Google Ads, Meta and TikTok tables, keeping ids, names, conversions and value, and labelling Google Ads campaigns by their type (search, video, Performance Max, display) instead of counting them all as search. Point a pipeline's warehouse source at that table.
+**From your warehouse.** The dbt project in the integration guide builds `campaign_daily_facts` in exactly this shape from Fivetran's Google Ads, Meta and TikTok tables, keeping ids, names, conversions and value, and labeling Google Ads campaigns by their type (search, video, Performance Max, display) instead of counting them all as search. Point a pipeline's warehouse source at that table.
 
 **From a file.** Upload a CSV in this shape as a pipeline source. The Google Ads, Meta and TikTok exports need a little renaming; the required four columns are all a pipeline needs.
 
@@ -38,10 +38,10 @@ A scheduled pipeline keeps the facts fresh with no extra set-up — see [Refresh
 
 ## Map campaigns to channels
 
-Open a saved MMM model and its **Campaigns** tab. Every campaign is listed with its spend in the window, the ad platform's label, and a **Model channel** selector. Choose the channel each campaign counts towards and press **Save map**.
+Open a saved MMM model and its **Campaigns** tab. Every campaign is listed with its spend in the window, the ad platform's label, and a **Model channel** selector. Choose the channel each campaign counts toward and press **Save map**.
 
-- **Declared, never inferred.** A campaign no row covers is *unmapped*: it stays listed with its spend and is not counted towards any channel. A suggestion drawn from the ad platform's label and the campaign's name may be offered; it counts for nothing until you choose it.
-- **One channel per campaign per date.** Map rows can also match campaigns by a name pattern (`YouTube*`) and can carry dates, so a campaign that moved between channels is mapped for each period. A row for an exact campaign id beats any pattern. A map that would count one campaign towards two channels on the same dates is refused, and nothing is saved.
+- **Declared, never inferred.** A campaign no row covers is *unmapped*: it stays listed with its spend and is not counted toward any channel. A suggestion drawn from the ad platform's label and the campaign's name may be offered; it counts for nothing until you choose it.
+- **One channel per campaign per date.** Map rows can also match campaigns by a name pattern (`YouTube*`) and can carry dates, so a campaign that moved between channels is mapped for each period. A row for an exact campaign id beats any pattern. A map that would count one campaign toward two channels on the same dates is refused, and nothing is saved.
 - **Drift is a warning.** The tab compares the spend of the campaigns mapped to each channel with the model's own spend for that channel over the dates both have. A gap beyond the warning threshold (5% unless you change it) is shown, and the map still saves. The usual causes are a campaign that belongs elsewhere, or model data that stops before the campaigns do.
 
 The map belongs to the model, so a refit or a second model has its own.

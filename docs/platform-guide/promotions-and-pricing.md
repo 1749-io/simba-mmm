@@ -30,7 +30,7 @@ POST /api/v1/models
 }
 ```
 
-With `LOG` on the price, `auto` resolves it to `absent`, because the transformed column is already centred on its mean (see the reference rule below). In the dashboard, controls are chosen in the model creation wizard and their priors are edited in the Prior Builder; see [Model configuration](./model-configuration.md).
+With `LOG` on the price, `auto` resolves it to `absent`, because the transformed column is already centered on its mean (see the reference rule below). In the dashboard, controls are chosen in the model creation wizard and their priors are edited in the Prior Builder; see [Model configuration](./model-configuration.md).
 
 ## Choose a transform for each control
 
@@ -82,7 +82,7 @@ On a multiplicative model (`link="log"`), every contribution answers "what would
 | `lowest` / `highest` | the control at its lowest / highest observed level | you want a deliberate scenario framing |
 | `auto` | detected at fit time | you want the rule below applied per control |
 
-The `auto` rule measures how far zero sits from the observed range of the transformed column the model fitted: the smallest absolute value divided by the range. Below 0.5 it resolves to `absent`, otherwise to `average`. A constant non-zero column resolves to `average`. A `LOG` control is already centred on its mean, so it resolves to `absent`; do not set `average` on top of it, which would centre it twice.
+The `auto` rule measures how far zero sits from the observed range of the transformed column the model fitted: the smallest absolute value divided by the range. Below 0.5 it resolves to `absent`, otherwise to `average`. A constant non-zero column resolves to `average`. A `LOG` control is already centered on its mean, so it resolves to `absent`; do not set `average` on top of it, which would center it twice.
 
 How the mapping is read:
 - Omit `control_reference` and every control stays at `absent`.
@@ -118,7 +118,7 @@ Under `aumann_shapley` (the dashboard default for a multiplicative model), `shap
 
 - **A control cannot be named** `Base`, `Model`, `Overlap`, `Seasonality`, `Event Effect`, `Fit Actual`, `Actual` or `Date` (exact, case-sensitive). The fit is refused before sampling; a lowercase variant is accepted.
 - **The reference level is fixed at fit time.** Changing it, like changing the convention, needs a refit. Scenario runs reuse the fit-time reference; `average`, `lowest` and `highest` mean training-window levels, never levels from the scenario data.
-- **A centred series that crosses zero auto-detects `absent`.** Name it explicitly if you want `average`.
+- **A centered series that crosses zero auto-detects `absent`.** Name it explicitly if you want `average`.
 - **`proportional_normalized` can refuse a fit** whose per-period share denominator changes sign or cancels. The error names the remedy: set `control_reference` (for example `{"_default": "auto"}`) or refit under `removal_lift`, `shapley` or `aumann_shapley`, which have no share denominator.
 - **Refitting can restate history.** Quote the model you read from.
 

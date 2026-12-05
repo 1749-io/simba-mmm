@@ -198,7 +198,7 @@ For any parameter, you can modify the distribution type and its parameters direc
 
 ### Step 4: Validate Visually
 
-Before fitting the model, review the prior summary. The prior preview shows a live visualisation of each distribution that updates as you change values, so you can see the shape and range at a glance. Look for:
+Before fitting the model, review the prior summary. The prior preview shows a live visualization of each distribution that updates as you change values, so you can see the shape and range at a glance. Look for:
 
 - Priors that are unexpectedly wide or narrow
 - Channels where the distribution type may not match the expected behavior

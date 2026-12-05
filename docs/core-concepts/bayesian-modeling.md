@@ -86,7 +86,7 @@ Frequentist analysis encourages a binary "significant or not" framing that is po
 
 ## How Simba Uses PyMC for Bayesian Computation
 
-Simba’s modelling engine uses **PyMC**, an open-source probabilistic programming library. It shares statistical foundations with [PyMC-Marketing](../../resources/pymc-marketing.md), which provides components for saturation, adstock and time-varying effects.
+Simba’s modeling engine uses **PyMC**, an open-source probabilistic programming library. It shares statistical foundations with [PyMC-Marketing](../../resources/pymc-marketing.md), which provides components for saturation, adstock and time-varying effects.
 
 Under the hood, PyMC uses advanced sampling algorithms --- specifically **Markov Chain Monte Carlo (MCMC)** methods (algorithms that draw thousands of random samples to map out the posterior distribution) --- to explore the posterior distribution. The core sampler is the **No-U-Turn Sampler (NUTS)** (an efficient MCMC algorithm that automatically tunes its step size), a state-of-the-art variant of Hamiltonian Monte Carlo that efficiently handles high-dimensional parameter spaces.
 

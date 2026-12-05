@@ -48,11 +48,11 @@ Set the core optimization parameters.
 
 The gamma parameter controls how the optimizer balances return against uncertainty:
 
-| Gamma Range | Behaviour | When to Use |
+| Gamma Range | Behavior | When to Use |
 |---|---|---|
 | **0.0 --- 0.2** (Risk-Seeking) | Concentrates budget on highest-performing channels regardless of uncertainty | When you trust the model estimates and want maximum expected return |
 | **0.3 --- 0.7** (Balanced) | Moderate diversification. Balances expected return with stability | Default for most use cases. Good starting point |
-| **0.8 --- 1.0** (Risk-Averse) | Spreads budget to minimize variance. Prioritises reliable channels | When posterior uncertainty is high or you want conservative allocation |
+| **0.8 --- 1.0** (Risk-Averse) | Spreads budget to minimize variance. Prioritizes reliable channels | When posterior uncertainty is high or you want conservative allocation |
 
 The optimizer maximizes: **E[response] --- gamma x STD[response]** across all posterior samples from your [Bayesian model](../core-concepts/bayesian-modeling.md). This is a mean-variance objective function inspired by [Modern Portfolio Theory](../core-concepts/budget-optimization.md#the-theory-behind-gamma).
 
@@ -96,7 +96,7 @@ Set minimum and maximum spend bounds for each channel as percentages of total bu
 |---|---------|-------------|
 | 1 | **Preset buttons** | Quick-apply Conservative (10 --- 20%), Balanced (5 --- 30%), or Aggressive (0 --- 50%) bounds |
 | 2 | **Channel sliders** | Set minimum and maximum % of total budget per channel |
-| 3 | **Halo channels** | Automatically excluded (0 --- 0% bounds) since they represent brand awareness spillover, not directly optimisable spend. See [Halo Effects](../core-concepts/halo-effects.md) |
+| 3 | **Halo channels** | Automatically excluded (0 --- 0% bounds) since they represent brand awareness spillover, not directly optimizable spend. See [Halo Effects](../core-concepts/halo-effects.md) |
 | 4 | **Validation summary** | Real-time check that constraints are feasible: minimums total, maximums total, and flexibility range |
 
 **Constraint presets:**
@@ -116,7 +116,7 @@ Set minimum and maximum spend bounds for each channel as percentages of total bu
 
 ### Step 4: Laydown Strategy (Multi-Period Only)
 
-Choose how budget is distributed across the planning periods. This step is **skipped** when optimising a single period.
+Choose how budget is distributed across the planning periods. This step is **skipped** when optimizing a single period.
 
 ![Step 4: Laydown Strategy](./images/opt-step4-laydown.png)
 
@@ -162,7 +162,7 @@ Multipliers can vary by period to account for seasonal pricing or expected conve
 
 ### Step 6: Review & Run
 
-Review all configuration settings and launch the optimisation.
+Review all configuration settings and launch the optimization.
 
 ![Step 6: Review & Run](./images/opt-step6-review.png)
 
@@ -184,7 +184,7 @@ It accounts for:
 
 - **Diminishing returns:** Each additional dollar spent on a channel produces less incremental revenue as the channel approaches [saturation](../core-concepts/saturation-curves.md). The optimizer spreads budget across channels to capture the most efficient marginal returns.
 - **Carryover effects:** [Adstock](../core-concepts/adstock-effects.md) decay curves mean that spend in one period continues generating response in subsequent periods. When **Warm Start** is enabled, the optimizer accounts for historical spend bleeding into the planning window.
-- **Uncertainty:** The [gamma parameter](../core-concepts/budget-optimization.md#risk-aversion-gamma) controls how much the optimizer penalises channels with wide [posterior distributions](../core-concepts/bayesian-modeling.md) (high uncertainty in their response estimates).
+- **Uncertainty:** The [gamma parameter](../core-concepts/budget-optimization.md#risk-aversion-gamma) controls how much the optimizer penalizes channels with wide [posterior distributions](../core-concepts/bayesian-modeling.md) (high uncertainty in their response estimates).
 - **Constraints:** Per-channel percentage bounds, total budget constraint, and laydown weights are all enforced simultaneously.
 
 For a deeper explanation of the mathematics behind this --- marginal response curves, the efficient frontier, and the mean-variance framework --- see [Optimization (Core Concepts)](../core-concepts/budget-optimization.md).
@@ -226,7 +226,7 @@ Compare **Spend Share** with **Response Share** to identify efficiency:
 
 Below the table, a **metric toggle** (Response / Revenue) switches the weekly stacking chart view:
 - **Weekly Spend** bars show how each channel's budget is distributed across planning periods.
-- **Weekly Response** bars show the expected response per period, including **[adstock](../core-concepts/adstock-effects.md) carryover tail** periods beyond the planning window (labeled Tail 1, Tail 2, etc.). This visualises how the effects of spend persist after the campaign ends.
+- **Weekly Response** bars show the expected response per period, including **[adstock](../core-concepts/adstock-effects.md) carryover tail** periods beyond the planning window (labeled Tail 1, Tail 2, etc.). This visualizes how the effects of spend persist after the campaign ends.
 
 ---
 
@@ -243,12 +243,12 @@ Optimization results are recommendations, not automatic actions:
 
 ## Portfolio Optimization
 
-When optimising at the portfolio level, the optimizer accounts for cross-brand effects:
+When optimizing at the portfolio level, the optimizer accounts for cross-brand effects:
 
 - **[Halo channels](../core-concepts/halo-effects.md)** generate lift not just for their primary brand but for other brands in the portfolio. The optimizer gives them credit for **total portfolio impact**.
-- **[Trademark channels](../core-concepts/halo-effects.md)** (masterbrand, portfolio, corporate) are optimised against total revenue across all brands, not attributed to any single brand.
+- **[Trademark channels](../core-concepts/halo-effects.md)** (masterbrand, portfolio, corporate) are optimized against total revenue across all brands, not attributed to any single brand.
 
-The optimizer solves for the allocation that maximises **total portfolio revenue**, including direct channel effects, halo spillover, and trademark-level impact.
+The optimizer solves for the allocation that maximizes **total portfolio revenue**, including direct channel effects, halo spillover, and trademark-level impact.
 
 See [Halo and Trademark Channels](./halo-trademark-channels.md) and [Portfolio Analysis](./portfolio-analysis.md) for configuration details.
 
@@ -269,7 +269,7 @@ See [Halo and Trademark Channels](./halo-trademark-channels.md) and [Portfolio A
 ## Next Steps
 
 **Platform guides:**
-- [Scenario Planning](./scenario-planning.md) --- Test budget scenarios before optimising
+- [Scenario Planning](./scenario-planning.md) --- Test budget scenarios before optimizing
 - [Model Configuration](./model-configuration.md) --- Adjust the underlying model parameters
 - [Incremental Measurement](./measurement.md) --- The attribution results that drive optimization
 - [Portfolio Analysis](./portfolio-analysis.md) --- Cross-brand optimization

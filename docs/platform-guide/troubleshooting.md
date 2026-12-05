@@ -75,7 +75,7 @@ This page covers the most common issues users encounter in the platform, organiz
 | Symptom | Likely Cause | Fix |
 |---------|-------------|-----|
 | Can't log in | Wrong credentials or SSO not configured | Try password reset. For SSO, contact your admin to ensure your email domain is configured. See [Account Setup](../getting-started/account-setup.md). |
-| Features are greyed out / locked | Plan limitations | VAR is enabled on Trial, Pro and Scale, but not Analyst. Portfolio availability and limits also depend on your plan. Check [Pricing](../pricing/README.md) and your account usage for the applicable limits. |
+| Features are grayed out / locked | Plan limitations | VAR is enabled on Trial, Pro and Scale, but not Analyst. Portfolio availability and limits also depend on your plan. Check [Pricing](../pricing/README.md) and your account usage for the applicable limits. |
 | Model disappeared | Accidental deletion or plan expiry | Check the Model Warehouse archive. If your trial expired, models are preserved in read-only mode — upgrade to regain editing access. |
 
 ---

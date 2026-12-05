@@ -179,7 +179,7 @@ How different teams and industries use Simba.
           ROAS, 94% HDI)     portfolio-level)        carryover-aware)
 ```
 
-**Check the uncertainty supplied with each output.** Supported results include intervals with their definition and availability stated. Optimisation and forecasting use retained posterior draws; the number depends on the fitted model and sampling configuration.
+**Check the uncertainty supplied with each output.** Supported results include intervals with their definition and availability stated. Optimization and forecasting use retained posterior draws; the number depends on the fitted model and sampling configuration.
 
 ---
 

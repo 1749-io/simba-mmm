@@ -19,7 +19,7 @@ PyMC-Marketing is built on top of [PyMC](https://www.pymc.io/), one of the most 
 
 ## How Simba and PyMC-Marketing relate
 
-The team behind PyMC-Marketing built Simba on **PyMC**. Simba runs its own PyMC modelling engine. The two share the same statistical foundations and conventions (adstock, saturation, lift tests as likelihood observations), and the tutorial notebooks in this repository use PyMC-Marketing to teach them. Think of it this way:
+The team behind PyMC-Marketing built Simba on **PyMC**. Simba runs its own PyMC modeling engine. The two share the same statistical foundations and conventions (adstock, saturation, lift tests as likelihood observations), and the tutorial notebooks in this repository use PyMC-Marketing to teach them. Think of it this way:
 
 | Layer | What It Is |
 |-------|-----------|

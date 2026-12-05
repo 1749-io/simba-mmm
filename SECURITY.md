@@ -15,7 +15,7 @@ Email **info@1749.io** with:
 
 ### Response Timeline
 
-- **Acknowledgement**: Within 48 hours of receiving your report
+- **Acknowledgment**: Within 48 hours of receiving your report
 - **Initial assessment**: Within 5 business days
 - **Resolution**: Depending on severity, typically within 30 days
 
@@ -23,7 +23,7 @@ Email **info@1749.io** with:
 
 - We will acknowledge your report and keep you informed of our progress
 - We will not take legal action against researchers who report vulnerabilities responsibly
-- We will credit you in our security acknowledgements (unless you prefer to remain anonymous)
+- We will credit you in our security acknowledgments (unless you prefer to remain anonymous)
 
 ## Security Overview
 
