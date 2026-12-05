@@ -8,7 +8,7 @@ The principle is simple: **garbage in, garbage out**. If your data contains erro
 
 ## How the Data Validator Works
 
-The Data Validator is not automatic. After uploading your data in the Warehouse configuration screen, click **Start Validator Agent** to run it. You can choose between Haiku (faster) or Sonnet (more thorough) as the AI model powering the analysis. Validation typically takes 3 to 10 minutes depending on dataset size.
+The Data Validator is not automatic. After uploading your data in the Warehouse configuration screen, click **Run Data Validator** to run 8 deterministic check modules (34 checks) in seconds.
 
 ## What It Checks
 
@@ -129,7 +129,7 @@ When category-level insights are available, the modal also shows summary finding
 
 ## Re-Running the Validator
 
-You can re-run the Data Validator at any time after making changes to your uploaded data by clicking **Start Validator Agent** again. Validation results are displayed in the modal during your session and are not stored permanently.
+You can re-run the Data Validator at any time after making changes to your uploaded data by clicking **Run Data Validator** again. Validation results are displayed in the modal during your session and are not stored permanently.
 
 → **Next**: [Supported Channels](supported-channels.md) | [Data Requirements](data-requirements.md)
 

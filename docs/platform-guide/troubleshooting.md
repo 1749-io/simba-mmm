@@ -33,7 +33,7 @@ This page covers the most common issues users encounter in the platform, organiz
 | Model fitting takes very long (>2 hours) | Too many channels, daily data, or TVP priors | Reduce the number of channels (combine small ones), switch from daily to weekly data, or switch TVP priors back to static priors. TVP adds significant computation. |
 | Model fails / does not converge | Prior-data conflict, extreme outliers, or insufficient data | Check the error message. Common causes: (1) priors too tight — loosen sigma values, (2) extreme outliers distorting the likelihood — remove or cap them, (3) too few data points for the number of parameters. See [Priors and Distributions](../core-concepts/priors-and-distributions.md). |
 | Low effective sample size (ESS) warnings | Posterior is difficult to sample | Try increasing the number of MCMC samples (if available in advanced settings), or simplify the model (fewer channels, fewer TVP parameters). This is a sign the model is complex relative to the data. |
-| R-hat warnings (>1.05) | Chains have not converged | The model needs more samples or simpler specification. Try: (1) loosening very tight priors, (2) removing highly correlated channels, (3) ensuring data has enough variation. Re-fit after changes. |
+| R-hat warnings (> 1.05 warning, > 1.2 failure screen) | Chains have not converged | Values below 1.05 are ideal, and Simba flags models above 1.2 as non-converged. Try: (1) loosening very tight priors, (2) removing highly correlated channels, (3) ensuring data has enough variation, or (4) increasing draws/tune. Re-fit after changes. |
 
 ---
 
@@ -66,7 +66,7 @@ This page covers the most common issues users encounter in the platform, organiz
 |---------|-------------|-----|
 | Scenario shows no revenue change | The modified channel has a flat [saturation curve](../core-concepts/saturation-curves.md) at current spend | Check the channel's response curve — if it's already in the flat region, adding more spend won't help. Try reducing spend instead to see the downside. |
 | Scenario revenue drops when adding spend | Reallocation from a more effective channel, or [adstock](../core-concepts/adstock-effects.md) timing effects | If you increased one channel by reducing another, the net effect depends on which channel has higher marginal returns. Check the marginal ROAS comparison. |
-| Can't create a new scenario | Scenario limit reached on Trial plan | The Trial plan includes 10 scenario runs. Upgrade to Enterprise or Managed for unlimited scenarios. See [Pricing](../pricing/README.md). |
+| Can't create a new scenario | Scenario limit reached on Trial plan | The Trial plan includes 10 scenario runs per 30 days. Upgrade to Platform, Platform + AI Agent MCP, or Custom Models for full access. See [Pricing](../pricing/README.md). |
 
 ---
 
@@ -85,6 +85,6 @@ This page covers the most common issues users encounter in the platform, organiz
 If your issue isn't covered above:
 
 1. **Check the [FAQ](../faq/README.md)** for general questions
-2. **Open a GitHub issue** at [github.com/nialloulton/simba-mmm/issues](https://github.com/nialloulton/simba-mmm/issues) for documentation gaps
+2. **Open a GitHub issue** at [github.com/1749-io/simba-mmm/issues](https://github.com/1749-io/simba-mmm/issues) for documentation gaps
 3. **Email support** at [info@1749.io](mailto:info@1749.io) for platform issues
-4. **Book a call** at [calendly.com/simba-onboarding](https://calendly.com/simba-onboarding) for hands-on help
+4. **Book a call** at [calendly.com/niall-oulton](https://calendly.com/niall-oulton) for hands-on help

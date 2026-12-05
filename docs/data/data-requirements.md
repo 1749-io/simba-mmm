@@ -182,25 +182,23 @@ The model learns a channel's effect by observing what happens when spend changes
 
 ## What the platform’s Data Validator Checks
 
-After upload, the platform’s **Data Validator** automatically assesses your data across 10 categories:
+After upload, click **Run Data Validator** to run 8 deterministic check modules (34 checks) in seconds (validation is triggered on demand, not automatically on upload):
 
 ![Data Validator categories](./images/data-validator-categories.png)
-*The Data Validator runs 10 automated checks covering everything from basic schema validation to advanced multicollinearity and leakage detection.*
+*The Data Validator runs 8 deterministic check modules (34 checks) covering structure, cadence, alignment, multipliers, controls, coverage, outliers, and collinearity.*
 
-| Category | What It Checks |
+| Module | What It Checks |
 |---|---|
-| **Schema** | Date column, KPI column, media/cost columns detected, naming conventions |
-| **Frequency** | Data cadence (daily/weekly/monthly), plan spreading patterns |
-| **Alignment** | Spend and exposure alignment, linked metric consistency |
-| **Multiplier** | Revenue construction logic, multiplier variable consistency |
-| **Controls** | Control variable detection, seasonality indicators |
+| **Structure** | Date column, KPI column, media/cost columns detected, blank cells, negative spend |
+| **Frequency** | Data cadence (daily/weekly/monthly), date gaps, plan spreading patterns |
+| **Alignment** | Spend and exposure alignment, linked metric consistency, sparse channels |
+| **Multiplier** | Revenue construction logic, multiplier variable consistency, zero/negative checks |
+| **Controls** | Control variable quality, price jumps, distribution bounds |
 | **Coverage** | Sample size adequacy, media channel active periods, hierarchy coverage |
-| **Outlier** | IQR-based spike detection, structural breaks |
-| **Multicollinearity** | Correlation matrix analysis, VIF (Variance Inflation Factor) estimation |
-| **Leakage** | Future information leakage detection |
-| **Documentation** | Metadata completeness and column documentation |
+| **Outliers** | IQR-based spike detection, structural breaks |
+| **Collinearity** | Correlation matrix analysis, VIF (Variance Inflation Factor), duplicate columns |
 
-The Data Validator produces a health score and actionable recommendations for each category, helping you identify and fix data issues before model fitting.
+The Data Validator produces ranked findings and actionable recommendations, helping you identify and fix data issues before model fitting.
 
 ---
 

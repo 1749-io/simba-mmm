@@ -52,4 +52,4 @@ All contributors are expected to follow our [Code of Conduct](CODE_OF_CONDUCT.md
 
 ## Questions?
 
-Reach out to us via [GitHub Issues](https://github.com/nialloulton/simba-mmm/issues) or email info@1749.io.
+Reach out to us via [GitHub Issues](https://github.com/1749-io/simba-mmm/issues) or email info@1749.io.

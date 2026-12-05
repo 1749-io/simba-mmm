@@ -1,80 +1,84 @@
 # Pricing & Plans
 
-The platform offers flexible plans designed to match your organization's needs.
+Simba offers transparent monthly plans designed to match your organization's measurement and AI workflow needs. All prices are in USD.
 
 ---
 
 ## Current Plans
 
-### Enterprise
+### Platform ($2,000 / month)
 
-**For organizations that need the full platform with dedicated support.**
+**Full self-serve Simba platform access for marketing science and analytics teams.**
 
-- Full platform access --- data validation, model fitting, optimization, scenario planning, VAR modeling
-- Multi-project support for managing separate brands or markets
-- Team collaboration
-- Dedicated onboarding and success management
-- Custom SLAs and support terms
+- Includes **1 user** ($250 / month per additional user)
+- Full Bayesian MMM and Bayesian VAR modeling
+- Deterministic Data Validator (8 check modules, 34 checks) and Data Pipelines
+- Active Model analytics, Budget Optimizer (Revenue and Profit), Scenario Planner, and Portfolios
+- Experiment Priorities, Test Design, and Campaigns
+- Multi-project support and team collaboration
+
+> [Start free](https://demo.simba-mmm.com/users/signup) · [Book a call](https://calendly.com/niall-oulton)
+
+### Platform + AI Agent MCP ($2,500 / month)
+
+**Everything in Platform, plus native AI assistant integration via the Simba MCP Server.**
+
+- Includes **1 user** ($250 / month per additional user)
+- Everything included in the Platform plan
+- Simba MCP Server access for Claude, ChatGPT, Cursor, and other MCP-compatible assistants
+- Scoped API keys and OAuth connected apps
+- Guided Studies, reproducible recipe revisions, and evaluation workflows
 
 > [Start free](https://demo.simba-mmm.com/users/signup) · [Book a call](https://calendly.com/niall-oulton)
 
-### Managed
+### Custom Models & Enterprise
 
-**For teams that want hands-off, expert-driven marketing mix modeling.**
+**For organizations that want bespoke Bayesian model development or custom deployment and support.**
 
-- The platform’s team of **PhD statisticians** builds, validates, and maintains your models
-- Full platform access plus expert model configuration and interpretation
-- Regular reporting cadence tailored to your business
-- Strategic consultation on media optimization
-- Ideal for teams without in-house data science resources
+- Custom Bayesian model development and validation by our team of **PhD statisticians**
+- Full platform access plus strategic consultation and quarterly audits
+- Dedicated onboarding, custom integrations, and custom SLAs
 
-> [Start free](https://demo.simba-mmm.com/users/signup) · [Book a call](https://calendly.com/niall-oulton)
+> [Book a call](https://calendly.com/niall-oulton) · Email **info@1749.io**
 
 ---
 
 ## Free Trial
 
-Every new account starts with a **28-day free trial** with access to core platform features. No credit card and no approval step: sign up, confirm your email and sign in. A sample model fitted on synthetic data is waiting in your Default Project.
+Every new account starts with a **28-day free trial** with access to core platform features. No credit card is required: sign up, confirm your email, and wait for account approval. Once approved and signed in, a sample model fitted on synthetic data is waiting in your Default Project.
 
 Trial includes, per 30 days:
-- Up to **10 model fits**
+- Up to **10 model fits** (1 fit queued or running at a time)
 - Up to **10 optimization runs**
 - Up to **10 scenario plans**
-- **1 saved model** of your own; the sample model every account starts with does not count
-- Full access to Data Validator, model fitting, results, VAR modeling and the [MCP integration](../integrations/try-the-mcp.md)
+- **1 saved model** of your own (the sample model every account starts with does not count)
+- Full access to Data Validator, model fitting, results, VAR modeling, and the [MCP integration](../integrations/try-the-mcp.md)
 
 > [Start free](https://demo.simba-mmm.com/users/signup) · [Book a demo](https://calendly.com/niall-oulton)
 
 ---
 
-## Self-Service Tiers (Coming Soon)
-
-Self-service tiers for individual analysts and smaller teams are coming soon, offering different levels of access at various price points. Visit [getsimba.ai](https://getsimba.ai) for updates or contact **info@1749.io** to be notified when they launch.
-
----
-
 ## Plan Comparison
 
-| Feature | Enterprise | Managed |
-|---|---|---|
-| Full platform access (validation, modeling, optimization, scenarios) | Yes | Yes |
-| Multi-project support | Yes | Yes |
-| Team collaboration | Yes | Yes |
-| VAR modeling | Yes | Yes |
-| Portfolio analysis | Yes | Yes |
-| Model building | Self-service | Done for you by PhD statisticians |
-| Dedicated onboarding | Yes | Yes |
-| Strategic consultation | Optional | Included |
-| Custom SLAs | Yes | Yes |
+| Feature | Free Trial (28 days) | Platform ($2,000/mo) | Platform + AI Agent MCP ($2,500/mo) | Custom Models & Enterprise |
+|---|---|---|---|---|
+| Included users | 1 | 1 (+$250/mo extra user) | 1 (+$250/mo extra user) | Custom |
+| Bayesian MMM & VAR modeling | Yes (up to 10 fits) | Yes | Yes | Yes |
+| Data Validator & Data Pipelines | Yes | Yes | Yes | Yes |
+| Budget Optimizer & Scenario Planner | Yes (10 runs each) | Yes | Yes | Yes |
+| Portfolios & Experiments | View / Trial limits | Yes | Yes | Yes |
+| Simba MCP Server & API keys | Included in trial | Add-on | Included | Included |
+| Custom model building by PhD statisticians | No | No | No | Included |
+| Dedicated onboarding & custom SLAs | No | Optional | Optional | Included |
 
 ## What Happens After the Trial?
 
 When your 28-day trial ends:
 
-- **Your models are preserved.** All models, results, and scenarios remain in your account in read-only mode.
-- **You can still view results** but cannot fit new models, run optimizations, or create scenarios.
-- **Upgrade anytime** to restore full access. Your data and models carry over — nothing is lost.
-- For a data-deletion request or confirmation of the retention arrangements for your account, contact support.
+- **Your models are preserved.** All models, results, and scenarios remain in your account in read-only mode after the 3-day grace period.
+- **You can still view results** but cannot run new model fits, optimizations, scenarios, pipelines, validations, or assistant runs until you upgrade.
+- **Upgrade anytime** to restore full access. Your data and models carry over, and nothing is lost.
+- For a data-deletion request or confirmation of the retention arrangements for your account, contact **info@1749.io**.
 
 ---
 
@@ -82,11 +86,9 @@ When your 28-day trial ends:
 
 - No setup fees
 - Cancel anytime
-- 28-day free trial available — no credit card required
+- 28-day free trial available, with no credit card required
 
-**Want to estimate your return?** [Talk to us](https://getsimba.ai) and we will walk through it with your numbers.
-
-For specific pricing, visit [getsimba.ai](https://getsimba.ai) or contact our sales team at **info@1749.io**.
+For the latest plan details, visit [getsimba.ai/plans](https://getsimba.ai/plans/) or contact **info@1749.io**.
 
 > [Start free](https://demo.simba-mmm.com/users/signup) | [Book a call](https://calendly.com/niall-oulton)
 

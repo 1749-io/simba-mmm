@@ -1,25 +1,24 @@
-# Data Validator --- AI-Powered Data Quality Checks
+# Data Validator: Deterministic Data Quality Checks
 
-The Data Validator is an AI agent that inspects your CSV dataset against the requirements of a [Bayesian Marketing Mix Model](../core-concepts/bayesian-modeling.md). It catches problems that would otherwise surface as poor model fit or unreliable results --- issues like missing spend data for key weeks, multicollinearity between channels, plan spreading artifacts, or data leakage.
+The Data Validator runs 8 deterministic check modules (34 checks) in seconds against the requirements of a [Bayesian Marketing Mix Model](../core-concepts/bayesian-modeling.md). It catches problems that would otherwise surface as poor model fit or unreliable results, including missing spend data for key weeks, multicollinearity between channels, plan spreading artifacts, and control anomalies.
 
-> **Note**: The Data Validator is not automatic. You trigger it manually from the Model Warehouse by clicking **Start Validator Agent** after uploading your CSV file.
+> **Note**: The Data Validator is not automatic. You trigger it manually from the Model Warehouse by clicking **Run Data Validator** after uploading your CSV file.
 
 ---
 
 ## Triggering Validation
 
-Upload your CSV file (Excel is not supported), then click the **Start Validator Agent** button to open the model selection dialog.
+Upload your CSV file (Excel is not supported), then click **Run Data Validator** to run the check suite.
 
 ![Triggering the Data Validator](./images/dv-trigger.png)
 
 | # | Element | Description |
 |---|---------|-------------|
-| 1 | **Data Source Configuration header** | Step 1 of the model creation wizard --- upload your dataset here before any modeling |
+| 1 | **Data Source Configuration header** | Step 1 of the model creation wizard: upload your dataset here before any modeling |
 | 2 | **CSV upload area** | Drag-and-drop or click to browse. Accepts CSV files only (.csv). Excel (.xlsx) is not supported. For subsequent model creation, keep the file within the 10 MB model-upload limit |
-| 3 | **Start Validator Agent button** | Opens the model selection dialog below. Disabled until a file is uploaded. The **Use Demo File** button (left) loads a sample dataset for testing |
-| 4 | **Model selection dialog** | Choose between two AI models for validation: **Claude Haiku 4.5** (fast validation, 2-3 minutes, best for standard datasets) or **Claude Sonnet 4.5** (deep analysis, 4-6 minutes, best for complex datasets with multiple hierarchies or unusual patterns) |
+| 3 | **Run Data Validator button** | Starts the deterministic validation suite immediately. Disabled until a file is uploaded. The **Browse saved datasets** control also lets you pick an existing dataset |
 
-After clicking **Start Validation**, a progress modal shows live status updates. The full analysis typically takes 3-5 minutes.
+Validation runs in-process on the worker and typically finishes in seconds, displaying ranked findings grouped by priority (**Must fix**, **Worth checking**, and **For your information**).
 
 ---
 
@@ -46,24 +45,22 @@ When validation completes, a split-pane results modal displays all findings orga
 
 ---
 
-## The 10 Validation Categories
+## The 8 Deterministic Check Modules (34 Checks)
 
-The validator runs 10 specialized checks in parallel, each examining a different aspect of data quality for MMM.
+The validator runs 8 deterministic Python check modules (34 total checks), each examining a specific aspect of data quality for MMM.
 
-![10 validation categories](./images/dv-categories.png)
+![Data validation check modules](./images/dv-categories.png)
 
-| # | Category | What It Checks | Key Thresholds |
+| # | Check Module | What It Checks | Key Thresholds |
 |---|----------|---------------|----------------|
-| 1 | **Schema** | Date/KPI/media column detection, date parsing, duplicates, naming conventions, missing values, negative spend | Missing date or KPI = ERROR. Missing > 50% = ERROR, > 10% = WARNING |
-| 2 | **Frequency** | Cadence detection (daily/weekly/monthly), monthly plan spreading (even weekly splits from monthly budgets), zero-variance columns | Plan spreading (cv < 0.01 in 4-week windows) = WARNING |
-| 3 | **Spend/Exposure Alignment** | Spend ↔ exposure pairing, misalignment (spend > 0 but exposure = 0), Spearman correlation, sparse campaigns | Misaligned periods = WARNING, correlation r < 0.3 = WARNING, > 70% zeros = WARNING |
-| 4 | **Multiplier** | Revenue vs volume KPI detection, multiplier variance (CV), zero and negative values | CV > 0.5 = WARNING, zeros = ERROR, negatives = ERROR |
-| 5 | **Controls** | Price series (negatives, > 20% jumps), distribution range (0-1 or 0-100), promotion outliers | > 20% price jump = WARNING, negatives = ERROR, max > 5× p99 = WARNING |
-| 6 | **Coverage** | Sample size, media coverage percentage, hierarchy column detection | < 52 rows = ERROR, < 104 rows = WARNING, < 20% media coverage = WARNING |
-| 7 | **Outliers** | IQR-based spike detection (3× IQR bounds), structural breaks between data halves | > 5% outliers = ERROR, < 5% = WARNING, > 50% mean shift = WARNING |
-| 8 | **Multicollinearity** | Correlation matrix (> 0.9 pairs), VIF calculation, zero-variance channels | VIF > 10 = ERROR, VIF 5-10 = WARNING, r > 0.9 = WARNING, variance = 0 = ERROR |
-| 9 | **Leakage & Timing** | Same-period KPI-media correlation, duplicate columns | r > 0.95 same-period = WARNING, identical columns = ERROR |
-| 10 | **Documentation** | Data completeness audit (% rows with no missing values), column inventory by type, metadata trail | Always INFO --- audit trail for reproducibility |
+| 1 | **Structure** | Date/KPI/media column detection, date parsing, duplicates, missing values, negative spend, zero-variance columns | Missing date or KPI = ERROR; blank cells or negative spend flagged |
+| 2 | **Frequency** | Cadence detection (daily/weekly/monthly), date gaps, monthly plan spreading (even weekly splits from monthly budgets) | Plan spreading (CV < 0.01 in 4-week windows) = WARNING |
+| 3 | **Alignment** | Spend/exposure pairing, misalignment (spend > 0 while exposure = 0), Spearman correlation, sparse campaigns | Misaligned periods = WARNING; correlation r < 0.3 = WARNING; > 70% zeros = WARNING |
+| 4 | **Multiplier** | Revenue vs volume KPI detection, multiplier variance (CV), zero and negative values | CV > 0.5 = WARNING; zeros or negatives = ERROR |
+| 5 | **Controls** | Price series (negatives, > 20% jumps), distribution bounds, promotion spikes | > 20% price jump = WARNING; negatives = ERROR |
+| 6 | **Coverage** | Sample size, active media coverage percentage, hierarchy column coverage | < 52 rows = ERROR; < 104 rows = WARNING; < 20% media coverage = WARNING |
+| 7 | **Outliers** | IQR-based spike detection (3x IQR bounds), structural breaks between data halves | > 5% outliers = ERROR; > 50% mean shift = WARNING |
+| 8 | **Collinearity** | Correlation matrix (> 0.9 pairs), VIF calculation, identical/duplicate columns | VIF > 10 = ERROR; VIF 5-10 = WARNING; r > 0.9 = WARNING |
 
 For detailed technical explanations of each category, see [Data Validation (Technical Reference)](../data/data-validation.md).
 
@@ -112,7 +109,7 @@ You can also provide **custom instructions** (e.g., "Create 7-day rolling averag
 Validation results are displayed in the modal during your session and are not stored permanently. After making changes to your data:
 
 1. Re-upload the corrected CSV file
-2. Click **Start Validator Agent** again
+2. Click **Run Data Validator** again
 3. Confirm all previous errors and warnings are resolved
 
 Iterate until you see the green **Valid Dataset** badge with zero errors.

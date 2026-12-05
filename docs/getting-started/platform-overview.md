@@ -4,21 +4,22 @@
 
 # Navigating Simba
 
-Simba’s sidebar has four main sections. Use Model Warehouse to configure and fit models, Active Model to review results, Optimization to compare budget allocations, and Scenario Planner to forecast what-if scenarios.
+Simba’s sidebar has five main sections. Use Data Pipelines to prepare versioned datasets, Model Warehouse to configure and manage models and experiments, Active Model to review results, Optimization to compare budget allocations, and Scenario Planner to forecast what-if scenarios.
 
 ---
 
 ## Navigation Structure
 
 ![Simba navigation map](./images/navigation-map.png)
-*The four main areas and their sub-sections. Model Warehouse contains the 5-step configuration wizard; Active Model shows 7 analysis tabs for MMM models.*
+*Main platform areas. Model Warehouse organizes work into Build, Models, and Experiments; Active Model shows 8 analysis tabs for MMM models.*
 
 Use the sidebar to navigate between these sections:
 
-1. **Model Warehouse** --- Your entry point and model management hub
-2. **Active Model** --- View results for the currently selected model
-3. **Optimization** --- Budget Optimizer for finding the best allocation
-4. **Scenario Planner** --- Simulate budget changes and forecast outcomes
+1. **Data Pipelines**: Connect sources, transform data into versioned datasets, and schedule refreshes
+2. **Model Warehouse**: Your model creation, model management, portfolio, and experiments hub (organized into **Build**, **Models**, and **Experiments** tab groups)
+3. **Active Model**: View results for the currently selected model across 8 MMM tabs (Contributions, Media Results, Curves, Campaigns, AvM, Residuals, Coefficients, Model Stats)
+4. **Optimization**: Budget Optimizer for finding the best revenue or profit allocation
+5. **Scenario Planner**: Simulate budget changes and forecast outcomes
 
 Active Model, Optimization, and Scenario Planner require a model to be selected in the Model Warehouse first. Until you select a model, a prompt in the sidebar reminds you to do so.
 
@@ -37,7 +38,7 @@ Upload your dataset and configure how the platform should interpret it. This inc
 - **Data upload** --- Drag-and-drop or file selection for CSV uploads (Excel not supported).
 - **Column mapping** --- Assign columns to roles: date, dependent variable (KPI), media channels, spend columns, control variables, and hierarchy columns.
 - **Semantic matching** --- the platform automatically detects column types using semantic analysis of variable names, recognizing channel types (TV, digital, social, search, etc.), metric types (cost, impressions, GRPs, clicks), and control variable types (price, promotions, distribution).
-- **Data Validator** --- Run the Validator Agent to check data quality. It analyzes your dataset and presents validation results including issue detection, column statistics, and data readiness assessment.
+- **Data Validator**: Click **Run Data Validator** to run 8 deterministic check modules (34 checks) on your uploaded CSV in seconds, surfacing ranked issues and recommended fixes before modeling.
 
 ### Model Configuration
 
@@ -125,33 +126,20 @@ Read more: [Scenario Planning](../platform-guide/scenario-planning.md)
 
 ---
 
-## Settings
+## Profile & Account Management
 
-The **Settings** area, accessible from the main navigation menu or the gear icon, contains:
+Account settings live under **Profile** (accessible from the top-right user menu):
 
-### Project Settings
-- Project name and description
-- Default currency and date format
-- Default KPI selection
+- **Password**: Update your account password
+- **2FA**: Enable or manage authenticator-based two-factor authentication
+- **Sign-in methods**: Link or unlink Google and Microsoft SSO
+- **API Keys**: Create and revoke scoped API keys for programmatic and MCP access
+- **Connected apps**: Manage OAuth applications connected to your account
+- **Notifications**: Configure email and in-app notification preferences
+- **Subscription**: View your current plan, trial status, and usage meters
+- **Activity**: Inspect historical usage counts and trends
 
-### Team Management
-- Invite and remove team members
-- View team activity
-
-### Billing
-- Current plan and usage
-- Payment method management
-- Invoice history
-
-### Profile
-- Update your name, email, and password
-- Notification preferences
-
-### Security
-- Two-factor authentication setup
-- Active session management
-
-For details on security infrastructure, see [Security and Compliance](../security/README.md).
+Team collaboration and project sharing are managed from the **Teams** view. For billing changes or invoices, contact **info@1749.io**. For details on security infrastructure, see [Security and Compliance](../security/README.md).
 
 ---
 
@@ -161,10 +149,11 @@ Here is a summary of the main navigation structure:
 
 | Sidebar Item | What It Contains |
 |---|---|
-| **Model Warehouse** | Data upload, model configuration, model list, comparison, and management |
-| **Active Model** | Channel contributions, ROAS, response curves, diagnostics |
-| **Optimization** | Budget Optimizer and allocation recommendations |
-| **Scenario Planner** | Budget simulation, scenario comparison, and forecasting |
+| **Data Pipelines** | Warehouse/CSV sources, linear recipe builder, saved dataset versions, schedules |
+| **Model Warehouse** | **Build** (5-step wizard), **Models** (Available Models, Projects, Portfolios), and **Experiments** (Incrementality & Test Priorities) |
+| **Active Model** | Contributions, Media Results, Curves, Campaigns, AvM, Residuals, Coefficients, Model Stats |
+| **Optimization** | Budget Optimizer (Maximize Revenue or Profit, Group Bounds, Saved Runs) |
+| **Scenario Planner** | Budget simulation, scenario comparison, forecasting, and Saved Runs |
 
 Active Model, Optimization, and Scenario Planner require selecting a model in the Warehouse first.
 
@@ -187,7 +176,7 @@ Now that you know your way around the interface:
 - Read about [Data Requirements](../data/data-requirements.md) to prepare your dataset.
 - Explore [Smart Defaults](../platform-guide/smart-defaults.md) to understand how the platform auto-generates model configuration.
 
-For questions about navigating Simba, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@1749.io**.
+For questions about navigating Simba, [open a GitHub issue](https://github.com/1749-io/simba-mmm/issues) or email **info@1749.io**.
 
 ---
 

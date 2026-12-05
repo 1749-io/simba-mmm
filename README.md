@@ -167,7 +167,7 @@ For a detailed comparison against other tools, [talk to us](https://getsimba.ai)
 
 ## Getting Help
 
-- **[GitHub Issues](https://github.com/nialloulton/simba-mmm/issues)** — Bug reports, feature requests, and support questions
+- **[GitHub Issues](https://github.com/1749-io/simba-mmm/issues)**: Bug reports, feature requests, and support questions
 - **Email**: info@1749.io
 - **Website**: [getsimba.ai](https://getsimba.ai)
 - **Start free**: [demo.simba-mmm.com/users/signup](https://demo.simba-mmm.com/users/signup)

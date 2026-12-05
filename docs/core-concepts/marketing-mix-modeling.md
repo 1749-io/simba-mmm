@@ -104,7 +104,7 @@ Simba provides no-code Bayesian MMM through its own **PyMC** model engine.
 ![Simba four-step workflow](./images/simba-workflow.png)
 
 
-1. **Audit** --- Upload your data, then choose **Start Validator Agent** and choose a validation AI model to request checks for missing values, date gaps, outliers and structural issues. Review the findings before building a model; uploading alone does not start this agent.
+1. **Audit**: Upload your data, then click **Run Data Validator** to run 8 deterministic check modules (34 checks) in seconds for missing values, date gaps, outliers, and structural issues. Review the findings before building a model; uploading alone does not run validation.
 
 2. **Measure** --- Configure your model through the UI. Select your target variable, choose channels, set [priors](./priors-and-distributions.md), and define [saturation](./saturation-curves.md) and [adstock](./adstock-effects.md) structures. Simba fits a full Bayesian model and returns posterior distributions over every parameter.
 

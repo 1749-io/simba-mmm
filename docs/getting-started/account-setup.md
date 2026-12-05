@@ -32,68 +32,47 @@ At the end of your trial, you can choose a plan to continue. Your data and model
 
 ## Plans
 
-The platform currently offers two plans. For current pricing and to discuss which is right for your team, visit [getsimba.ai](https://getsimba.ai) or contact **info@1749.io**.
+Simba offers straightforward monthly plans (all prices in USD). Visit [getsimba.ai/plans](https://getsimba.ai/plans/) or contact **info@1749.io** to get started.
 
-### Enterprise
+### Platform ($2,000 / month)
 
-**Best for:** Organizations that need the full platform with dedicated support.
+- Includes 1 user ($250 / month per additional user)
+- Full platform access: Data Validator, Data Pipelines, MMM and VAR modeling, Budget Optimizer, Scenario Planner, Portfolios, Experiments, and Campaigns
+- Multi-project support and team collaboration
 
-- Full platform access --- data validation, model fitting, optimization, scenario planning, VAR modeling
-- Multi-project support for managing separate brands or markets
-- Team collaboration
-- Dedicated onboarding support
-- Custom SLAs and support terms
+### Platform + AI Agent MCP ($2,500 / month)
 
-### Managed
+- Includes 1 user ($250 / month per additional user)
+- Everything in Platform, plus Simba MCP Server access, scoped API keys, OAuth connected apps, Studies, and evaluation workflows
 
-**Best for:** Organizations that want hands-off, expert-driven marketing mix modeling.
+### Custom Models & Enterprise
 
-- The platform’s team of **PhD statisticians** builds, validates, and maintains your models
-- Full platform access plus expert model configuration and interpretation
-- Regular reporting cadence tailored to your business
-- Strategic consultation on media optimization
-- Ideal for teams without in-house data science resources or those wanting expert oversight alongside their own analysis
-
-### Self-Service Tiers (Coming Soon)
-
-Self-service tiers for individual analysts and smaller teams are coming soon. These will offer different levels of access at various price points. Visit [getsimba.ai](https://getsimba.ai) for updates.
+- Custom Bayesian model development and validation by our team of **PhD statisticians**
+- Full platform access plus strategic consultation, dedicated onboarding, and custom SLAs
 
 ---
 
-## Project Configuration
+## Project Organization
 
-A **project** is your dedicated environment in the platform. It contains your datasets, model configurations, and results.
+A **project** organizes your models, portfolios, and studies inside Simba.
 
-### Setting Up Your Project
+### Managing Projects
 
-After account creation, your default project is ready to use. To configure it:
-
-1. Navigate to **Settings** from the main menu.
-2. Under **Project Settings**, you can:
-   - **Rename your project** to reflect your brand or client (e.g., "Acme Corp Q1 2026" or "Client: Greenfield Media").
-   - **Set your default currency** for spend data display.
-   - **Configure your date format** preference.
-
-### Managing Multiple Projects
-
-On plans that support multiple projects, you can create and manage separate environments:
-
-1. From the project switcher in the top navigation, click **Create New Project**.
-2. Name the project and configure its settings independently.
-3. Each project has **isolated data storage** --- data uploaded to one project is never accessible from another.
-4. Switch between projects using the project dropdown.
-
-This is particularly useful for agencies or organizations that need strict data separation between clients or brands.
+1. Open **Model Warehouse** and use the project switcher to switch between projects or create a new project.
+2. Each project is **access-isolated** so only the project owner and explicitly shared team members can read or edit models in that project.
+3. Model-level settings such as currency, KPI type, and date format are configured during model setup in the Model Warehouse wizard.
 
 ---
 
-## Account Security
+## Account Security & Profile
+
+Account settings live under **Profile** (accessible from the top-right user menu), organized into tabs: **Password**, **2FA**, **Sign-in methods**, **API Keys**, **Connected apps**, **Notifications**, **Subscription**, and **Activity**.
 
 ### Two-Factor Authentication (2FA)
 
 For additional account security, the platform supports two-factor authentication. To enable 2FA:
 
-1. Go to **Settings > Security**.
+1. Go to **Profile > 2FA**.
 2. Click **Enable Two-Factor Authentication**.
 3. Scan the QR code with your authenticator app (Google Authenticator, Authy, 1Password, or similar).
 4. Enter the verification code to confirm setup.
@@ -113,11 +92,10 @@ For full details on the platform’s security practices, see [Security and Compl
 
 ---
 
-## Billing
+## Billing & Subscription
 
-- Plans are billed monthly or annually (annual billing includes a discount).
-- Manage payment methods and view invoices in **Settings > Billing**.
-- For billing inquiries, contact your account manager or email **info@1749.io**.
+- View your current plan, trial status, and usage meters in **Profile > Subscription**, and historical activity in **Profile > Activity**.
+- For upgrades, billing changes, invoices, or additional user seats, email **info@1749.io**.
 
 ---
 
@@ -126,16 +104,16 @@ For full details on the platform’s security practices, see [Security and Compl
 | Issue | Solution |
 |---|---|
 | Did not receive verification email | Check your spam folder. If not found, click "Resend verification" on the login page. |
-| Trial expired before evaluation was complete | [Open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@1749.io** to discuss an extension. |
-| Need to transfer project ownership | [Open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@1749.io**. |
+| Trial expired before evaluation was complete | [Open a GitHub issue](https://github.com/1749-io/simba-mmm/issues) or email **info@1749.io** to discuss an extension. |
+| Need to transfer project ownership | [Open a GitHub issue](https://github.com/1749-io/simba-mmm/issues) or email **info@1749.io**. |
 
 ---
 
 ## Next Steps
 
-- [Quick Start Guide](./quick-start-guide.md) --- Build your first model.
-- [Platform Overview](./platform-overview.md) --- Learn the interface.
-- [Data Requirements](../data/data-requirements.md) --- Prepare your data for upload.
-- [Security and Compliance](../security/README.md) --- Detailed security documentation.
+- [Quick Start Guide](./quick-start-guide.md): Build your first model.
+- [Platform Overview](./platform-overview.md): Learn the interface.
+- [Data Requirements](../data/data-requirements.md): Prepare your data for upload.
+- [Security and Compliance](../security/README.md): Detailed security documentation.
 
-For any account-related questions, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@1749.io**.
+For any account-related questions, [open a GitHub issue](https://github.com/1749-io/simba-mmm/issues) or email **info@1749.io**.
