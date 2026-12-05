@@ -13,9 +13,9 @@ This guide walks you through the full platform workflow, from signing up to inte
 ## Step 1: Create Your Account
 
 1. [Start free](https://demo.simba-mmm.com/users/signup): register with your email, or sign up with **Google** or **Microsoft**. Prefer a walkthrough first? [Book a demo](https://calendly.com/niall-oulton).
-2. Click the confirmation link in your inbox, then sign in.
+2. If you signed up with email and password, confirm your email. Sign in after you receive the account approval email.
 3. You land in the **Trial** plan: a 28-day free trial with access to core features, and a sample model fitted on synthetic data already in your Default Project.
-4. No credit card and no approval step are required to start.
+4. No credit card is required to start.
 
 For detailed information about plans, projects, and team setup, see [Account Setup](account-setup.md).
 

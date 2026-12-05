@@ -1,5 +1,9 @@
 # Read model results: actual KPI, spend and media units per period
 
+> For the fitted sample model, compare the actual and fitted KPI by period. Include the date range and the original KPI units. Use read-only tools.
+
+Use this guide for estimates and diagnostics from a completed fit. For actual sales and spend straight from the source data, see [Report sales and media data](./report-sales-and-media-data.md).
+
 A fitted model stores its results as named sections, and you read only the sections you ask for. Three of them are per-period tables: `actual_vs_model` (the KPI and the fitted value for each period), `coefficients` (spend, media units, sales and revenue per channel per period) and `contributions` (the decomposition of each period's KPI).
 
 Both the API and [Connect via MCP](./simba-mcp.md) serve the same sections from the same stored results. The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) for the exact parameters of `get_model_results` and the full list of sections it describes.
