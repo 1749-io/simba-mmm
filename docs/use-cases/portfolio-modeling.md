@@ -33,7 +33,7 @@ Optimize budget allocation not just within a single brand, but across your entir
 
 ### Consistent Benchmarking
 
-Because all models use the same Bayesian methodology and Simba platform, comparisons are meaningful — you're comparing apples to apples, not outputs from different tools or consultancies.
+Because the platform applies the same Bayesian methodology to every model, teams can compare results on a consistent basis.
 
 ## How It Works in Simba
 

@@ -182,7 +182,7 @@ Copyright 2026 1749 Ltd. All rights reserved.
 
 This repository and its contents are proprietary. See [LICENSE](LICENSE) for details.
 
-Read the [Privacy Policy](https://getsimba.ai/privacy/) and [Terms of Service](https://getsimba.ai/terms/) for Simply Bayesian.
+Read the [Privacy Policy](https://getsimba.ai/privacy/) and [Terms of Service](https://getsimba.ai/terms/) for Simply Bayesian AI.
 
 ---
 

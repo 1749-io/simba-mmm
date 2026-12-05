@@ -95,7 +95,7 @@ The Messages API's MCP connector authenticates with a token passed in the reques
 | Cursor | key | Profile → API Keys |
 | Claude API connector | key | Profile → API Keys |
 
-Hosted clients cannot read a file from your computer through `csv_path`. Use the CSV content upload, or upload through the Simba application and select the existing dataset. Start with `get_data_schema` for the current CSV contract and limits.
+Hosted clients cannot read a file from your computer through `csv_path`. Use the CSV content upload, or upload through the platform and select the existing dataset. Start with `get_data_schema` for the current CSV contract and limits.
 
 ## Discover what your backend supports
 
