@@ -1,17 +1,19 @@
 <a id="platform-overview--navigating-the-simba-interface"></a>
 
-# Platform Overview --- Navigating the platform
+<a id="platform-overview----navigating-the-platform"></a>
 
-This guide walks you through the platform interface so you know exactly where to find every feature. The platform is organized around a sidebar navigation with four main sections --- Model Warehouse, Active Model, Optimization, and Scenario Planner --- designed to guide you through the modeling process while giving you the flexibility to jump between stages as needed.
+# Navigating Simba
+
+Simba’s sidebar has four main sections. Use Model Warehouse to configure and fit models, Active Model to review results, Optimization to compare budget allocations, and Scenario Planner to forecast what-if scenarios.
 
 ---
 
 ## Navigation Structure
 
-![the platform navigation map](./images/navigation-map.png)
+![Simba navigation map](./images/navigation-map.png)
 *The four main areas and their sub-sections. Model Warehouse contains the 5-step configuration wizard; Active Model shows 7 analysis tabs for MMM models.*
 
-The platform uses a left sidebar for primary navigation. The four main sections are:
+Use the sidebar to navigate between these sections:
 
 1. **Model Warehouse** --- Your entry point and model management hub
 2. **Active Model** --- View results for the currently selected model
@@ -185,13 +187,13 @@ Now that you know your way around the interface:
 - Read about [Data Requirements](../data/data-requirements.md) to prepare your dataset.
 - Explore [Smart Defaults](../platform-guide/smart-defaults.md) to understand how the platform auto-generates model configuration.
 
-For questions about navigating the platform, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@1749.io**.
+For questions about navigating Simba, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@1749.io**.
 
 ---
 
 ## Related Documentation
 
-- [What is the platform?](what-is-simba.md) --- Product overview and positioning
+- [What is Simba?](what-is-simba.md) --- Product overview and positioning
 - [Quick Start Guide](quick-start-guide.md) --- Step-by-step first model walkthrough
 - [Account Setup](account-setup.md) --- Plans, projects, and team management
 - [Data Validator](../platform-guide/data-auditor.md) --- Data validation and quality checks

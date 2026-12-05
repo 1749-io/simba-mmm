@@ -4,7 +4,7 @@
 
 # Connect AI assistants and agents via MCP
 
-Connect your AI assistant to your measurement platform to read model results, compare budget scenarios and work with shared studies. The [open-source MCP server](https://github.com/1749-io/simba-mcp) exposes the [Bayesian marketing mix models](../core-concepts/bayesian-modeling.md) and study records available to your account.
+Connect to Simba via MCP to read model results, compare budget scenarios and work with shared studies from your AI assistant. The [open-source MCP server](https://github.com/1749-io/simba-mcp) exposes the [Bayesian marketing mix models](../core-concepts/bayesian-modeling.md) and study records available to your account.
 
 You configure data sources in the Simba application. With the appropriate permissions, an AI assistant or agent can use MCP to run a configured pipeline. Simba’s backend connects to the source and saves the output as a versioned dataset for marketing measurement.
 

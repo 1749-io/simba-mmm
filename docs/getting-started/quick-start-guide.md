@@ -6,7 +6,7 @@ This guide walks you through the full platform workflow, from signing up to inte
 
 **Time required:** Most users complete their first model run within a few hours. The actual computation takes minutes; the majority of your time will be spent reviewing data and results.
 
-> **Before you start:** Make sure you have [prepared your data](../data/data-requirements.md) as a CSV with date, media spend, and a target KPI column (weekly or daily granularity). Need a refresher on what the platform does? Read [What is the platform?](./what-is-simba.md) first.
+> **Before you start:** Make sure you have [prepared your data](../data/data-requirements.md) as a CSV with date, media spend, and a target KPI column (weekly or daily granularity). Need a refresher on what Simba does? Read [What is Simba?](./what-is-simba.md) first.
 
 ---
 
@@ -193,7 +193,7 @@ For additional help, [open a GitHub issue](https://github.com/nialloulton/simba-
 ## Related Documentation
 
 - [Your First Model](first-model-tutorial.md) — Hands-on tutorial with sample data
-- [What is the platform?](what-is-simba.md) — Understand the platform and methodology
+- [What is Simba?](what-is-simba.md) --- Learn how Simba works
 - [Account Setup](account-setup.md) — Plans, projects, and team management
 - [Platform Overview](platform-overview.md) — Navigate the full interface
 - [Data Requirements](../data/data-requirements.md) — Detailed data preparation guide

@@ -1,6 +1,6 @@
 # Adstock Effects --- How Advertising Impact Carries Over Time
 
-> **In brief:** Adstock captures how advertising impact lingers after the ad runs — a TV spot this week still drives sales next week. In the platform, each channel gets its own decay rate, estimated from your data or set via priors.
+> **In brief:** Adstock captures how advertising impact lingers. A TV spot this week can still drive sales next week. In Simba, each channel gets its own decay rate, estimated from your data or set via priors.
 
 A television commercial that airs on Monday does not stop influencing consumers on Tuesday. A billboard seen during a morning commute may drive a purchase days later. This lagged, decaying influence of advertising is called **adstock** (also known as carryover or decay), and modeling it correctly is essential for accurate marketing measurement.
 
@@ -44,7 +44,7 @@ A more intuitive way to think about decay is through the **half-life** --- the n
 - A decay rate of 0.85 corresponds to a half-life of about 4 to 5 weeks.
 - A decay rate of 0.9 corresponds to a half-life of about 6 to 7 weeks.
 
-The platform displays both the decay rate and the implied half-life so you can interpret the parameter in whichever framing is most intuitive.
+Simba displays both the decay rate and the implied half-life so you can interpret the parameter in whichever framing is most intuitive.
 
 ---
 
@@ -98,13 +98,13 @@ These are general guidelines. Your specific results will depend on your brand, c
 
 <a id="configuring-decay-parameters-in-simba"></a>
 
-## Configuring Decay Parameters in the platform
+## Configuring Decay Parameters in Simba
 
-The platform provides flexible controls for adstock configuration through its no-code UI.
+Simba provides flexible controls for adstock configuration through its no-code UI.
 
 ### Smart Defaults
 
-For each channel type, the platform provides smart default priors on the decay rate parameter based on the media type you select. These defaults reflect the typical decay profiles described above and are appropriate for most use cases.
+For each channel type, Simba provides smart default priors on the decay rate parameter based on the media type you select. These defaults reflect the typical decay profiles described above and are appropriate for most use cases.
 
 ### Manual Prior Adjustment
 
@@ -120,15 +120,15 @@ See [Priors and Distributions](./priors-and-distributions.md) for a detailed gui
 
 ### Visualizing the Decay Curve
 
-Before fitting the model, the platform displays the implied decay curve for each channel based on your prior settings. This shows you how the model expects spend to carry over across weeks, letting you confirm that the configuration matches your intuition.
+Before fitting the model, the prior preview shows the implied decay curve for each channel based on your prior settings. This shows you how the model expects spend to carry over across weeks, letting you confirm that the configuration matches your intuition.
 
-After fitting, the platform shows the **posterior decay curve** --- the estimated carryover based on your data --- alongside the prior. If the data strongly informs the decay rate, the posterior will be narrower than the prior. If the data is ambiguous, the posterior will stay close to the prior.
+After fitting, Active Model shows the **posterior decay curve** --- the estimated carryover based on your data --- alongside the prior. If the data strongly informs the decay rate, the posterior will be narrower than the prior. If the data is ambiguous, the posterior will stay close to the prior.
 
 ---
 
 ## Interaction with Saturation
 
-Adstock and [saturation](./saturation-curves.md) are applied sequentially in the platform’s model:
+Adstock and [saturation](./saturation-curves.md) are applied sequentially in Simba’s model:
 
 1. **Adstock first**: Raw weekly spend is spread across multiple weeks using the decay function.
 2. **Saturation second**: The adstocked (time-distributed) spend is passed through the saturation function to model diminishing returns.
@@ -144,17 +144,17 @@ This ordering matters. Heavy spend concentrated in a single week would hit the s
 
 ### Example: TV Campaign with Long Carryover
 
-A consumer electronics brand runs a four-week TV campaign during back-to-school season. The platform’s model estimates a decay rate of 0.8 (half-life of about 3 weeks). The contribution analysis shows that only 40% of TV's total incremental effect occurred during the four campaign weeks. The remaining 60% accrued over the six weeks following the campaign as the awareness built during the flight continued to drive purchase consideration.
+A consumer electronics brand runs a four-week TV campaign during back-to-school season. Simba’s model estimates a decay rate of 0.8 (half-life of about 3 weeks). The contribution analysis shows that only 40% of TV's total incremental effect occurred during the four campaign weeks. The remaining 60% accrued over the six weeks following the campaign as the awareness built during the flight continued to drive purchase consideration.
 
 Without adstock modeling, the brand would have attributed those post-campaign conversions to the digital channels that were running concurrently, overestimating digital and underestimating TV.
 
 ### Example: Paid Search with Near-Zero Decay
 
-A direct-to-consumer retailer runs always-on paid search campaigns. The platform estimates a decay rate of 0.15 (half-life of less than one week). This confirms that search operates as a demand-capture channel: the effect is almost entirely contemporaneous. When the brand pauses search ads for a test period, conversions drop immediately and recover within days of restarting.
+A direct-to-consumer retailer runs always-on paid search campaigns. Simba estimates a decay rate of 0.15 (half-life of less than one week). This confirms that search operates as a demand-capture channel: the effect is almost entirely contemporaneous. When the brand pauses search ads for a test period, conversions drop immediately and recover within days of restarting.
 
 ### Example: OOH with Cumulative Build
 
-A quick-service restaurant chain runs a three-month billboard campaign across a metro area. The platform estimates a decay rate of 0.75 (half-life of about 2.5 weeks). The model shows that OOH effectiveness increased over the campaign period as repeated exposure built cumulative awareness, with the peak contribution occurring in the final month even though spend was constant throughout.
+A quick-service restaurant chain runs a three-month billboard campaign across a metro area. Simba estimates a decay rate of 0.75 (half-life of about 2.5 weeks). The model shows that OOH effectiveness increased over the campaign period as repeated exposure built cumulative awareness, with the peak contribution occurring in the final month even though spend was constant throughout.
 
 ---
 
@@ -163,7 +163,7 @@ A quick-service restaurant chain runs a three-month billboard campaign across a 
 - Adstock captures the reality that advertising effects persist beyond the moment of exposure, decaying over time.
 - Different media types have fundamentally different decay profiles, from near-instant (paid search) to multi-week (TV, OOH).
 - Ignoring adstock leads to underestimating long-decay channels and misattributing their effects to short-decay channels.
-- The platform provides smart defaults and visual tools for configuring and inspecting decay parameters.
+- Simba provides smart defaults and visual tools for configuring and inspecting decay parameters.
 - Adstock and saturation work together: adstock distributes spend over time, saturation models diminishing returns on the distributed spend.
 
 ---
@@ -183,9 +183,9 @@ A quick-service restaurant chain runs a three-month billboard campaign across a 
 
 <a id="adstock-types-in-simba"></a>
 
-## Adstock Types in the platform
+## Adstock Types in Simba
 
-The platform supports two adstock formulations. The choice of adstock type is made per channel in the Prior Builder during model setup.
+Simba supports two adstock formulations. The choice of adstock type is made per channel in the Prior Builder during model setup.
 
 ### Geometric Adstock (Default)
 
@@ -217,4 +217,4 @@ Models a delayed peak effect --- the maximum impact does not occur immediately b
 
 For most models, **geometric adstock with smart defaults** is the recommended starting point. Switch to delayed adstock when you have domain knowledge suggesting that the standard geometric decay does not capture the channel behavior --- for example, when a channel impact is known to build over time before converting.
 
-The adstock type is selected per channel in the Prior Builder during model setup. When you switch from geometric to delayed, the platform automatically adjusts the default parameter ranges to include the theta (peak delay) parameter.
+The adstock type is selected per channel in the Prior Builder during model setup. When you switch from geometric to delayed, Simba automatically adjusts the default parameter ranges to include the theta (peak delay) parameter.

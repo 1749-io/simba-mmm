@@ -2,7 +2,7 @@
 
 # Connect an assistant and ask your first question
 
-After your account is approved, you can connect an AI assistant to your measurement platform and ask it about the **sample model fitted on synthetic data**. For client-specific instructions, see [Connect via MCP](./simba-mcp.md).
+Once your account is approved, connect your assistant and ask about the sample model. For client-specific instructions, see [Connect via MCP](./simba-mcp.md).
 
 ## 1. Start free
 
@@ -14,7 +14,7 @@ After your account is approved, you can connect an AI assistant to your measurem
 
 Open **Profile → Connected apps**. The **Connect an assistant** block at the top has everything a client needs.
 
-- **claude.ai and ChatGPT:** copy the **MCP server URL** (`https://demo.simba-mmm.com/mcp`), paste it into the assistant's connector settings and approve the connection on the platform’s consent screen. The connection then appears in the table below the block. Step by step: [claude.ai](./simba-mcp.md#claudeai-custom-connector-oauth), [ChatGPT](./simba-mcp.md#chatgpt-connector-oauth).
+- **claude.ai and ChatGPT:** copy the **MCP server URL** (`https://demo.simba-mmm.com/mcp`), paste it into the assistant's connector settings and approve the connection on Simba’s consent screen. The connection then appears in the table below the block. Step by step: [claude.ai](./simba-mcp.md#claudeai-custom-connector-oauth), [ChatGPT](./simba-mcp.md#chatgpt-connector-oauth).
 - **Claude Code and Cursor:** create a key on the **API Keys** tab, then add the server to the client's MCP config. Put the key in your client configuration. The example blocks contain a placeholder. Step by step: [Claude Code](./simba-mcp.md#claude-code-key), [Cursor](./simba-mcp.md#cursor-key).
 
 <a id="3-copy-the-set-up-and-test-prompt"></a>
