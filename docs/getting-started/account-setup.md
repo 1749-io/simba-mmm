@@ -36,7 +36,7 @@ Simba currently offers two plans. For current pricing and to discuss which is ri
 
 ### Enterprise
 
-**Best for:** Organizations that need the full Simba platform with dedicated support.
+**Best for:** Organizations that need the full platform with dedicated support.
 
 - Full platform access --- data validation, model fitting, optimization, scenario planning, VAR modeling
 - Multi-project support for managing separate brands or markets

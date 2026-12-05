@@ -8,7 +8,7 @@ Simba offers flexible plans designed to match your organization's needs.
 
 ### Enterprise
 
-**For organizations that need the full Simba platform with dedicated support.**
+**For organizations that need the full platform with dedicated support.**
 
 - Full platform access --- data validation, model fitting, optimization, scenario planning, VAR modeling
 - Multi-project support for managing separate brands or markets

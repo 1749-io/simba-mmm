@@ -27,9 +27,11 @@ Simba is a fully transparent Bayesian Marketing Mix Modeling platform. Every ass
 
 ---
 
-## The Simba Platform
+<a id="the-simba-platform"></a>
 
-![The Simba platform](./images/simba-platform-workflow.png)
+## The platform
+
+![The platform](./images/simba-platform-workflow.png)
 
 Simba is organized around four main areas:
 
