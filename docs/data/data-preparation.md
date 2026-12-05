@@ -9,7 +9,7 @@ Good data preparation is the foundation of a reliable marketing mix model. This 
 
 ## Before You Start
 
-The platform’s [Data Validator](../platform-guide/data-auditor.md) can detect many data quality issues after upload. It is not automatic --- you trigger it by clicking **Start Validator Agent** in the Warehouse configuration screen. However, addressing obvious problems beforehand leads to faster model setup and better results.
+The platform’s [Data Validator](../platform-guide/data-auditor.md) can detect many data quality issues after upload. It is not automatic; you trigger it by clicking **Run Data Validator** in the Warehouse configuration screen. However, addressing obvious problems beforehand leads to faster model setup and better results.
 
 ---
 
@@ -134,12 +134,7 @@ Before uploading to the platform:
 
 ## What Happens Next
 
-After uploading your data, click **Start Validator Agent** in the Warehouse configuration screen to run the [Data Validator](../platform-guide/data-auditor.md). You can choose between two validation depths:
-
-- **Fast validation** (2--3 min) --- Standard analysis for typical datasets.
-- **Deep analysis** (4--6 min) --- Comprehensive analysis for complex datasets.
-
-The Data Validator runs 10 specialized checks covering schema integrity, frequency diagnostics, alignment, multiplier logic, controls, coverage, outlier detection, multicollinearity, leakage, and documentation quality --- then provides categorized findings and actionable recommendations.
+After uploading your data, click **Run Data Validator** in the Warehouse configuration screen to run the [Data Validator](../platform-guide/data-auditor.md). It runs 8 deterministic check modules (34 checks) in seconds covering structure, frequency, alignment, multipliers, controls, coverage, outliers, and collinearity, then returns ranked findings and actionable recommendations.
 
 ---
 

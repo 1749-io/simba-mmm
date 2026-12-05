@@ -10,10 +10,10 @@ The platform requires marketing and business data to build accurate models. This
 What data you need, supported formats (CSV only, 10 MB max), date formats, and minimum requirements. Covers the six variable types: date, target KPI, media, cost, multiplier, and hierarchy --- with the platform’s semantic matcher auto-detecting columns from their names.
 
 ### [Data Preparation](./data-preparation.md)
-Best practices for cleaning and formatting. Covers time alignment, missing value handling (zeros for no-spend, resolve all NaN before fitting), negative value rules, and the Data Validator's 10 automated checks.
+Best practices for cleaning and formatting. Covers time alignment, missing value handling (zeros for no-spend, resolve all NaN before fitting), negative value rules, and the Data Validator's 8 deterministic check modules (34 checks).
 
 ### [Data Validation](./data-validation.md)
-How the platform’s Data Validator assesses your data across 10 categories: schema, frequency, alignment, multiplier, controls, coverage, outliers, multicollinearity, leakage, and documentation. Triggered via the **Start Validator Agent** button.
+How the platform’s Data Validator assesses your data across 8 deterministic check modules (34 checks): structure, frequency, alignment, multiplier, controls, coverage, outliers, and collinearity. Triggered via the **Run Data Validator** button.
 
 ### [Exporting Data from Ad Platforms](./exporting-from-platforms.md)
 How to export the right data from Google Ads, Meta Ads Manager, GA4, TikTok, DV360, TV, and OOH platforms. Covers what columns to download, what granularity to use, and how to combine everything into one CSV.

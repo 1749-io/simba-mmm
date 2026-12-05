@@ -183,7 +183,7 @@ The optimizer uses the exact same tanh function and posterior parameter samples 
 ## Key Takeaways
 
 - Diminishing returns are a universal feature of marketing spend. Linear models ignore this and produce misleading results.
-- The platform uses the **tanh saturation function**: `tanh(x / (scalar x alpha))`, where scalar anchors to data scale and alpha controls curvature.
+- The platform defaults to the **tanh saturation function**: `tanh(x / (scalar x alpha))`, where scalar anchors to data scale and alpha controls curvature, and also supports Michaelis-Menten, negative exponential, and generalized log saturation per channel.
 - **Alpha** follows a Gamma prior with a fixed mean of **1.7** and channel-specific standard deviation (alpha_sd).
 - **Scalar** is fixed from data (max observed activity per channel), not estimated.
 - Adstock is applied **before** saturation --- this order smooths spend spikes before diminishing returns are applied.

@@ -2,7 +2,7 @@
 
 The platform tracks usage of key platform actions against your plan's limits. Understanding how usage is tracked helps you plan your modeling activities and avoid hitting limits at critical moments.
 
-> **Latest pricing and plans**: Visit [getsimba.ai](https://getsimba.ai) for current plan details and pricing.
+> **Latest pricing and plans**: Commercial plans are **Platform ($2,000/month)**, **Platform + AI Agent MCP ($2,500/month)** (each includes 1 user; additional users are $250/month USD), and **Custom Models & Enterprise**. Visit [getsimba.ai/plans](https://getsimba.ai/plans/) for current details.
 
 ---
 
@@ -44,7 +44,7 @@ The platform meters the following actions:
 
 Usage counters for per-period resources (model fits, optimizations, scenarios, refits) reset every **30 days** from your subscription start date. Your billing period aligns with when you first subscribed or upgraded.
 
-To see your current billing period and days until reset, navigate to **Profile > Billing**.
+To see your current billing period and days until reset, navigate to **Profile > Subscription**.
 
 ---
 
@@ -67,7 +67,7 @@ When your 28-day trial expires, you enter a **3-day grace period**:
 - Actions are still permitted with **strong warning messages** urging you to upgrade
 - All data and model configurations are preserved
 
-After the grace period expires, model creation, optimizations, scenarios, and refits are **blocked** until you upgrade to a paid plan. Your data and models are retained — nothing is deleted.
+After the grace period expires, model creation, optimizations, scenarios, refits, pipeline runs, data validation, team updates, portfolio creation, and assistant runs are **blocked** until you upgrade to a paid plan. Your data and models are retained, and nothing is deleted.
 
 ---
 
@@ -75,12 +75,12 @@ After the grace period expires, model creation, optimizations, scenarios, and re
 
 To view your current usage:
 
-1. Navigate to **Profile > Billing** (the Subscription tab in your profile).
+1. Navigate to **Profile > Subscription**.
 2. The usage dashboard shows:
    - **Usage meters** for each resource: current count, plan limit, remaining allocation, and percentage bar
    - **Days Until Reset** for the current billing period
    - **Plan Features** summary showing all limits for your current tier
-3. The **Usage** tab shows historical activity: total counts, today's activity, completion rates, and 30-day trend charts.
+3. The **Profile > Activity** tab shows historical activity: total counts, today's activity, completion rates, and 30-day trend charts.
 
 ---
 
@@ -116,8 +116,8 @@ The platform automatically manages unsaved models to keep your account organized
 - **Use [Smart Defaults](./smart-defaults.md) and prior predictive checks** to validate your configuration before fitting. This reduces wasted fits on misconfigured models.
 - **Save [optimization](./budget-optimization.md) runs** for when you have finalized your model. Run [scenarios](./scenario-planning.md) first to explore "what if" questions before committing to a formal optimization.
 - **Clone models** instead of creating new ones from scratch when iterating on configurations.
-- **Save models you want to keep** — unsaved models are automatically cleaned up after 10 accumulate.
-- **Monitor your usage** via Profile > Billing, especially mid-period when you may need to pace your remaining allocations.
+- **Save models you want to keep**, because unsaved models are automatically cleaned up after 10 accumulate.
+- **Monitor your usage** via **Profile > Subscription**, especially mid-period when you may need to pace your remaining allocations.
 
 ---
 

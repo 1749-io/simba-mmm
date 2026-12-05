@@ -11,9 +11,9 @@ The platform determines what each marketing channel actually contributed to your
 The Active Model page has three main areas:
 
 1. **Model Summary Bar** --- A collapsible metadata panel at the top showing Model ID, Brand/Market, Model Type (MMM or VAR), Target Variable, Media Channels count, and Control Factors count. For MMM models linked to a VAR model, a green "LR Effects" badge appears.
-2. **Tab Navigation** --- A horizontal row of sub-tabs. The tabs differ by model type:
-   - **MMM models**: Coefficients, Model Stats, AvM, Residuals, Media Results, Curves, Contributions
-   - **VAR models**: Coefficients, Model Stats, AvM, Residuals, Impulse Response, Variance Decomposition, Long-Run Effects
+2. **Tab Navigation**: A horizontal row of sub-tabs ordered business-first. The tabs differ by model type:
+   - **MMM models (8 tabs)**: Contributions, Media Results, Curves, Campaigns, AvM, Residuals, Coefficients, Model Stats
+   - **VAR models (7 tabs)**: Coefficients, Model Stats, AvM, Residuals, Impulse Response, Variance Decomposition, Long-Run Effects
 3. **Tab Content** --- The selected tab's analysis, charts, and data tables.
 
 Every tab includes **Download CSV** and **Export to PDF** buttons for offline analysis and stakeholder reporting.
@@ -40,7 +40,7 @@ The Coefficients tab displays posterior parameter estimates in a table with thes
 | **hdi_3%** | Lower bound of 94% Highest Density Interval |
 | **hdi_97%** | Upper bound of 94% Highest Density Interval |
 | **sd** | Posterior standard deviation |
-| **r_hat** | Convergence diagnostic (values near 1.0 indicate good convergence) |
+| **r_hat** | Convergence diagnostic (values near 1.0 are ideal; values above 1.2 fail the convergence screen) |
 
 Rows are color-coded: green background for positive coefficients, red background for negative. Clicking a row expands it to show either the full posterior sample detail or, for time-varying parameters (TVP), an interactive time series chart with [94% HDI](../core-concepts/bayesian-modeling.md) bands showing how the coefficient evolves over the model's date range.
 
@@ -132,7 +132,12 @@ For VAR models, a variable selector dropdown lets you inspect residuals for each
 
 The Media Results tab is the primary performance dashboard for channel-level analysis. It contains several sections:
 
-**Executive Summary Cards** --- Three KPI cards showing Total Revenue, Media Spend, and Overall ROI (revenue / spend). When a linked [VAR model](../core-concepts/var-modeling.md) provides long-run elasticities, a "Long Run Effects" toggle transforms all metrics to include brand-building multipliers. These metrics feed directly into [budget optimization](../core-concepts/budget-optimization.md) recommendations.
+**Executive Summary Cards**: KPI cards showing Total Revenue, Media Spend, Overall ROI (revenue / spend), and Profit ROI (when a model-level operating margin is configured). When a linked [VAR model](../core-concepts/var-modeling.md) provides long-run elasticities, a "Long Run Effects" toggle transforms metrics to include brand-building multipliers. These metrics feed directly into [budget optimization](../core-concepts/budget-optimization.md), **Experiment Priorities**, and **Test Design** workflows.
+
+Additional tabs and modeling features exposed in Active Model include:
+- **Campaigns tab**: Maps campaign-level platform facts onto MMM channel response curves and surfaces per-campaign marginal ROI recommendations (with calibration overrides when incrementality tests are attached).
+- **Curves tab**: Displays response and marginal return curves using your model's fitted saturation family (`tanh`, Michaelis-Menten, negative exponential, or generalized log) with draw-level credible bands.
+- **Experiment Priorities & Test Design**: Ranks which channels gain the most value from running a holdout or geo-split test and launches power/MDE test design calculations directly from the fitted posterior.
 
 **Channel Control Panel** --- A chip-based selector for toggling individual channels on and off. Deselecting a channel removes it from all charts and tables below.
 
@@ -170,7 +175,7 @@ Additional analysis sections include:
 
 The Curves tab shows three types of response analysis:
 
-**Revenue Curves** --- Nonlinear response curves showing predicted revenue as a function of spend for each channel. These curves reflect the [tanh saturation function](../core-concepts/saturation-curves.md) combined with [adstock carryover](../core-concepts/adstock-effects.md). Current actual spend is marked on each curve, making it easy to see whether a channel is operating on the steep (underspending) or flat (saturated) portion of its curve.
+**Revenue Curves** - Nonlinear response curves showing predicted revenue as a function of spend for each channel. These curves reflect your selected [saturation function](../core-concepts/saturation-curves.md) (`tanh` default, Michaelis-Menten, negative exponential, or generalized log) combined with [adstock carryover](../core-concepts/adstock-effects.md). Current actual spend is marked on each curve, making it easy to see whether a channel is operating on the steep (underspending) or flat (saturated) portion of its curve.
 
 **Decay Curves** --- [Adstock](../core-concepts/adstock-effects.md) decay visualization showing how each channel's effect fades over time. The platform supports geometric and delayed adstock types --- there is no power law adstock.
 
@@ -184,7 +189,7 @@ A channel selector toolbar lets you choose which channels to display. A "Profit"
 |---|---------|-------------|
 | 17 | Channel toolbar | Multi-select channel filter and profit overlay toggle |
 | 18 | Long Run Effects toggle | Scales curves by VAR-derived long-run multipliers (appears only when VAR linked) |
-| 19 | Revenue curves | Tanh saturation curves with current spend markers per channel |
+| 19 | Revenue curves | Saturation curves (`tanh` default, plus Michaelis-Menten, negative exponential, or generalized log) with current spend markers per channel |
 | 20 | Marginal revenue | Slope of response curves with MR = MC = $1 breakeven line |
 
 ---
@@ -350,7 +355,7 @@ If your model results look unexpected, use the diagnostics to identify the issue
 
 | Diagnostic | What It Means | What to Do |
 |---|---|---|
-| **R-hat > 1.1** | The MCMC chains did not converge — parameter estimates may be unreliable | Increase the number of samples, simplify the model (fewer channels, remove correlated variables), or loosen overly tight priors |
+| **R-hat > 1.2** (legacy screen; < 1.05 ideal, > 1.05 warning) | Chains failed the legacy 1.2 R-hat screen, so parameter estimates may be unreliable | Increase the number of samples, simplify the model (fewer channels, remove correlated variables), or loosen overly tight priors |
 | **Low effective sample size (ESS < 200)** | The algorithm did not produce enough independent samples for reliable estimates | Increase sample count. If ESS remains low for specific parameters, those parameters may be poorly identified by the data |
 | **Poor posterior predictive fit** | The model's predictions do not closely match actual observed data | Add missing control variables (seasonality, trend, promotions, competitor activity), check for structural breaks in the data, or adjust priors that may be too constraining |
 | **Very wide credible intervals** | High uncertainty in channel effects — the data does not strongly constrain the estimate | This is honest reporting, not a flaw. Consider adding more data (longer time period), adding lift test calibration, or tightening priors based on domain knowledge |
@@ -380,4 +385,4 @@ If your model results look unexpected, use the diagnostics to identify the issue
 
 ---
 
-For questions about interpreting model results, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email [info@1749.io](mailto:info@1749.io).
+For questions about interpreting model results, [open a GitHub issue](https://github.com/1749-io/simba-mmm/issues) or email [info@1749.io](mailto:info@1749.io).

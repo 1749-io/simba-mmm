@@ -107,7 +107,7 @@ Step-by-step guides for every feature in Simba interface.
 
 ### Data Quality
 
-- **[Data Validator](./platform-guide/data-auditor.md)** --- AI-powered validation across 10 categories: schema, frequency, alignment, outliers, multicollinearity, and more
+- **[Data Validator](./platform-guide/data-auditor.md)** - Deterministic validation across 8 check modules (34 checks): structure, frequency, alignment, multiplier, controls, coverage, outliers, and collinearity
 
 ### Collaboration & Reporting
 
@@ -127,7 +127,7 @@ Everything about preparing data for Simba --- from export to upload.
 
 - **[Data Requirements](./data/data-requirements.md)** --- What you need: CSV format (10 MB max), date column, target KPI, media + cost pairs, 52+ weeks recommended
 - **[Data Preparation](./data/data-preparation.md)** --- Cleaning, formatting, handling missing values, and time alignment
-- **[Data Validation](./data/data-validation.md)** --- How the Data Validator's 10 automated checks assess your data quality
+- **[Data Validation](./data/data-validation.md)** - How the Data Validator's 8 deterministic check modules (34 checks) assess your data quality
 - **[Exporting from Ad Platforms](./data/exporting-from-platforms.md)** --- Google Ads, Meta, GA4, TikTok, DV360, TV, and OOH export guides
 - **[Supported Channels](./data/supported-channels.md)** --- 15 auto-detected channel categories and 4 metric types (Spend, Impressions, GRPs, Clicks)
 

@@ -70,14 +70,14 @@ Use PyMC-Marketing to build models in Python. Simba adds a browser workflow for 
 |------------|---------------|-------|
 | Bayesian MMM models | Yes | Yes (its own PyMC engine) |
 | No-code UI | No (Python required) | Yes |
-| AI Data Validator | No | Yes |
+| Deterministic Data Validator | No | Yes |
 | Scenario planning | Manual implementation | Built-in |
 | Budget optimization | Manual implementation | Built-in, risk-adjusted |
 | Multi-model management | Manual | Built-in |
 | Portfolio modeling | Not supported | Built-in |
 | Smart defaults | Not available | Auto-generated |
 | Enterprise security | Self-managed | Encrypted at rest, TLS 1.2+, Cyber Essentials |
-| Support | Community | Dedicated support + Managed tier |
+| Support | Community | Dedicated support + Custom Models & Enterprise |
 
 ## For Technical Users
 

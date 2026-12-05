@@ -59,8 +59,8 @@ The platform helps retail brands answer questions like:
 
 ## Recommended Plans
 
-- **Enterprise** --- Full platform with multi-project support for different product categories or markets, portfolio modeling across brands.
-- **Managed** --- Expert-driven modeling by PhD statisticians, ideal for retail teams without in-house data science.
+- **Platform ($2,000/month)** or **Platform + AI Agent MCP ($2,500/month)** - Full platform with multi-project support for product categories or markets, plus portfolio modeling across brands (+$250/month per extra user).
+- **Custom Models & Enterprise** - Custom modeling and dedicated statistician support for retail teams without in-house data science.
 
 → [View Plans](../pricing/README.md) | [Quick Start Guide](../getting-started/quick-start-guide.md)
 

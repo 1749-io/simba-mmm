@@ -46,7 +46,7 @@ You manage multiple clients, each with unique data and channel mixes. The platfo
 
 ### Data Science and Analytics Teams
 
-You understand the statistics but want to move faster than building custom PyMC-Marketing pipelines from scratch. The platform gives you a configurable UI for setting [priors](../core-concepts/priors-and-distributions.md), [saturation curves](../core-concepts/saturation-curves.md), and [adstock transformations](../core-concepts/adstock-effects.md) while the PyMC-Marketing engine handles the inference. You get the rigor without the boilerplate.
+You understand the statistics but want to move faster than building custom Bayesian MMM pipelines from scratch. The platform gives you a configurable UI for setting [priors](../core-concepts/priors-and-distributions.md), [saturation curves](../core-concepts/saturation-curves.md), and [adstock transformations](../core-concepts/adstock-effects.md) while Simba's PyMC engine handles the inference. You get the rigor without the boilerplate.
 
 ### Performance Marketing Teams
 
@@ -60,28 +60,28 @@ You need to understand the incremental impact of each channel, including those t
 
 | Aspect | Traditional MMM | The platform |
 |---|---|---|
-| **Methodology** | Frequentist regression, often opaque | Bayesian inference via PyMC-Marketing, fully transparent |
+| **Methodology** | Frequentist regression, often opaque | Bayesian inference on PyMC, fully transparent |
 | **Uncertainty** | Single point estimates | Full posterior distributions with 94% HDI credible intervals |
 | **Prior knowledge** | Ignored or ad hoc | Formally incorporated via configurable prior distributions |
-| **Coding required** | Yes (R, Python, SAS) | No --- complete no-code interface |
+| **Coding required** | Yes (R, Python, SAS) | No, complete no-code interface |
 | **Time to results** | Weeks to months | Days |
 | **Model transparency** | Black box or consultant-dependent | Every assumption visible and auditable |
 | **Optimization** | Separate tool or manual process | Built-in scenario planning and budget optimization |
-| **Data validation** | Manual QA | AI-powered Data Validator with 10 specialized checks |
+| **Data validation** | Manual QA | Deterministic Data Validator with 8 check modules (34 checks) |
 | **Updates** | Expensive re-engagement | Re-run models as new data arrives |
 
 For a detailed comparison against specific tools (Meta's Robyn, Google's Meridian, consulting models), see the Competitor Comparison (ask us at https://getsimba.ai).
 
 ---
 
-## The PyMC-Marketing Foundation
+## The PyMC Foundation
 
-The platform is built on [PyMC-Marketing](../core-concepts/bayesian-modeling.md), the open-source Bayesian marketing science library maintained by its open-source contributors. This means:
+Simba is built on [PyMC](https://www.pymc.io/) by the team behind [PyMC-Marketing](../../resources/pymc-marketing.md). Its engine is its own PyMC code and does not import PyMC-Marketing, while sharing the same Bayesian conventions:
 
-- **Proven methodology.** PyMC-Marketing implements peer-reviewed Bayesian media mix modeling techniques used by leading data science teams worldwide.
-- **Active development.** The underlying engine benefits from continuous improvements by a global open-source community.
-- **No vendor lock-in.** The statistical methodology is open-source and transparent. The platform adds the no-code interface, workflow automation, AI-driven defaults, security infrastructure, and optimization engine on top.
-- **Extensibility.** For teams that want to go deeper, the PyMC-Marketing foundation means your models are compatible with the broader PyMC ecosystem.
+- **Proven methodology.** Peer-reviewed Bayesian media mix modeling conventions used by leading data science teams worldwide.
+- **Full transparency.** Every prior, transformation, likelihood, and posterior diagnostic is visible and auditable.
+- **No black box.** Simba pairs a transparent PyMC engine with a guided UI, deterministic Data Validator, Data Pipelines, scenario planning, and budget optimization.
+- **Ecosystem compatibility.** Models follow standard PyMC and PyMC-Marketing conventions, and the tutorial notebooks in this repository demonstrate equivalent workflows in Python.
 
 Learn more about the Bayesian approach in [Bayesian Modeling in Marketing](../core-concepts/bayesian-modeling.md).
 
@@ -91,9 +91,15 @@ Learn more about the Bayesian approach in [Bayesian Modeling in Marketing](../co
 
 ## The platform workflow
 
-The platform is organized around four main areas, accessible from the sidebar navigation:
+The platform is organized around five main areas, accessible from the sidebar navigation:
 
-### 1. Model Warehouse
+### 1. Data Pipelines
+
+Connect data warehouses (PostgreSQL, Amazon Athena, S3 Iceberg) or uploaded CSVs, build linear transformation recipes, and save versioned datasets for repeatable modeling and campaign ingestion.
+
+Read more: [Connect your warehouse](../integrations/connect-your-warehouse.md)
+
+### 2. Model Warehouse
 
 Your central hub for data management and model creation. Upload your CSV data, run the **Data Validator** to check for quality issues, configure your model through a 5-step wizard, and manage all your saved models, projects, and portfolios.
 

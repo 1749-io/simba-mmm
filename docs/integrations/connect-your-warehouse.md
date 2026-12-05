@@ -24,7 +24,7 @@ The builder lists only the sources the service can run. Other connectors (Snowfl
 
 ## Build a pipeline
 
-In the app, open **Data Pipelines** and create a pipeline. Drag a source onto the canvas, then add steps — filter, merge, aggregate, calculate, clean — and mark the step whose output is the dataset. Each step previews its output as you edit, so you can see the columns before anything is saved.
+In the app, open **Data Pipelines** and create a pipeline in the linear **Recipe Builder**. Choose a source (**Add source**), then add sequential transformation steps (filter, merge, aggregate, calculate, clean) whose final step produces the output dataset. Each step previews its output as you edit, so you can verify the columns before saving or running.
 
 ## Run it
 

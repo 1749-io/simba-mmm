@@ -85,7 +85,7 @@ Read more: [Adstock Settings](../core-concepts/adstock-effects.md)
 
 ### Saturation (Diminishing Returns)
 
-At some point, spending more on a channel yields diminishing returns. Saturation curves model this effect. The platform uses the tanh saturation function, configurable per channel.
+At some point, spending more on a channel yields diminishing returns. Saturation curves model this effect. The platform supports four saturation families (`tanh` by default, plus Michaelis-Menten, negative exponential, and generalized log), configurable per channel.
 
 Smart defaults estimate saturation parameters from the observed spend ranges in your data.
 
@@ -181,12 +181,12 @@ Congratulations — you have built, interpreted, and optimized your first Bayesi
 | **Model takes too long** | Large datasets or complex configurations increase run time. Try reducing the number of channels, using weekly instead of daily data, or disabling seasonality/trend. |
 | **Model status "Failed"** | Check the error message. Common causes: too few observations for the number of parameters, conflicting priors (e.g., very tight priors that disagree with data), or data quality issues the validator didn't catch. Fix the underlying issue and re-run. |
 | **Model status "Time Exceeded"** | The model exceeded maximum computation time. Simplify by reducing channels, using weekly data, or turning off optional features (seasonality, trend, weekly seasonality). |
-| **R-hat warnings (> 1.1)** | The model did not fully converge. Try increasing the number of MCMC samples, simplifying the model (fewer channels, simpler priors), or checking for multicollinearity in your data. See [Measurement diagnostics](../platform-guide/measurement.md). |
+| **R-hat warnings (> 1.2 failure screen)** | The model did not fully converge (values < 1.05 are ideal; > 1.2 fails the convergence screen). Try increasing MCMC draws/tune, simplifying the model (fewer channels, simpler priors), or checking for multicollinearity in your data. See [Measurement diagnostics](../platform-guide/measurement.md). |
 | **Optimizer returns current allocation unchanged** | Channels may already be near-optimal, or per-channel constraints are too tight. Try widening the min/max bounds in the constraint step. |
 | **Poor model fit** | Review diagnostics and consider adding control variables, adjusting priors, or checking data quality. A poor fit often means the model is missing an important driver (seasonality, promotions, competitor activity). See [Model Diagnostics](../platform-guide/measurement.md). |
 | **Results seem unreasonable** | Check your priors and data. Common causes: overly vague priors allowing unrealistic coefficients, missing control variables that inflate channel credit, or data errors. See [Setting Priors](../platform-guide/model-configuration.md). |
 
-For additional help, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@1749.io**.
+For additional help, [open a GitHub issue](https://github.com/1749-io/simba-mmm/issues) or email **info@1749.io**.
 
 ---
 

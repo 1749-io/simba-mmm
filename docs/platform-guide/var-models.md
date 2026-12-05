@@ -169,7 +169,7 @@ After fitting, the Active Model page shows 7 tabs for VAR models.
 | 1 | **7 result tabs** | Coefficients (Sigma), Model Stats (SquareGantt), AvM (BookOpen), Residuals (GitCommitHorizontal), Impulse Response (TrendingUp), Variance Decomposition (PieChart), Long-Run Effects (TrendingUp) |
 | 2 | **Coefficient matrix** | Table showing all VAR coefficients: lag_coefs (variable interactions), exog_coefs (media effects), alpha (intercepts), noise_chol (covariance structure) |
 | 3 | **Color coding** | Green background = positive coefficient, Red background = negative coefficient |
-| 4 | **Convergence indicator** | r_hat < 1.05 indicates good convergence. Values > 1.1 suggest sampling issues that may require more warmup iterations or simpler priors. |
+| 4 | **Convergence indicator** | R-hat values at or below 1.2 pass the convergence screen (a necessary screen, not a guarantee of good convergence); values above 1.2 fail the screen and suggest sampling issues that call for more warmup/draws or a simpler model specification. |
 
 ### Coefficients Tab
 

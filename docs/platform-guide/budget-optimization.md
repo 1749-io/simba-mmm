@@ -58,6 +58,14 @@ The optimizer maximizes: **E[response] --- gamma x STD[response]** across all po
 
 > **Technical note:** The UI gamma range (0 --- 1) is scaled internally before optimization. Even small gamma values produce meaningful diversification because the penalty is applied to the standard deviation of the full posterior distribution.
 
+**Objective & Marginal Engine:**
+
+In Step 1 you can optimize for **Maximize Revenue** or **Maximize Profit** (using a model-level operating margin and a `$1` marginal return hurdle so spend stops where marginal profit turns negative). You can also switch between the full posterior **SLSQP** solver and the **Marginal Engine** for fast marginal-return allocation.
+
+**Channel Group Bounds & Saved Runs:**
+
+In Step 3 you can define **Channel Group Bounds** (combined minimum and maximum spend constraints across groups of channels, such as Upper Funnel or Paid Social) alongside per-channel bounds. Every completed optimization is persisted under **Saved Runs** so you can revisit, compare, and export past allocation plans at any time.
+
 ---
 
 ### Step 2: Configure Channel Costs

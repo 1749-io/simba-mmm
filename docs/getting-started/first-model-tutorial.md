@@ -45,7 +45,7 @@ If the semantic matcher doesn't auto-classify a column correctly, you can drag i
 
 ## Step 3: Run the Data Validator
 
-After uploading, click **Run Data Validator**. The [Data Validator](../platform-guide/data-auditor.md) runs 10 automated checks on your data:
+After uploading, click **Run Data Validator**. The [Data Validator](../platform-guide/data-auditor.md) runs 8 deterministic check modules (34 checks) in seconds on your data, including:
 
 - **Schema validation** — correct column types, no blanks
 - **Frequency diagnostics** — confirms weekly periodicity

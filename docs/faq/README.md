@@ -8,7 +8,7 @@
 
 Marketing mix modeling is a statistical analysis technique that measures the impact of marketing activities on sales and other business outcomes. Unlike digital attribution (which tracks individual user journeys), MMM uses aggregate time-series data to determine how much each marketing channel contributes to your business results.
 
-The platform uses **Bayesian MMM** powered by PyMC-Marketing, which provides causal attribution while accounting for saturation effects, adstock (carryover), and seasonality.
+The platform uses **Bayesian MMM** built on PyMC by the team behind PyMC-Marketing, providing causal attribution while accounting for saturation effects, adstock (carryover), and configurable seasonality.
 
 → [Learn more about MMM](../core-concepts/marketing-mix-modeling.md)
 
@@ -16,14 +16,14 @@ The platform uses **Bayesian MMM** powered by PyMC-Marketing, which provides cau
 
 ### How is the platform different from other MMM tools?
 
-The platform is built on the open-source [PyMC-Marketing](https://www.pymc-marketing.io/) framework — meaning **full transparency, no black boxes**. You can inspect every prior, every model parameter, and every assumption behind your results.
+The platform is built on open-source [PyMC](https://www.pymc.io/) by the team behind [PyMC-Marketing](https://www.pymc-marketing.io/), with **full transparency and no black boxes**. You can inspect every prior, every model parameter, and every assumption behind your results.
 
 Key differentiators:
-- **Fully transparent** — inspect the actual Bayesian models driving your ROI
-- **No-code interface** — configure complex Bayesian models without writing code
-- **Data Validator** — automated data validation before modeling
-- **Scenario planning** — test budget decisions with uncertainty bands before spending
-- **Risk-adjusted optimization** — budget allocation that accounts for diminishing returns and carryover
+- **Fully transparent**: inspect the actual Bayesian models driving your ROI
+- **No-code interface**: configure complex Bayesian models without writing code
+- **Data Validator**: deterministic data quality checks before modeling
+- **Scenario planning**: test budget decisions with uncertainty bands before spending
+- **Risk-adjusted optimization**: budget allocation that accounts for diminishing returns and carryover
 
 → [What is Simba?](../getting-started/what-is-simba.md)
 
@@ -45,7 +45,7 @@ The platform is built for:
 
 ### Do I need coding or statistics experience?
 
-No. The platform’s interface lets you configure Bayesian models, set priors, and run optimizations without writing any code. **Smart defaults** and an **Data Validator** guide you through the process, so you can build reliable models even if you're new to marketing science.
+No. The platform’s interface lets you configure Bayesian models, set priors, and run optimizations without writing any code. **Smart defaults** and the **Data Validator** guide you through the process, so you can build reliable models even if you're new to marketing science.
 
 For teams that want deeper statistical control, the platform exposes all model parameters for fine-tuning.
 
@@ -64,7 +64,7 @@ At minimum, you need:
 
 ### Can I try the platform before committing?
 
-Yes — the platform offers a **28-day free trial** you can start yourself: sign up, confirm your email and sign in. Every trial account starts with a sample model fitted on synthetic data, so you can explore results, the optimizer and the [MCP integration](../integrations/try-the-mcp.md) before uploading your own data. The trial includes 10 model fits, 10 optimizations and 10 scenarios per 30 days, and one saved model of your own beside the sample.
+Yes. The platform offers a **28-day free trial**: sign up, confirm your email, and sign in once your account is approved. Every trial account starts with a sample model fitted on synthetic data, so you can explore results, the optimizer, and the [MCP integration](../integrations/try-the-mcp.md) before uploading your own data. The trial includes 10 model fits, 10 optimizations, and 10 scenarios per 30 days, and 1 saved model of your own beside the sample.
 
 → [Start free](https://demo.simba-mmm.com/users/signup) · [Book a demo](https://calendly.com/niall-oulton)
 
@@ -80,20 +80,20 @@ Bayesian modeling is a statistical approach that combines observed data with pri
 
 → [Bayesian Modeling Explained](../core-concepts/bayesian-modeling.md)
 
-### What is PyMC-Marketing?
+### What is PyMC-Marketing, and how does Simba relate to it?
 
-PyMC-Marketing is the leading open-source library for Bayesian marketing analytics. The platform is built on top of PyMC-Marketing, which means:
+PyMC-Marketing is the leading open-source Python library for Bayesian marketing analytics. Simba is built on **PyMC** by the team behind PyMC-Marketing; Simba runs its own PyMC modeling engine and does not import PyMC-Marketing, while sharing the same statistical conventions:
 
 - The modeling methodology is **open-source and peer-reviewed**
-- You benefit from **continuous community improvements**
-- There's **no vendor lock-in** — your modeling logic is built on open foundations
+- Models use transparent priors, adstock, saturation, and lift tests as likelihood observations
+- There is **no black box**: every parameter and assumption is inspectable
 - Full **scientific rigor** backed by decades of Bayesian statistics research
 
 → [PyMC-Marketing and the platform](../../resources/pymc-marketing.md)
 
 ### How does the Data Validator work?
 
-After uploading a CSV, choose **Start Validator Agent** and choose a validation AI model to request a data review. The agent reports issues and suggestions for you to inspect before modeling. Uploading alone does not start the agent, and its findings do not certify that the data is suitable for causal inference.
+After uploading a CSV, click **Run Data Validator** to run 8 deterministic check modules (34 checks) in seconds. It reports ranked issues and actionable fixes to inspect before modeling. Uploading alone does not run validation, and its findings do not certify that the data is suitable for causal inference.
 
 → [Data Validator Guide](../platform-guide/data-auditor.md)
 
@@ -131,13 +131,13 @@ Your data is stored encrypted, with access isolated per project. Enterprise cust
 
 ### What plans are available?
 
-The platform currently offers **Enterprise** (full platform with dedicated support) and **Managed** (done-for-you modeling by PhD statisticians). Self-service tiers for individual analysts and smaller teams are coming soon.
+Simba offers **Platform** ($2,000/month), **Platform + AI Agent MCP** ($2,500/month), each including 1 user ($250/month per additional user, USD), plus **Custom Models & Enterprise** for teams wanting bespoke model development or custom SLAs.
 
 → [Pricing & Plans](../pricing/README.md)
 
 ### Is there a free trial?
 
-Yes — a 28-day free trial with full platform access, 10 saved models, 10 optimizations, and 10 scenarios. No setup fees.
+Yes, a 28-day free trial with core platform access, 1 saved model of your own (the sample model does not count), 10 model fits, 10 optimizations, and 10 scenarios per 30 days. No credit card or setup fees.
 
 ### Can I cancel anytime?
 
@@ -154,4 +154,4 @@ Yes. All plans can be canceled at any time with no cancellation fees.
 
 ---
 
-*Can't find what you're looking for? [Open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email info@1749.io.*
+*Can't find what you're looking for? [Open a GitHub issue](https://github.com/1749-io/simba-mmm/issues) or email info@1749.io.*
