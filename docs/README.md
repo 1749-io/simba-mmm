@@ -4,7 +4,7 @@
 
 **A guide to Bayesian marketing mix modeling, from your first upload to budget recommendations.**
 
-Simply Bayesian AI is a no-code MMM platform built on [PyMC](https://www.pymc.io/) by the team behind [PyMC-Marketing](https://www.pymc-marketing.io/). Every model is fully transparent, every prior is configurable, and every result includes calibrated uncertainty intervals.
+The platform supports no-code marketing mix modeling and is built on [PyMC](https://www.pymc.io/) by the team behind [PyMC-Marketing](https://www.pymc-marketing.io/). Every model is fully transparent, every prior is configurable, and every result includes calibrated uncertainty intervals.
 
 ---
 

@@ -7,7 +7,7 @@
 [![Built With](https://img.shields.io/badge/Built%20on-PyMC-orange)](https://www.pymc.io/)
 [![Security](https://img.shields.io/badge/Security-Cyber%20Essentials%20Certified-green)](#security--compliance)
 
-**Simply Bayesian AI is a no-code Bayesian Marketing Mix Modeling platform that measures media effectiveness, optimizes budgets, and forecasts marketing ROI.** Replace spreadsheets, fragmented models, and black-box vendors with one transparent, enterprise-ready platform.
+**Measure media effectiveness, optimize budgets, and forecast marketing ROI with Bayesian marketing mix modeling in the platform.** You can build and review models without writing code.
 
 Built on the open-source [PyMC](https://www.pymc.io/) framework, the platform combines the rigor of Bayesian statistics with an intuitive no-code interface — giving marketing teams enterprise-grade marketing mix modeling without writing a single line of code.
 

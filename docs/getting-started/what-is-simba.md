@@ -2,7 +2,7 @@
 
 # What is the platform? --- Bayesian Marketing Mix Modeling Platform
 
-Simply Bayesian AI is a no-code Bayesian Marketing Mix Modeling (MMM) platform built on [PyMC-Marketing](../core-concepts/bayesian-modeling.md), the leading open-source Bayesian marketing science framework. [Simply Bayesian AI](https://getsimba.ai) makes advanced econometric modeling accessible to marketers, analysts, and agencies without requiring programming skills or a PhD in statistics.
+You can build a Bayesian marketing mix model without writing code. [The platform](https://getsimba.ai) uses the statistical approach of [PyMC-Marketing](../core-concepts/bayesian-modeling.md), an open-source Bayesian marketing science framework.
 
 Marketing Mix Modeling answers the fundamental question every marketer faces: **which channels are actually driving results, and how should I allocate my budget?** the platform gives you those answers with full statistical transparency, uncertainty quantification, and actionable optimization recommendations.
 
