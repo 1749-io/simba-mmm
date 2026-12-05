@@ -7,7 +7,7 @@ After your account is approved, you can connect an AI assistant to your measurem
 ## 1. Start free
 
 1. Go to [demo.simba-mmm.com/users/signup](https://demo.simba-mmm.com/users/signup). Enter your email address and a password, or sign up with **Google** or **Microsoft**.
-2. If you signed up with email and password, confirm your email using the link in your inbox. Then wait for the account approval email before trying to sign in.
+2. If you signed up with email and password, confirm your email using the link in your inbox. New accounts wait for approval after sign-up. See [Account setup](../getting-started/account-setup.md#sign-up) for the full flow.
 3. Once your account is approved, sign in. Under **Models → Saved Models**, look in your Default Project for **Sample model (synthetic data)**. Its results, curves, optimizer and scenarios all work; the numbers describe a synthetic dataset, and the model says so wherever its name appears.
 
 ## 2. Connect an assistant
@@ -15,11 +15,21 @@ After your account is approved, you can connect an AI assistant to your measurem
 Open **Profile → Connected apps**. The **Connect an assistant** block at the top has everything a client needs.
 
 - **claude.ai and ChatGPT:** copy the **MCP server URL** (`https://demo.simba-mmm.com/mcp`), paste it into the assistant's connector settings and approve the connection on the platform’s consent screen. The connection then appears in the table below the block. Step by step: [claude.ai](./simba-mcp.md#claudeai-custom-connector-oauth), [ChatGPT](./simba-mcp.md#chatgpt-connector-oauth).
-- **Claude Code and Cursor:** create a key on the **API Keys** tab, then add the server to the client's MCP config. The config block is inside the prompt below, with the key as a placeholder. Step by step: [Claude Code](./simba-mcp.md#claude-code-key), [Cursor](./simba-mcp.md#cursor-key).
+- **Claude Code and Cursor:** create a key on the **API Keys** tab, then add the server to the client's MCP config. Put the key in your client configuration. The example blocks contain a placeholder. Step by step: [Claude Code](./simba-mcp.md#claude-code-key), [Cursor](./simba-mcp.md#cursor-key).
 
-## 3. Copy the set-up and test prompt
+<a id="3-copy-the-set-up-and-test-prompt"></a>
 
-Under the connection options is a **Set-up and test prompt** with a **Copy prompt** button. Paste it into your assistant. It does two things:
+## 3. Ask your first question
+
+With the connector enabled, paste this prompt into a new conversation:
+
+> List the models I can access. If you see **Sample model (synthetic data)**, show me its name. Use read-only tools.
+
+Seeing the sample model confirms the assistant can read your models. If it is missing, check that the connector is enabled, you signed in to the intended account and you are looking in the Default Project. The first OAuth connection starts with read scopes selected.
+
+## Try the full sample workflow
+
+Under the connection options, **Set-up and test prompt** has a **Copy prompt** button for a longer exercise. It includes an optimiser run and a scenario. These use planning allowances and create saved runs, so approve the planning permissions and choose to run this exercise when you are ready. Review the prompt before pasting it. It does two things:
 
 1. **Set-up.** It tells the assistant how it is connected (the URL, or the key and config) and asks it to confirm the connection by listing your models, where it should find the sample model.
 2. **A six-step workflow on the sample model.** Results (which channels drove revenue, ROI and contribution per channel, fit and convergence), response curves (which channel is nearest saturation, which has headroom), marginal ROI at today's spend, an optimizer run at the current budget, one scenario that moves 10% of the largest channel's spend to the channel with most headroom, and a description of the dataset behind the model.

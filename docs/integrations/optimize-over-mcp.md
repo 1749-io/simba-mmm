@@ -4,6 +4,12 @@ An agent can run the budget optimizer on a completed model, constrain it per cha
 
 Everything on this page is available through the API and through [Connect via MCP](./simba-mcp.md). The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) for the exact parameters of `run_optimizer`, `get_optimizer_results`, `list_runs`, `update_run` and `set_run_pinned`. The wizard that does the same in the app is described in [Budget optimization](../platform-guide/budget-optimization.md).
 
+## Before you run it
+
+- Choose a completed model and confirm the budget, currency, planning horizon, constraints and objective.
+- Check that the connected client has the `optimize` scope. Ask the person to approve the proposed inputs before starting the run. Starting a run uses a planning allowance and saves it to their account.
+- Review the proposed spend, expected outcomes and assumptions against the historical plan before applying a budget decision.
+
 ## Start a run
 
 Call `get_scenario_template` first: it returns the exact channel names the model uses (results are keyed by the activity column, for example `tv_activity`), the average cost per unit for `period_cpm`, and the model's stored `operating_margin` if it has one. Then start the run:

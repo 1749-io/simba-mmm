@@ -8,11 +8,22 @@ Connect your AI assistant to your measurement platform to read model results, co
 
 You configure data sources in the Simba application. With the appropriate permissions, an AI assistant or agent can use MCP to run a configured pipeline. Simba’s backend connects to the source and saves the output as a versioned dataset for marketing measurement.
 
-The connected server reports its version and supported tools. The generated [tool reference](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) lists the parameters and permissions for the current package release. Check the connected backend's capabilities before using a tool in a new workflow.
+Choose the client below, then [try a read-only check](#try-a-read-only-check). The [Simba MCP overview](./index.html) links to the task guides and the generated [tool reference](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md).
 
 ## Connect a client
 
-Two ways to authenticate, depending on the client. **A key** (create one under Profile → API Keys; choose its scopes, and it expires within a year) works everywhere. **OAuth** is for clients whose connector settings expect a sign-in flow: you approve the client on a consent screen, choose the scopes it gets, and can revoke it later under Profile → Connected apps. Tokens issued that way expire after an hour and renew for up to 30 days. Both give exactly the same access: the same scopes and the same refusals apply to a key and to an OAuth token.
+| Client | Connection in this guide | Setup |
+| --- | --- | --- |
+| Claude on the web | Hosted with OAuth | [Claude web setup](#claudeai-custom-connector-oauth) |
+| ChatGPT | Hosted with OAuth | [ChatGPT setup](#chatgpt-connector-oauth) |
+| Claude Desktop | Local with an API key | [Claude Desktop setup](#claude-desktop-local-key) |
+| Claude Code | Hosted with an API key | [Claude Code setup](#claude-code-key) |
+| Cursor | Hosted with an API key | [Cursor setup](#cursor-key) |
+| Claude API | Hosted with an API key | [Claude API setup](#claude-api-mcp-connector-key) |
+
+For **OAuth**, sign in to Simba and approve the scopes the client needs. On a first connection the read scopes start selected. Manage these connections in **Profile → Connected apps**. OAuth access tokens expire after an hour and can renew for up to 30 days.
+
+For an **API key**, create one in **Profile → API Keys** and choose only the scopes you need. The key expires within a year. For either method, the scopes you grant work within your account permissions.
 
 The hosted server for the demo deployment is `https://demo.simba-mmm.com/mcp`. Keep keys in your client's protected configuration, never in prompts, shared screenshots or source control.
 
@@ -20,9 +31,9 @@ The hosted server for the demo deployment is `https://demo.simba-mmm.com/mcp`. K
 
 1. In claude.ai, open **Settings → Connectors** and choose **Add custom connector**.
 2. Name it (for example "AI Agent MCP") and enter the server URL `https://demo.simba-mmm.com/mcp`. Leave the OAuth client fields empty: the connector registers itself.
-3. Click **Add**, then **Connect**. The platform opens. Sign in if you are not signed in (with your second factor, if you have one).
+3. Click **Add**, then **Connect**. Simba opens. Sign in if you are not signed in (with your second factor, if you have one).
 4. On the consent screen, the client name shown is the one the client registered. On a first connection only the read scopes (`read:models`, `read:results`) start ticked; a client you approved before starts with the scopes it already has. Tick the others the connection needs, then click **Approve**.
-5. Back in claude.ai the connector shows as connected. In a new chat, enable it and try "List my projects".
+5. Back in claude.ai the connector shows as connected. In a new chat, enable it and try [the read-only check](#try-a-read-only-check).
 
 To disconnect, revoke it under Profile → Connected apps in the platform, or remove the connector in claude.ai. Either way the client has to connect again.
 
@@ -101,6 +112,14 @@ The Messages API's MCP connector authenticates with a token passed in the reques
 
 Hosted clients cannot read a file from your computer through `csv_path`. Use the CSV content upload, or upload through the platform and select the existing dataset. Start with `get_data_schema` for the current CSV contract and limits.
 
+## Try a read-only check
+
+> List the models I can access. If you see **Sample model (synthetic data)**, show me its name. Use read-only tools.
+
+If you see the sample or one of your own models, the connection can read models. To follow the sample from sign-up, see [Get your first answer](./try-the-mcp.md).
+
+For setup problems, include the server version and tool names in a [public MCP issue](https://github.com/1749-io/simba-mcp/issues), without credentials or private data, or contact [info@1749.io](mailto:info@1749.io).
+
 ## Discover what your backend supports
 
 Call `get_backend_capabilities` before choosing model families, transformations, [coefficient priors](../core-concepts/priors-and-distributions.md) or workflow operations. It reads the connected backend's advertisements. An absent advertisement means **unknown**, not supported and not necessarily unsupported. Check the deployed backend version or contact your administrator before using an unadvertised feature.
@@ -142,12 +161,6 @@ A stale recipe version returns **412**: reload the current recipe, reconcile the
 For model results, begin with `sections="channel_summary,model_stats"`, then request additional evidence. Filter with `channels` and `max_grid_points` where applicable. Optional `max_response_bytes` returns **413** if the filtered JSON exceeds the limit, rather than presenting partial evidence. This check happens after backend download and excludes MCP envelope overhead. Study listings (runs, recipes, evaluations, decisions) return every row unless you pass `limit`; the response then carries `next_cursor`, which you send back unchanged as `cursor` for the next page.
 
 Releases so far have kept existing tool names, required inputs and default payloads, and have added new tools and response fields rather than changing existing ones; each release states what it keeps. See the [release notes](https://github.com/1749-io/simba-mcp/releases) and the [architecture and compatibility guide](https://github.com/1749-io/simba-mcp/blob/main/docs/architecture.md).
-
-## Try a read-only check
-
-> Inspect my connected backend capabilities and list my studies for the project I select. Summarize available workflow operations and any unknown capabilities. Do not upload data, create a model or launch a run.
-
-For setup problems, include the server version and tool names in a [public MCP issue](https://github.com/1749-io/simba-mcp/issues), without credentials or private data, or contact [info@1749.io](mailto:info@1749.io).
 
 ## Next steps
 

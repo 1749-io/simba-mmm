@@ -141,6 +141,10 @@
     "title": "Connect AI & data",
     "links": [
       {
+        "title": "Simba MCP overview",
+        "path": "/docs/integrations/"
+      },
+      {
         "title": "Connect an AI assistant",
         "path": "/docs/integrations/simba-mcp.html"
       },
