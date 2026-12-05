@@ -85,7 +85,7 @@ Read more: [Adstock Settings](../core-concepts/adstock-effects.md)
 
 ### Saturation (Diminishing Returns)
 
-At some point, spending more on a channel yields diminishing returns. Saturation curves model this effect. The platform uses the tanh saturation function, configurable per channel.
+At some point, spending more on a channel yields diminishing returns. Saturation curves model this effect. The platform supports four saturation families (`tanh` by default, plus Michaelis-Menten, negative exponential, and generalized log), configurable per channel.
 
 Smart defaults estimate saturation parameters from the observed spend ranges in your data.
 

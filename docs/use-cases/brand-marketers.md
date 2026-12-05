@@ -45,8 +45,8 @@ Don't wait for quarterly reviews. The platform’s budget optimizer provides ong
 
 ## Recommended Plans
 
-- **Enterprise** — Full platform with dedicated support for marketing teams
-- **Managed** — Expert-driven modeling for teams without in-house data science
+- **Platform ($2,000/month)** or **Platform + AI Agent MCP ($2,500/month)** - Full self-serve Bayesian MMM and VAR platform for marketing teams (+$250/month per extra user).
+- **Custom Models & Enterprise** - Custom modeling and dedicated statistician support for teams without in-house data science.
 
 → [View Plans](../pricing/README.md) | [Get Started](../getting-started/quick-start-guide.md)
 

@@ -175,7 +175,7 @@ Additional analysis sections include:
 
 The Curves tab shows three types of response analysis:
 
-**Revenue Curves** --- Nonlinear response curves showing predicted revenue as a function of spend for each channel. These curves reflect the [tanh saturation function](../core-concepts/saturation-curves.md) combined with [adstock carryover](../core-concepts/adstock-effects.md). Current actual spend is marked on each curve, making it easy to see whether a channel is operating on the steep (underspending) or flat (saturated) portion of its curve.
+**Revenue Curves** - Nonlinear response curves showing predicted revenue as a function of spend for each channel. These curves reflect your selected [saturation function](../core-concepts/saturation-curves.md) (`tanh` default, Michaelis-Menten, negative exponential, or generalized log) combined with [adstock carryover](../core-concepts/adstock-effects.md). Current actual spend is marked on each curve, making it easy to see whether a channel is operating on the steep (underspending) or flat (saturated) portion of its curve.
 
 **Decay Curves** --- [Adstock](../core-concepts/adstock-effects.md) decay visualization showing how each channel's effect fades over time. The platform supports geometric and delayed adstock types --- there is no power law adstock.
 
@@ -189,7 +189,7 @@ A channel selector toolbar lets you choose which channels to display. A "Profit"
 |---|---------|-------------|
 | 17 | Channel toolbar | Multi-select channel filter and profit overlay toggle |
 | 18 | Long Run Effects toggle | Scales curves by VAR-derived long-run multipliers (appears only when VAR linked) |
-| 19 | Revenue curves | Tanh saturation curves with current spend markers per channel |
+| 19 | Revenue curves | Saturation curves (`tanh` default, plus Michaelis-Menten, negative exponential, or generalized log) with current spend markers per channel |
 | 20 | Marginal revenue | Slope of response curves with MR = MC = $1 breakeven line |
 
 ---
@@ -355,7 +355,7 @@ If your model results look unexpected, use the diagnostics to identify the issue
 
 | Diagnostic | What It Means | What to Do |
 |---|---|---|
-| **R-hat > 1.1** | The MCMC chains did not converge — parameter estimates may be unreliable | Increase the number of samples, simplify the model (fewer channels, remove correlated variables), or loosen overly tight priors |
+| **R-hat > 1.2** (legacy screen; < 1.05 ideal, > 1.05 warning) | Chains failed the legacy 1.2 R-hat screen, so parameter estimates may be unreliable | Increase the number of samples, simplify the model (fewer channels, remove correlated variables), or loosen overly tight priors |
 | **Low effective sample size (ESS < 200)** | The algorithm did not produce enough independent samples for reliable estimates | Increase sample count. If ESS remains low for specific parameters, those parameters may be poorly identified by the data |
 | **Poor posterior predictive fit** | The model's predictions do not closely match actual observed data | Add missing control variables (seasonality, trend, promotions, competitor activity), check for structural breaks in the data, or adjust priors that may be too constraining |
 | **Very wide credible intervals** | High uncertainty in channel effects — the data does not strongly constrain the estimate | This is honest reporting, not a flaw. Consider adding more data (longer time period), adding lift test calibration, or tightening priors based on domain knowledge |

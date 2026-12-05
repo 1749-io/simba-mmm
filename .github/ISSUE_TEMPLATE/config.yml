@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Documentation
-    url: https://github.com/nialloulton/simba-mmm/tree/main/docs
+    url: https://github.com/1749-io/simba-mmm/tree/main/docs
     about: Browse the Simba documentation for guides, tutorials, and reference material.
   - name: Platform website
     url: https://getsimba.ai

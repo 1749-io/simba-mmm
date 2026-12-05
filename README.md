@@ -55,7 +55,7 @@ Test budget scenarios before spending. Single-scenario prediction with uncertain
 Configure Bayesian priors, saturation curves, and adstock decay through an intuitive UI. Smart defaults auto-generate starting points based on your data and industry benchmarks. See [Model Configuration](docs/platform-guide/model-configuration.md).
 
 ### Automated Data Validation
-An AI-powered Data Validator checks your data across 10 validation categories before modeling — detecting anomalies, missing values, multicollinearity, and data quality issues. See [Data Validator](docs/platform-guide/data-auditor.md).
+A deterministic Data Validator checks your data across 8 check modules (34 checks) in seconds before modeling, detecting anomalies, missing values, multicollinearity, and data quality issues. See [Data Validator](docs/platform-guide/data-auditor.md).
 
 ### Portfolio & Multi-Brand Modeling
 Cross-brand and cross-client modeling for agencies and multi-brand organizations. Consistent methodology, comparable KPIs, centralized management. See [Portfolio Modeling](docs/use-cases/portfolio-modeling.md).

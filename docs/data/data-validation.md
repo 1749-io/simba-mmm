@@ -1,6 +1,6 @@
 # Data Validation — How the Data Validator Checks Your Data
 
-The platform includes an AI-powered Data Validator that checks your uploaded dataset against the requirements of a Bayesian Marketing Mix Model. It catches problems that would otherwise surface as poor model fit or unreliable results.
+The platform includes a deterministic Data Validator that checks your uploaded dataset against the requirements of a Bayesian Marketing Mix Model. It catches problems that would otherwise surface as poor model fit or unreliable results.
 
 ## Why Data Validation Matters
 
@@ -12,82 +12,68 @@ The Data Validator is not automatic. After uploading your data in the Warehouse 
 
 ## What It Checks
 
-The validator runs 10 specialized checks across your dataset:
+The validator runs 8 deterministic check modules (34 checks total) across your dataset:
 
-### 1. Schema Validation
+### 1. Structure
 
 Checks that your data structure is valid:
 
-- Date column is present and correctly formatted
-- KPI (revenue/sales) column detected
-- All columns have headers with consistent data types
-- No structural issues (merged cells, hidden characters, encoding problems)
+- Date, KPI (revenue/sales), and media columns detected and parsed cleanly
+- No duplicate rows, blank cells, negative media spend, or zero-variance columns
+- Consistent headers and data types across columns
 
-### 2. Frequency Diagnostics
+### 2. Frequency
 
 Analyzes time series cadence:
 
-- Confirms consistent weekly or daily intervals
-- Detects plan-spreading patterns (e.g., even weekly splits of monthly budgets)
+- Confirms consistent daily, weekly, or monthly intervals
+- Detects plan-spreading patterns (for example, even weekly splits of monthly budgets)
 - Identifies gaps in the date sequence
 
 ### 3. Alignment
 
-Checks that media and KPI variables align:
+Checks that spend and exposure variables align:
 
-- Date ranges match across all variables
-- No misaligned periods between spend and outcome data
+- Spend and exposure pairing across channels
+- Detects misaligned periods (spend > 0 while exposure = 0) and low Spearman correlation
+- Flags sparse campaigns with high shares of zero periods
 
-### 4. Multiplier Validation
+### 4. Multiplier
 
-Validates multiplier columns for panel or hierarchical data:
+Validates multiplier columns for revenue vs volume KPIs:
 
-- Checks multiplier column logic and consistency
-- Verifies scaling relationships
+- Detects revenue vs volume KPI structure
+- Checks multiplier variance (CV) and flags zero or negative values
 
-### 5. Controls Validation
+### 5. Controls
 
 Reviews control variables:
 
-- Appropriate variable types and variation
-- Sufficient coverage across the modeling period
+- Price series checks (negatives and > 20% period-to-period jumps)
+- Distribution bounds and promotion spikes
 
-### 6. Coverage Analysis
+### 6. Coverage
 
-Identifies gaps and inactive periods:
+Identifies sample size and activity gaps:
 
-- Missing values by column and time period
-- Zero-spend patterns and inactive channel periods
-- Channels with insufficient variation
+- Overall history length (< 52 rows error, < 104 rows warning)
+- Active media coverage percentage across channels
+- Hierarchy column coverage for multi-region or multi-brand files
 
-### 7. Outlier Detection
+### 7. Outliers
 
-Flags statistical outliers using IQR (interquartile range — the spread between the 25th and 75th percentile of values)-based methods:
+Flags statistical outliers and regime shifts:
 
-- Unusually high or low values on numeric columns
-- Values that may indicate data errors vs genuine business events
+- IQR-based spike detection (3x interquartile range bounds) on numeric columns
+- Structural breaks between halves of the dataset (> 50% mean shift)
 
-### 8. Multicollinearity
+### 8. Collinearity
 
-Analyzes correlation between media channels:
+Analyzes correlation and redundancy between variables:
 
-- Variance Inflation Factor (VIF) analysis — VIF measures how much each channel's spend pattern overlaps with other channels; high VIF means the model struggles to tell channels apart
-- Pairwise correlation detection between channels
-- Flags channels that always spend together (model cannot distinguish their effects)
-
-### 9. Leakage Detection
-
-Checks for data leakage:
-
-- Variables that could leak future information into the model
-- Columns that are derived from the target variable
-
-### 10. Documentation Audit
-
-Reviews column naming and documentation quality:
-
-- Column naming conventions
-- Descriptive header quality
+- Variance Inflation Factor (VIF) analysis (VIF 5-10 warning, VIF > 10 error)
+- Pairwise correlation detection (r > 0.9) and identical or duplicate columns
+- Flags channels that move together so closely that the model cannot separate their effects
 
 ## Interpreting Results
 

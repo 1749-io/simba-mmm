@@ -89,8 +89,8 @@ When clients ask "how does this work?", you can show them. Every [prior is visib
 
 ## Recommended Plans
 
-- **Enterprise** --- Full platform with multi-project support, team collaboration, and dedicated support.
-- **Managed** --- Full model development and strategy audits by PhD statisticians. Ideal for agencies that want expert backup.
+- **Platform ($2,000/month)** or **Platform + AI Agent MCP ($2,500/month)** - Full platform with multi-project support, team collaboration, and optional AI Agent MCP access (+$250/month per extra user).
+- **Custom Models & Enterprise** - Custom PyMC model development, multi-client deployment options, and dedicated statistician support for agencies that want expert backup.
 
 > [View Plans](../pricing/README.md) | [Book a Call](https://calendly.com/niall-oulton)
 

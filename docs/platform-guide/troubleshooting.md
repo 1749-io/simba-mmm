@@ -33,7 +33,7 @@ This page covers the most common issues users encounter in the platform, organiz
 | Model fitting takes very long (>2 hours) | Too many channels, daily data, or TVP priors | Reduce the number of channels (combine small ones), switch from daily to weekly data, or switch TVP priors back to static priors. TVP adds significant computation. |
 | Model fails / does not converge | Prior-data conflict, extreme outliers, or insufficient data | Check the error message. Common causes: (1) priors too tight — loosen sigma values, (2) extreme outliers distorting the likelihood — remove or cap them, (3) too few data points for the number of parameters. See [Priors and Distributions](../core-concepts/priors-and-distributions.md). |
 | Low effective sample size (ESS) warnings | Posterior is difficult to sample | Try increasing the number of MCMC samples (if available in advanced settings), or simplify the model (fewer channels, fewer TVP parameters). This is a sign the model is complex relative to the data. |
-| R-hat warnings (> 1.05 warning, > 1.2 failure screen) | Chains have not converged | Values below 1.05 are ideal, and Simba flags models above 1.2 as non-converged. Try: (1) loosening very tight priors, (2) removing highly correlated channels, (3) ensuring data has enough variation, or (4) increasing draws/tune. Re-fit after changes. |
+| R-hat warnings (> 1.05 warning, > 1.2 legacy screen) | Chains may not have converged | Values below 1.05 are ideal, and Simba flags models above 1.2 under its legacy R-hat screen (without declaring convergence below it). Try: (1) loosening very tight priors, (2) removing highly correlated channels, (3) ensuring data has enough variation, or (4) increasing draws/tune. Re-fit after changes. |
 
 ---
 

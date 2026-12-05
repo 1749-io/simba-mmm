@@ -46,7 +46,7 @@ The Bayesian equivalent of a confidence interval. Simba reports the **94% HDI (H
 ## D
 
 ### Data Validator
-Simba’s data validation system. Runs 10 specialized checks across your dataset covering schema integrity, frequency diagnostics, alignment, multiplier logic, controls, coverage, outlier detection, multicollinearity, leakage, and documentation quality. Triggered by clicking **Run Data Validator** in the Model Warehouse configuration screen.
+Simba’s deterministic data validation system. Runs 8 check modules (34 checks) in seconds across your dataset covering structure, frequency, alignment, multiplier logic, controls, coverage, outliers, and collinearity. Triggered by clicking **Run Data Validator** in the Model Warehouse configuration screen.
 
 ### Decay Rate
 The speed at which the impact of advertising diminishes over time. A high decay rate means the effect fades quickly (typical of digital ads); a low decay rate means the effect persists (typical of TV). Configured per channel in Simba via a Beta prior. See [Adstock Effects](../docs/core-concepts/adstock-effects.md).
