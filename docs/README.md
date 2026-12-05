@@ -1,8 +1,10 @@
-# Simba Documentation
+<a id="simba-documentation"></a>
 
-**The complete guide to Bayesian Marketing Mix Modeling with Simba** --- from first upload to optimized budget recommendations.
+# Simply Bayesian AI Documentation
 
-Simba is a no-code MMM platform built on [PyMC](https://www.pymc.io/) by the team behind [PyMC-Marketing](https://www.pymc-marketing.io/). Every model is fully transparent, every prior is configurable, and every result includes calibrated uncertainty intervals.
+**A guide to Bayesian marketing mix modeling, from your first upload to budget recommendations.**
+
+Simply Bayesian AI is a no-code MMM platform built on [PyMC](https://www.pymc.io/) by the team behind [PyMC-Marketing](https://www.pymc-marketing.io/). Every model is fully transparent, every prior is configurable, and every result includes calibrated uncertainty intervals.
 
 ---
 
@@ -10,7 +12,7 @@ Simba is a no-code MMM platform built on [PyMC](https://www.pymc.io/) by the tea
 
 | I want to... | Start here |
 |---|---|
-| Understand what Simba does | [What is Simba?](./getting-started/what-is-simba.md) |
+| Understand what the platform does | [What is the platform?](./getting-started/what-is-simba.md) |
 | Build my first model | [Quick Start Guide](./getting-started/quick-start-guide.md) |
 | Try an AI assistant on the sample model | [Connect an assistant](./integrations/try-the-mcp.md) |
 | Connect agents to shared studies and models | [Connect via MCP](./integrations/simba-mcp.md) |
@@ -43,20 +45,20 @@ Simba is a no-code MMM platform built on [PyMC](https://www.pymc.io/) by the tea
 
 ## Getting Started
 
-New to Simba? Start here.
+New to the platform? Start here.
 
-- **[What is Simba?](./getting-started/what-is-simba.md)** --- Platform overview, who it's for, and how it compares to other MMM tools
+- **[What is the platform?](./getting-started/what-is-simba.md)** --- Platform overview, who it's for, and how it compares to other MMM tools
 - **[Quick Start Guide](./getting-started/quick-start-guide.md)** --- Build your first marketing mix model step by step
 - **[Your First Model (Tutorial)](./getting-started/first-model-tutorial.md)** --- Hands-on walkthrough with sample data
 - **[Account Setup](./getting-started/account-setup.md)** --- Registration, plans, and project configuration
 - **[Try the MCP](./integrations/try-the-mcp.md)** --- Start free, connect an AI assistant and test it on the sample model
-- **[Platform Overview](./getting-started/platform-overview.md)** --- Navigating the Simba interface: Model Warehouse, Active Model, Optimization, and Scenario Planner
+- **[Platform Overview](./getting-started/platform-overview.md)** --- Navigating the platform interface: Model Warehouse, Active Model, Optimization, and Scenario Planner
 
 ---
 
 ## Core Concepts
 
-The statistical and marketing foundations behind every Simba model. Read these to understand *why* the platform works the way it does.
+The statistical and marketing foundations behind every model built in the platform. Read these to understand *why* the platform works the way it does.
 
 | Concept | What you'll learn |
 |---|---|
@@ -75,7 +77,7 @@ The statistical and marketing foundations behind every Simba model. Read these t
 
 ## Platform Guide
 
-Step-by-step guides for every feature in the Simba interface.
+Step-by-step guides for every feature in the platform interface.
 
 ### Model Setup
 
@@ -119,7 +121,7 @@ Step-by-step guides for every feature in the Simba interface.
 
 ## Data
 
-Everything about preparing data for Simba --- from export to upload.
+Everything about preparing data for the platform --- from export to upload.
 
 - **[Data Requirements](./data/data-requirements.md)** --- What you need: CSV format (10 MB max), date column, target KPI, media + cost pairs, 52+ weeks recommended
 - **[Data Preparation](./data/data-preparation.md)** --- Cleaning, formatting, handling missing values, and time alignment
@@ -131,7 +133,7 @@ Everything about preparing data for Simba --- from export to upload.
 
 ## Use Cases
 
-How different teams and industries use Simba.
+How different teams and industries use the platform.
 
 - **[Brand Marketers](./use-cases/brand-marketers.md)** --- In-house teams measuring and optimizing cross-channel ROI
 - **[Agencies](./use-cases/agencies.md)** --- Multi-client management with portfolio modeling (includes Growth Dynamics case study)
@@ -149,14 +151,16 @@ How different teams and industries use Simba.
 ## Additional Resources
 
 - **[Glossary](../resources/glossary.md)** --- Definitions for MMM and Bayesian statistics terminology
-- **[PyMC-Marketing & Simba](../resources/pymc-marketing.md)** --- How the open-source foundation and platform relate
+- **[PyMC-Marketing and the platform](../resources/pymc-marketing.md)** --- How the open-source foundation and platform relate
 - **[Further Reading](../resources/further-reading.md)** --- Academic papers, articles, and external resources
 - **[FAQ](./faq/README.md)** --- Frequently asked questions
 - **[Pricing & Plans](./pricing/README.md)** --- Current plan details at [getsimba.ai](https://getsimba.ai)
 
 ---
 
-## How Simba Works
+<a id="how-simba-works"></a>
+
+## How the platform works
 
 ```
  CSV Upload ──→ Data Validator ──→ Model Configuration ──→ Bayesian Fitting
@@ -185,4 +189,4 @@ How different teams and industries use Simba.
 
 ---
 
-<sub>Documentation for [Simba](https://getsimba.ai) --- Bayesian Marketing Mix Modeling platform.</sub>
+<sub>Documentation for [Simply Bayesian AI](https://getsimba.ai) --- Bayesian Marketing Mix Modeling platform.</sub>

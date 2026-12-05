@@ -1,6 +1,6 @@
 # Pricing & Plans
 
-Simba offers flexible plans designed to match your organization's needs.
+The platform offers flexible plans designed to match your organization's needs.
 
 ---
 
@@ -22,7 +22,7 @@ Simba offers flexible plans designed to match your organization's needs.
 
 **For teams that want hands-off, expert-driven marketing mix modeling.**
 
-- Simba's team of **PhD statisticians** builds, validates, and maintains your models
+- The platform’s team of **PhD statisticians** builds, validates, and maintains your models
 - Full platform access plus expert model configuration and interpretation
 - Regular reporting cadence tailored to your business
 - Strategic consultation on media optimization
@@ -92,4 +92,4 @@ For specific pricing, visit [getsimba.ai](https://getsimba.ai) or contact our sa
 
 ---
 
-*See also: [What is Simba?](../getting-started/what-is-simba.md) | [Account Setup](../getting-started/account-setup.md) | [FAQ](../faq/README.md)*
+*See also: [What is the platform?](../getting-started/what-is-simba.md) | [Account Setup](../getting-started/account-setup.md) | [FAQ](../faq/README.md)*

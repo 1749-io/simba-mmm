@@ -8,7 +8,7 @@ Standard Marketing Mix Models measure short-term media impact: the incremental r
 
 ## The VAR Analysis Trio
 
-When you build a VAR model in Simba, the results page includes seven tabs. The last three --- **Impulse Response**, **Variance Decomposition**, and **Long-Run Effects** --- form a connected analysis workflow for understanding long-term marketing impact.
+When you build a VAR model in the platform, the results page includes seven tabs. The last three --- **Impulse Response**, **Variance Decomposition**, and **Long-Run Effects** --- form a connected analysis workflow for understanding long-term marketing impact.
 
 ![VAR model tab bar](./images/lte-var-tabs.png)
 
@@ -239,7 +239,7 @@ Long-term effects fundamentally change how you think about [budget optimization]
 
 **Platform guides:**
 
-- [VAR Models](./var-models.md) --- Building, configuring, and linking VAR models in Simba
+- [VAR Models](./var-models.md) --- Building, configuring, and linking VAR models in the platform
 - [Budget Optimization](./budget-optimization.md) --- How long-term effects influence allocation decisions
 - [Model Creation Wizard](./model-creation-wizard.md) --- Step-by-step model setup including VAR configuration
 - [Measurement](./measurement.md) --- Channel attribution and results interpretation

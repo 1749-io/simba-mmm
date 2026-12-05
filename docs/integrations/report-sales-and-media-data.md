@@ -1,12 +1,12 @@
 # Report sales and media data
 
-Simba can report the data you uploaded, not only a fitted model's results. You can ask for any date window, at any grain, and by brand, channel or market. For example: "store sales and TV spend in the North region for August, by week." Fitted model results can also be cut to a date window. Their channel summary is recalculated for that window, not filtered.
+The platform can report the data you uploaded, not only a fitted model's results. You can ask for any date window, at any grain, and by brand, channel or market. For example: "store sales and TV spend in the North region for August, by week." Fitted model results can also be cut to a date window. Their channel summary is recalculated for that window, not filtered.
 
 Both features are available through the API and through [Connect via MCP](./simba-mcp.md). The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) for the exact parameters of `get_data_report`, `upload_data` and `get_model_results`.
 
 ## Declare what each column is
 
-A report needs to know what each column means: the KPI, a brand, a spend line, a price. **Simba never guesses this from a column name.** You declare column roles once, when you upload the data, or with each report request.
+A report needs to know what each column means: the KPI, a brand, a spend line, a price. **The platform never guesses this from a column name.** You declare column roles once, when you upload the data, or with each report request.
 
 Only three names are recognised without a declaration, because the data schema itself defines them:
 

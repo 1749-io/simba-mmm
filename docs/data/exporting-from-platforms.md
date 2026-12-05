@@ -1,6 +1,6 @@
 # Exporting Data from Ad Platforms
 
-Simba needs time-series marketing data in CSV format. This guide covers how to export the right data from common advertising platforms and prepare it for upload.
+The platform needs time-series marketing data in CSV format. This guide covers how to export the right data from common advertising platforms and prepare it for upload.
 
 For the target format, see [Data Requirements](./data-requirements.md). For cleaning and formatting, see [Data Preparation](./data-preparation.md).
 
@@ -13,7 +13,7 @@ Regardless of platform, you need:
 - **Weekly or daily granularity** — one row per time period per channel
 - **Consistent date ranges** — all channels should cover the same time period
 - **Spend and/or impressions** — at minimum, the amount spent per period
-- **Campaign-level or channel-level aggregation** — Simba models at the channel level, not the individual ad level
+- **Campaign-level or channel-level aggregation** — the platform models at the channel level, not the individual ad level
 
 > **Tip:** Export at least 2 years (104 weeks) of data when possible. More data gives the model more signal to separate [seasonality](../core-concepts/seasonality.md) from media effects.
 
@@ -29,7 +29,7 @@ Regardless of platform, you need:
 4. Set segmentation to **Week** (not day, unless you want daily granularity)
 5. Download as CSV
 
-**What to use in Simba:**
+**What to use in the platform:**
 - Use **Cost** as your spend column (e.g., `google_ads_spend`)
 - Or use **Impressions** if you prefer impression-based modeling
 - Aggregate campaigns into a single `google_ads_spend` column unless you want to model campaigns separately (e.g., branded vs. generic search)
@@ -52,7 +52,7 @@ Regardless of platform, you need:
 5. Set breakdown to **Time → Week**
 6. Export as CSV
 
-**What to use in Simba:**
+**What to use in the platform:**
 - Use **Amount Spent** as your spend column (e.g., `facebook_spend` or `meta_spend`)
 - Or use **Impressions** for impression-based modeling
 - Combine Facebook and Instagram into one column, or keep them separate if you want separate attribution
@@ -75,13 +75,13 @@ GA4 is typically used for the **revenue / KPI column**, not for media spend.
 4. Set the date range to match your media data
 5. Export as CSV
 
-**What to use in Simba:**
+**What to use in the platform:**
 - Use **Purchase Revenue** as your `revenue` column (target KPI)
 - Or use transaction count / conversion count if revenue is not available
 
 **Watch out for:**
 - GA4 revenue is based on web/app tracking — it may not capture all sales channels (e.g., in-store, phone orders). If you have a separate sales system, use that for total revenue instead.
-- GA4 attribution models may pre-allocate revenue to channels — Simba needs **total** revenue, not channel-attributed revenue
+- GA4 attribution models may pre-allocate revenue to channels — the platform needs **total** revenue, not channel-attributed revenue
 
 ---
 
@@ -94,7 +94,7 @@ GA4 is typically used for the **revenue / KPI column**, not for media spend.
 3. Export columns: **Campaign Name**, **Cost**, **Impressions**
 4. Download as CSV
 
-Use **Cost** as `tiktok_spend` in Simba.
+Use **Cost** as `tiktok_spend` in the platform.
 
 ---
 
@@ -107,7 +107,7 @@ Use **Cost** as `tiktok_spend` in Simba.
 3. Metrics: **Revenue (Media Cost)**, **Impressions**
 4. Set the date range and export as CSV
 
-Aggregate to a single `display_spend` or `programmatic_spend` column for Simba, or split by channel type (display, video, native).
+Aggregate to a single `display_spend` or `programmatic_spend` column for the platform, or split by channel type (display, video, native).
 
 ---
 
@@ -140,7 +140,7 @@ OOH and audio data typically come from your media agency.
 - For OOH: face count, panel count, or estimated impressions
 - For audio (radio, podcasts, Spotify): impressions or spend
 
-These channels typically have longer [adstock](../core-concepts/adstock-effects.md) decay — Simba's Smart Defaults account for this.
+These channels typically have longer [adstock](../core-concepts/adstock-effects.md) decay — the platform’s Smart Defaults account for this.
 
 ---
 

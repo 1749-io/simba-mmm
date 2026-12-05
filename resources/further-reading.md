@@ -1,6 +1,6 @@
 # Further Reading — Papers, Articles, and External Resources
 
-A curated collection of resources for deeper learning about marketing mix modeling, Bayesian statistics, and the methodologies behind Simba.
+A curated collection of resources for deeper learning about marketing mix modeling, Bayesian statistics, and the methodologies behind the platform.
 
 ## Marketing Mix Modeling
 
@@ -26,7 +26,7 @@ A curated collection of resources for deeper learning about marketing mix modeli
 ### PyMC Resources
 
 - **[PyMC Documentation](https://www.pymc.io/projects/docs/en/latest/)** — Official documentation for the PyMC probabilistic programming library
-- **[PyMC-Marketing Documentation](https://www.pymc-marketing.io/)** — Documentation for the marketing-specific library that Simba is built on
+- **[PyMC-Marketing Documentation](https://www.pymc-marketing.io/)** — Documentation for the marketing-specific library that the platform is built on
 - **[PyMC Examples Gallery](https://www.pymc.io/projects/examples/en/latest/)** — Worked examples of Bayesian modeling with PyMC
 
 ## Media Effectiveness
@@ -45,7 +45,7 @@ A curated collection of resources for deeper learning about marketing mix modeli
 
 ## Open-Source MMM Tools
 
-- **[PyMC-Marketing](https://www.pymc-marketing.io/)** — The open-source Bayesian marketing analytics library (Simba's foundation)
+- **[PyMC-Marketing](https://www.pymc-marketing.io/)** — The open-source Bayesian marketing analytics library (the platform’s foundation)
 - **[Robyn by Meta](https://facebookexperimental.github.io/Robyn/)** — Meta's open-source MMM solution (R-based, ridge regression approach)
 - **[Meridian by Google](https://github.com/google/meridian)** — Google's open-source Bayesian MMM tool
 
@@ -59,4 +59,4 @@ A curated collection of resources for deeper learning about marketing mix modeli
 
 *Have a resource suggestion? [Let us know](https://github.com/nialloulton/simba-mmm/issues).*
 
-*See also: [Glossary](glossary.md) | [PyMC-Marketing & Simba](pymc-marketing.md) | [Core Concepts](../docs/core-concepts/README.md)*
+*See also: [Glossary](glossary.md) | [PyMC-Marketing and the platform](pymc-marketing.md) | [Core Concepts](../docs/core-concepts/README.md)*

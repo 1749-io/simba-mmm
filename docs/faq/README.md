@@ -8,13 +8,15 @@
 
 Marketing mix modeling is a statistical analysis technique that measures the impact of marketing activities on sales and other business outcomes. Unlike digital attribution (which tracks individual user journeys), MMM uses aggregate time-series data to determine how much each marketing channel contributes to your business results.
 
-Simba uses **Bayesian MMM** powered by PyMC-Marketing, which provides causal attribution while accounting for saturation effects, adstock (carryover), and seasonality.
+The platform uses **Bayesian MMM** powered by PyMC-Marketing, which provides causal attribution while accounting for saturation effects, adstock (carryover), and seasonality.
 
 → [Learn more about MMM](../core-concepts/marketing-mix-modeling.md)
 
-### How is Simba different from other MMM tools?
+<a id="how-is-simba-different-from-other-mmm-tools"></a>
 
-Simba is built on the open-source [PyMC-Marketing](https://www.pymc-marketing.io/) framework — meaning **full transparency, no black boxes**. You can inspect every prior, every model parameter, and every assumption behind your results.
+### How is the platform different from other MMM tools?
+
+The platform is built on the open-source [PyMC-Marketing](https://www.pymc-marketing.io/) framework — meaning **full transparency, no black boxes**. You can inspect every prior, every model parameter, and every assumption behind your results.
 
 Key differentiators:
 - **Fully transparent** — inspect the actual Bayesian models driving your ROI
@@ -23,13 +25,15 @@ Key differentiators:
 - **Scenario planning** — test budget decisions with uncertainty bands before spending
 - **Risk-adjusted optimization** — budget allocation that accounts for diminishing returns and carryover
 
-→ [What is Simba?](../getting-started/what-is-simba.md)
+→ [What is the platform?](../getting-started/what-is-simba.md)
 
 For a comparison against a specific tool, [talk to us](https://getsimba.ai).
 
-### Who is Simba for?
+<a id="who-is-simba-for"></a>
 
-Simba is built for:
+### Who is the platform for?
+
+The platform is built for:
 - **Brand marketers** who need to measure and optimize marketing ROI
 - **Marketing agencies** managing multiple client accounts and brands
 - **Data and analytics teams** who want rigorous statistical modeling without the coding overhead
@@ -41,7 +45,7 @@ Simba is built for:
 
 ### Do I need coding or statistics experience?
 
-No. Simba's interface lets you configure Bayesian models, set priors, and run optimizations without writing any code. **Smart defaults** and an **Data Validator** guide you through the process, so you can build reliable models even if you're new to marketing science.
+No. The platform’s interface lets you configure Bayesian models, set priors, and run optimizations without writing any code. **Smart defaults** and an **Data Validator** guide you through the process, so you can build reliable models even if you're new to marketing science.
 
 For teams that want deeper statistical control, the platform exposes all model parameters for fine-tuning.
 
@@ -56,9 +60,11 @@ At minimum, you need:
 
 → [Data Requirements](../data/data-requirements.md)
 
-### Can I try Simba before committing?
+<a id="can-i-try-simba-before-committing"></a>
 
-Yes — Simba offers a **28-day free trial** you can start yourself: sign up, confirm your email and sign in. Every trial account starts with a sample model fitted on synthetic data, so you can explore results, the optimizer and the [MCP integration](../integrations/try-the-mcp.md) before uploading your own data. The trial includes 10 model fits, 10 optimizations and 10 scenarios per 30 days, and one saved model of your own beside the sample.
+### Can I try the platform before committing?
+
+Yes — the platform offers a **28-day free trial** you can start yourself: sign up, confirm your email and sign in. Every trial account starts with a sample model fitted on synthetic data, so you can explore results, the optimizer and the [MCP integration](../integrations/try-the-mcp.md) before uploading your own data. The trial includes 10 model fits, 10 optimizations and 10 scenarios per 30 days, and one saved model of your own beside the sample.
 
 → [Start free](https://demo.simba-mmm.com/users/signup) · [Book a demo](https://calendly.com/niall-oulton)
 
@@ -76,14 +82,14 @@ Bayesian modeling is a statistical approach that combines observed data with pri
 
 ### What is PyMC-Marketing?
 
-PyMC-Marketing is the leading open-source library for Bayesian marketing analytics. Simba is built on top of PyMC-Marketing, which means:
+PyMC-Marketing is the leading open-source library for Bayesian marketing analytics. The platform is built on top of PyMC-Marketing, which means:
 
 - The modeling methodology is **open-source and peer-reviewed**
 - You benefit from **continuous community improvements**
 - There's **no vendor lock-in** — your modeling logic is built on open foundations
 - Full **scientific rigor** backed by decades of Bayesian statistics research
 
-→ [PyMC-Marketing & Simba](../../resources/pymc-marketing.md)
+→ [PyMC-Marketing and the platform](../../resources/pymc-marketing.md)
 
 ### How does the Data Validator work?
 
@@ -91,9 +97,11 @@ After uploading a CSV, choose **Start Validator Agent** and choose a validation 
 
 → [Data Validator Guide](../platform-guide/data-auditor.md)
 
-### What channels does Simba support?
+<a id="what-channels-does-simba-support"></a>
 
-Simba can model any marketing channel where you have time-series data: TV, digital display, paid social, paid search, OOH, video, audio/radio, email, print, and affiliate marketing.
+### What channels does the platform support?
+
+The platform can model any marketing channel where you have time-series data: TV, digital display, paid social, paid search, OOH, video, audio/radio, email, print, and affiliate marketing.
 
 → [Supported Channels](../data/supported-channels.md)
 
@@ -105,9 +113,11 @@ Your data is encrypted at rest and in transit using industry-standard protocols,
 
 → [Security Overview](../security/README.md)
 
-### Is Simba GDPR compliant?
+<a id="is-simba-gdpr-compliant"></a>
 
-Yes. Simba is compliant with applicable data protection regulations. We practice strict data minimization and work with aggregated marketing data only --- no personally identifiable information is required.
+### Is the platform GDPR compliant?
+
+Yes. The platform is compliant with applicable data protection regulations. We practice strict data minimization and work with aggregated marketing data only --- no personally identifiable information is required.
 
 → [Security Overview](../security/README.md)
 
@@ -121,7 +131,7 @@ Your data is stored encrypted, with access isolated per project. Enterprise cust
 
 ### What plans are available?
 
-Simba currently offers **Enterprise** (full platform with dedicated support) and **Managed** (done-for-you modeling by PhD statisticians). Self-service tiers for individual analysts and smaller teams are coming soon.
+The platform currently offers **Enterprise** (full platform with dedicated support) and **Managed** (done-for-you modeling by PhD statisticians). Self-service tiers for individual analysts and smaller teams are coming soon.
 
 → [Pricing & Plans](../pricing/README.md)
 

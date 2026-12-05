@@ -1,6 +1,6 @@
 # Halo Effects --- Cross-Brand Marketing Impact
 
-> **In brief:** Halo effects measure how one brand's marketing lifts another brand's sales — cross-brand spillover that is invisible without explicit modeling. In Simba, halo and trademark channels are tagged during setup and handled with special priors to capture portfolio-wide impact.
+> **In brief:** Halo effects measure how one brand's marketing lifts another brand's sales — cross-brand spillover that is invisible without explicit modeling. In the platform, halo and trademark channels are tagged during setup and handled with special priors to capture portfolio-wide impact.
 
 In a multi-brand portfolio, advertising for one brand can lift sales of related brands. This cross-brand spillover is called a **halo effect**, and modeling it correctly is essential for accurate portfolio-level budget optimization.
 
@@ -32,13 +32,15 @@ Without modeling halo effects, cross-brand impact is invisible to the measuremen
 
 ---
 
-## How Simba Models Halo Effects
+<a id="how-simba-models-halo-effects"></a>
 
-Simba captures cross-brand impact through two distinct channel types, each handled differently in both the model and the optimizer.
+## How the platform Models Halo Effects
+
+The platform captures cross-brand impact through two distinct channel types, each handled differently in both the model and the optimizer.
 
 ### Halo Channels
 
-A **halo channel** is a media channel whose spend for one brand generates incremental lift for other brands in the portfolio. In Simba's implementation:
+A **halo channel** is a media channel whose spend for one brand generates incremental lift for other brands in the portfolio. In the platform’s implementation:
 
 - **Excluded from auto-prior calculation**: When smart priors are calculated, halo channels are excluded from the cost-share-based coefficient estimation. Instead, they receive a fixed small coefficient (mean = 0.005) with higher uncertainty (sigma = 0.1) to let the data determine their actual impact.
 - **Excluded from optimization**: In the portfolio optimizer, halo channels are held at fixed spend levels rather than being optimized. This is because their cross-brand effect is already captured in other brands' models --- optimizing them directly would risk double-counting.
@@ -49,7 +51,7 @@ A **halo channel** is a media channel whose spend for one brand generates increm
 
 A **trademark channel** represents masterbrand, portfolio-level, or corporate advertising that benefits multiple brands simultaneously. Unlike halo channels (which are brand-specific spillover), trademark channels are portfolio-wide investments.
 
-In Simba's implementation:
+In the platform’s implementation:
 
 - **Reduced priors**: Smart priors for trademark channels are set to 25% (one-quarter) of the standard calculated coefficient and sigma. This reflects the expectation that any single brand captures only a fraction of the total trademark impact.
 - **Shared optimization**: In the portfolio optimizer, trademark channels are deduplicated into "virtual" channels (e.g., `trademark_tv_brand`). The optimizer allocates one shared budget that benefits all brands in the portfolio.
@@ -75,7 +77,9 @@ In Simba's implementation:
 
 ---
 
-## Configuration in Simba
+<a id="configuration-in-simba"></a>
+
+## Configuration in the platform
 
 Halo and trademark channels are configured during model setup in the **Model Details** step:
 
@@ -142,8 +146,8 @@ Portfolio features, including halo and trademark channel modeling, are available
 
 ## Key Takeaways
 
-- **Halo channels** create cross-brand spillover. Simba excludes them from auto-prior calculation (fixed small coefficient) and from optimization (fixed spend) to prevent double-counting.
-- **Trademark channels** are portfolio-wide investments. Simba reduces their per-brand priors to 25% and optimizes them as shared virtual channels with response summed across all brands.
+- **Halo channels** create cross-brand spillover. The platform excludes them from auto-prior calculation (fixed small coefficient) and from optimization (fixed spend) to prevent double-counting.
+- **Trademark channels** are portfolio-wide investments. The platform reduces their per-brand priors to 25% and optimizes them as shared virtual channels with response summed across all brands.
 - Without halo/trademark modeling, cross-brand channels are systematically undervalued, leading to suboptimal portfolio allocation.
 - Configuration happens in the **Model Details** step, with visual indicators in the Prior Builder.
 - The full portfolio impact is realized in the **Portfolio Optimizer**, which aggregates brand-level effects for trademark channels and holds halo channels at fixed spend.

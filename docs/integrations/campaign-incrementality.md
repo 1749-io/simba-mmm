@@ -1,10 +1,10 @@
 # Campaign incrementality
 
-Simba measures incrementality at **channel** level. **Campaign incrementality** pushes that result down to the campaigns and ad sets behind each channel, so an incremental ROAS sits beside the platform's own ROAS and last-click ROAS for every campaign, on one window and one currency. It needs [campaign data](./campaign-data.md) and a saved campaign map.
+The platform measures incrementality at **channel** level. **Campaign incrementality** pushes that result down to the campaigns and ad sets behind each channel, so an incremental ROAS sits beside the platform's own ROAS and last-click ROAS for every campaign, on one window and one currency. It needs [campaign data](./campaign-data.md) and a saved campaign map.
 
 ## The assumption, first
 
-For each model channel over a window, Simba computes an **incrementality factor**:
+For each model channel over a window, the platform computes an **incrementality factor**:
 
 ```
 factor(channel) = the model's incremental revenue for the channel
@@ -13,7 +13,7 @@ factor(channel) = the model's incremental revenue for the channel
 
 Each campaign's incremental ROAS is **that factor × its own platform ROAS**, so campaign incremental revenue always adds up to the channel's. The platform supplies the split between campaigns; the model supplies the level.
 
-**This assumes the platform over-credits every campaign in a channel equally. It does not.** Platforms over-credit retargeting and brand search more than prospecting, so a single factor flatters them: a brand campaign's incremental ROAS here is optimistic. Simba warns when brand or retargeting campaigns (by name) share a channel with others, and every row says how it was made. Nothing on this page is a causal per-campaign measurement.
+**This assumes the platform over-credits every campaign in a channel equally. It does not.** Platforms over-credit retargeting and brand search more than prospecting, so a single factor flatters them: a brand campaign's incremental ROAS here is optimistic. The platform warns when brand or retargeting campaigns (by name) share a channel with others, and every row says how it was made. Nothing on this page is a causal per-campaign measurement.
 
 Three things make the number honest where it matters:
 

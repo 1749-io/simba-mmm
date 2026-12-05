@@ -1,6 +1,6 @@
 # Data Requirements --- What Data You Need for Marketing Mix Modeling
 
-To build an accurate marketing mix model in Simba, you need structured time-series data that captures your business outcomes and marketing activities. This guide explains exactly what data is required, what formats are supported, and how much history you need.
+To build an accurate marketing mix model in the platform, you need structured time-series data that captures your business outcomes and marketing activities. This guide explains exactly what data is required, what formats are supported, and how much history you need.
 
 ---
 
@@ -9,7 +9,7 @@ To build an accurate marketing mix model in Simba, you need structured time-seri
 Marketing mix modeling works by analyzing the relationship between your marketing inputs (spend, impressions, GRPs) and business outcomes (revenue, conversions, sales) over time. The more complete and accurate your data, the more reliable your model will be.
 
 ![From CSV upload to model](./images/data-variable-types.png)
-*Simba's semantic matcher auto-classifies your columns from their names into variable types. Each type feeds into a different part of the model equation.*
+*The platform’s semantic matcher auto-classifies your columns from their names into variable types. Each type feeds into a different part of the model equation.*
 
 ---
 
@@ -28,7 +28,7 @@ You need **one target variable** per model. If you want to model multiple outcom
 
 ### 2. Media Variables (Independent Variables)
 
-Marketing activity data for each channel you want to measure. Simba's semantic matcher recognizes 13 channel categories automatically from column names:
+Marketing activity data for each channel you want to measure. The platform’s semantic matcher recognizes 13 channel categories automatically from column names:
 
 | Channel Category | Recognized Keywords |
 |---|---|
@@ -74,7 +74,7 @@ A **hierarchy column** is always required. It identifies which brand, region, or
 
 ### File Format
 
-Simba accepts data in **CSV format** (.csv) only.
+The platform accepts data in **CSV format** (.csv) only.
 
 - **Maximum file size:** 10 MB
 - **MIME types accepted:** text/csv, application/csv, text/plain, application/vnd.ms-excel
@@ -82,7 +82,7 @@ Simba accepts data in **CSV format** (.csv) only.
 
 ### Date Formats
 
-Simba automatically parses dates in any of these formats:
+The platform automatically parses dates in any of these formats:
 
 | Format | Example |
 |---|---|
@@ -97,7 +97,7 @@ Simba automatically parses dates in any of these formats:
 | `MM-DD-YYYY` | 09-04-2023 |
 | `DD Month YYYY` | 04 September 2023 |
 
-If none of these match, Simba falls back to pandas' automatic datetime inference.
+If none of these match, the platform falls back to pandas' automatic datetime inference.
 
 ### Structure
 
@@ -124,13 +124,13 @@ In this example:
 - **price_index** and **competitor_promo** are control variables
 - Zero spend is entered as `0`, not left blank
 
-Column names are flexible --- Simba's semantic matcher identifies variable types from keywords in the names. There are no strict naming requirements, but descriptive names (e.g., `tv_spend`, `social_impressions`) will auto-classify more accurately than generic names (e.g., `col1`, `col2`).
+Column names are flexible --- the platform’s semantic matcher identifies variable types from keywords in the names. There are no strict naming requirements, but descriptive names (e.g., `tv_spend`, `social_impressions`) will auto-classify more accurately than generic names (e.g., `col1`, `col2`).
 
 ---
 
 ## Time Granularity
 
-Simba automatically detects the frequency of your data from the date column spacing:
+The platform automatically detects the frequency of your data from the date column spacing:
 
 | Granularity | Detection | Notes |
 |---|---|---|
@@ -170,7 +170,7 @@ The model learns a channel's effect by observing what happens when spend changes
 ## Data Quality Tips
 
 1. **Consistency** --- Use the same units and currency throughout.
-2. **Completeness** --- Fill gaps or mark them explicitly. Simba's Data Validator will flag missing values.
+2. **Completeness** --- Fill gaps or mark them explicitly. The platform’s Data Validator will flag missing values.
 3. **Accuracy** --- Double-check that spend data reconciles with your media buying records.
 4. **Granularity** --- More granular channel breakdowns (e.g., Facebook vs Instagram vs TikTok rather than "Social") yield better insights.
 5. **History** --- More history means better seasonal modeling and more robust estimates.
@@ -178,9 +178,11 @@ The model learns a channel's effect by observing what happens when spend changes
 
 ---
 
-## What Simba's Data Validator Checks
+<a id="what-simbas-data-validator-checks"></a>
 
-After upload, Simba's **Data Validator** automatically assesses your data across 10 categories:
+## What the platform’s Data Validator Checks
+
+After upload, the platform’s **Data Validator** automatically assesses your data across 10 categories:
 
 ![Data Validator categories](./images/data-validator-categories.png)
 *The Data Validator runs 10 automated checks covering everything from basic schema validation to advanced multicollinearity and leakage detection.*
@@ -206,7 +208,7 @@ The Data Validator produces a health score and actionable recommendations for ea
 
 - [Data Preparation](./data-preparation.md) --- How to prepare and clean your data for modeling.
 - [Data Validation](./data-validation.md) --- Deep dive into the Data Validator results.
-- [Supported Channels](./supported-channels.md) --- Full list of channel types Simba recognizes.
+- [Supported Channels](./supported-channels.md) --- Full list of channel types the platform recognizes.
 
 ---
 

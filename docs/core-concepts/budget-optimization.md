@@ -1,6 +1,6 @@
 # Budget Optimization --- Maximizing Return from Your Media Mix
 
-> **In brief:** Budget optimization finds the channel-level spend split that maximizes total revenue within your constraints and risk tolerance. In Simba, the Budget Optimizer uses your fitted model's response curves to recommend reallocations with uncertainty-aware, risk-adjusted recommendations.
+> **In brief:** Budget optimization finds the channel-level spend split that maximizes total revenue within your constraints and risk tolerance. In the platform, the Budget Optimizer uses your fitted model's response curves to recommend reallocations with uncertainty-aware, risk-adjusted recommendations.
 
 Budget optimization answers the question every marketer faces: **"Given a fixed budget, how should I allocate spend across channels to maximize total return?"**
 
@@ -25,7 +25,7 @@ Without [saturation curves](./saturation-curves.md), there is no concept of dimi
 
 ## How the Optimizer Works
 
-Simba's optimizer solves a constrained optimization problem using the full posterior distribution from the fitted Bayesian model.
+The platform’s optimizer solves a constrained optimization problem using the full posterior distribution from the fitted Bayesian model.
 
 ### The Objective Function
 
@@ -73,7 +73,7 @@ With gamma > 0, the optimizer sees the full posterior distribution and naturally
 
 ## Posterior-Aware Optimization
 
-A critical difference between Simba's optimizer and simpler approaches is that it uses the **full posterior distribution**, not just point estimates.
+A critical difference between the platform’s optimizer and simpler approaches is that it uses the **full posterior distribution**, not just point estimates.
 
 ![Posterior-aware optimization](./images/optimization-posterior-aware.png)
 *Left: each thin line is a response curve from one posterior sample --- with its own alpha, decay rate, and coefficient. The optimizer evaluates retained posterior draws to account for parameter uncertainty; their number depends on the fitted model. Right: at the optimal spend level, the distribution of possible responses is shown with its 94% HDI.*
@@ -128,7 +128,7 @@ You configure the laydown weights in the optimizer wizard, specifying how much o
 
 ## Portfolio Optimization
 
-For brands that operate across multiple markets or product lines, Simba supports **portfolio-level optimization** --- allocating budget across brands and channels simultaneously.
+For brands that operate across multiple markets or product lines, the platform supports **portfolio-level optimization** --- allocating budget across brands and channels simultaneously.
 
 Portfolio optimization handles a complexity that single-brand optimization cannot: **trademark and shared channels**. A corporate campaign or brand search campaign may affect multiple brands simultaneously. The portfolio optimizer accounts for this by summing the response across all affected brands when evaluating spend on shared channels, ensuring the total cross-brand impact is captured in the allocation decision.
 

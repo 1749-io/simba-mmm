@@ -1,15 +1,17 @@
-# Supported Channels --- Media Types You Can Model in Simba
+<a id="supported-channels--media-types-you-can-model-in-simba"></a>
 
-Simba can model any marketing channel where you have time-series data on spend or activity. The platform's semantic matcher auto-detects channel types from your column names, and the Bayesian framework handles the unique characteristics of each channel --- different [saturation](../core-concepts/saturation-curves.md) rates, [decay](../core-concepts/adstock-effects.md) patterns, and response curves.
+# Supported Channels --- Media Types You Can Model in the platform
+
+The platform can model any marketing channel where you have time-series data on spend or activity. The platform's semantic matcher auto-detects channel types from your column names, and the Bayesian framework handles the unique characteristics of each channel --- different [saturation](../core-concepts/saturation-curves.md) rates, [decay](../core-concepts/adstock-effects.md) patterns, and response curves.
 
 ---
 
 ## Channel Categories
 
-Simba's semantic matcher recognizes **15 channel categories** from column name keywords. You do not need to manually classify channels --- naming your columns descriptively (e.g., `tv_spend`, `facebook_impressions`) is sufficient.
+The platform’s semantic matcher recognizes **15 channel categories** from column name keywords. You do not need to manually classify channels --- naming your columns descriptively (e.g., `tv_spend`, `facebook_impressions`) is sufficient.
 
-![15 channel categories auto-detected by Simba](./images/channels-categories.png)
-*Simba's semantic matcher auto-classifies media columns into 15 categories based on keywords in the column name.*
+![15 channel categories auto-detected by the platform](./images/channels-categories.png)
+*The platform’s semantic matcher auto-classifies media columns into 15 categories based on keywords in the column name.*
 
 | Category | Recognized Keywords |
 |---|---|
@@ -35,7 +37,7 @@ Simba's semantic matcher recognizes **15 channel categories** from column name k
 
 Each media channel requires a **media variable** (the activity metric) paired with a **cost variable** (the spend). The media variable metric type affects the default saturation scalar.
 
-Simba's metric type dropdown offers four options:
+The platform’s metric type dropdown offers four options:
 
 | Metric Type | Default Scalar | Best For |
 |---|---|---|
@@ -106,7 +108,7 @@ In addition to media channels, include **control variables** for non-media facto
 | **Economic** | Consumer confidence, unemployment rate | Varies |
 | **Weather** | Temperature, precipitation | Varies |
 
-**Note on holidays and events:** Do not include holiday flags as data columns. Events and holidays are configured directly in Simba's model setup via the Holiday Selector, which provides country-based holiday lookup and GP-smoothed event effects. See [Seasonality](../core-concepts/seasonality.md).
+**Note on holidays and events:** Do not include holiday flags as data columns. Events and holidays are configured directly in the platform’s model setup via the Holiday Selector, which provides country-based holiday lookup and GP-smoothed event effects. See [Seasonality](../core-concepts/seasonality.md).
 
 ---
 

@@ -68,7 +68,7 @@ The daily response expression is a unit conversion of the planning response, inc
 
 The [allocation method](../core-concepts/budget-optimization.md) uses the shared bounded marginal-return allocator. The default maximum change is 20% above or below observed average daily spend. `max_step_fraction` can explicitly change this between zero and one. The interface offers 10% and 20% scenarios.
 
-An item's lower bound combines its explicit minimum, change limit and supported curve minimum. Its upper bound combines its explicit maximum, change limit and supported curve maximum. Use an explicit minimum to represent a known platform or learning floor; Simba invents no such floor. The calculation stays within the stored curve domain and does not repair increasing marginal curves or extrapolate them.
+An item's lower bound combines its explicit minimum, change limit and supported curve minimum. Its upper bound combines its explicit maximum, change limit and supported curve maximum. Use an explicit minimum to represent a known platform or learning floor; the platform invents no such floor. The calculation stays within the stored curve domain and does not repair increasing marginal curves or extrapolate them.
 
 Interior campaigns approach a common marginal return. Campaigns at bounds can have different marginal returns because the constraints prevent further movement. Flat segments and ties have deterministic treatment using stable identity order. If the total is infeasible, the response explains the refusal and supplies a feasible range where one exists. It does not silently relax limits or change the channel total.
 

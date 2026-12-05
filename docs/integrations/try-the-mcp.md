@@ -14,7 +14,7 @@ After your account is approved, you can connect an AI assistant and give it a qu
 
 Open **Profile → Connected apps**. The **Connect an assistant** block at the top has everything a client needs.
 
-- **claude.ai and ChatGPT:** copy the **MCP server URL** (`https://demo.simba-mmm.com/mcp`), paste it into the assistant's connector settings and approve the connection on Simba's consent screen. The connection then appears in the table below the block. Step by step: [claude.ai](./simba-mcp.md#claudeai-custom-connector-oauth), [ChatGPT](./simba-mcp.md#chatgpt-connector-oauth).
+- **claude.ai and ChatGPT:** copy the **MCP server URL** (`https://demo.simba-mmm.com/mcp`), paste it into the assistant's connector settings and approve the connection on the platform’s consent screen. The connection then appears in the table below the block. Step by step: [claude.ai](./simba-mcp.md#claudeai-custom-connector-oauth), [ChatGPT](./simba-mcp.md#chatgpt-connector-oauth).
 - **Claude Code and Cursor:** create a key on the **API Keys** tab, then add the server to the client's MCP config. The config block is inside the prompt below, with the key as a placeholder. Step by step: [Claude Code](./simba-mcp.md#claude-code-key), [Cursor](./simba-mcp.md#cursor-key).
 
 ## 3. Copy the set-up and test prompt

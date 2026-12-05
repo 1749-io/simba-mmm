@@ -1,6 +1,6 @@
 # Exports and Reporting --- PDF Reports, CSV Data, and Chart Images
 
-Every model results tab in Simba supports both **PDF report generation** and **CSV data download**, giving you multiple ways to share findings with stakeholders and integrate with external tools. Additionally, Plotly charts offer built-in PNG export, and scenario/optimization results can be exported for offline analysis.
+Every model results tab in the platform supports both **PDF report generation** and **CSV data download**, giving you multiple ways to share findings with stakeholders and integrate with external tools. Additionally, Plotly charts offer built-in PNG export, and scenario/optimization results can be exported for offline analysis.
 
 ---
 

@@ -1,15 +1,17 @@
-# Platform Overview --- Navigating the Simba Interface
+<a id="platform-overview--navigating-the-simba-interface"></a>
 
-This guide walks you through the Simba interface so you know exactly where to find every feature. Simba is organized around a sidebar navigation with four main sections --- Model Warehouse, Active Model, Optimization, and Scenario Planner --- designed to guide you through the modeling process while giving you the flexibility to jump between stages as needed.
+# Platform Overview --- Navigating the platform
+
+This guide walks you through the platform interface so you know exactly where to find every feature. The platform is organized around a sidebar navigation with four main sections --- Model Warehouse, Active Model, Optimization, and Scenario Planner --- designed to guide you through the modeling process while giving you the flexibility to jump between stages as needed.
 
 ---
 
 ## Navigation Structure
 
-![Simba navigation map](./images/navigation-map.png)
+![the platform navigation map](./images/navigation-map.png)
 *The four main areas and their sub-sections. Model Warehouse contains the 5-step configuration wizard; Active Model shows 7 analysis tabs for MMM models.*
 
-Simba uses a left sidebar for primary navigation. The four main sections are:
+The platform uses a left sidebar for primary navigation. The four main sections are:
 
 1. **Model Warehouse** --- Your entry point and model management hub
 2. **Active Model** --- View results for the currently selected model
@@ -24,22 +26,22 @@ Active Model, Optimization, and Scenario Planner require a model to be selected 
 
 **Purpose:** Create, configure, manage, and compare your models.
 
-The Model Warehouse is your landing page and the starting point for all work in Simba. It contains several tabs:
+The Model Warehouse is your landing page and the starting point for all work in the platform. It contains several tabs:
 
 ### Data Source Configuration
 
-Upload your dataset and configure how Simba should interpret it. This includes:
+Upload your dataset and configure how the platform should interpret it. This includes:
 
 - **Data upload** --- Drag-and-drop or file selection for CSV uploads (Excel not supported).
 - **Column mapping** --- Assign columns to roles: date, dependent variable (KPI), media channels, spend columns, control variables, and hierarchy columns.
-- **Semantic matching** --- Simba automatically detects column types using semantic analysis of variable names, recognizing channel types (TV, digital, social, search, etc.), metric types (cost, impressions, GRPs, clicks), and control variable types (price, promotions, distribution).
+- **Semantic matching** --- the platform automatically detects column types using semantic analysis of variable names, recognizing channel types (TV, digital, social, search, etc.), metric types (cost, impressions, GRPs, clicks), and control variable types (price, promotions, distribution).
 - **Data Validator** --- Run the Validator Agent to check data quality. It analyzes your dataset and presents validation results including issue detection, column statistics, and data readiness assessment.
 
 ### Model Configuration
 
-This is where you set up how Simba should model your data:
+This is where you set up how the platform should model your data:
 
-- **Variable Selection** --- Choose which columns to include as media channels, spend variables, and controls. Simba's semantic matcher suggests categorizations automatically.
+- **Variable Selection** --- Choose which columns to include as media channels, spend variables, and controls. The platform’s semantic matcher suggests categorizations automatically.
 - **Prior Configuration (Prior Builder)** --- For each media channel, configure:
   - **Prior distributions** for the channel coefficient (effect size). The default distribution is InverseGamma. Use the visual distribution editor to set mean and spread, or accept the smart default.
   - **Adstock parameters** --- Set decay range (lower and upper bounds) and effect period. Smart defaults set these based on semantic channel type detection (e.g., social media gets fast decay, TV gets slow decay).
@@ -57,7 +59,7 @@ Once configured, click **Build Model** to start the Bayesian inference. The exec
 - **Progress indicator** --- Real-time status of the MCMC (Markov Chain Monte Carlo --- the algorithm that explores possible parameter values) sampling process.
 - **Estimated time remaining** --- Based on your dataset size and model complexity.
 
-You can navigate away during execution and return when it completes. Simba will notify you.
+You can navigate away during execution and return when it completes. The platform will notify you.
 
 ### Model Management
 
@@ -73,7 +75,7 @@ Over time, you will build multiple models --- different time periods, different 
 
 **Purpose:** View detailed results for the currently selected model.
 
-When you select a completed model in the Warehouse, the Active Model section becomes available. This is the most information-rich area of Simba:
+When you select a completed model in the Warehouse, the Active Model section becomes available. This is the most information-rich area of the platform:
 
 - **Channel Contribution Chart** --- A stacked area or waterfall chart showing how much each channel contributed to the KPI over the modeled period. Each channel includes 94% HDI (3%-97%) credible intervals.
 - **ROAS Summary** --- A table and bar chart showing the return on ad spend for each channel, with posterior medians and 94% HDI credible intervals.
@@ -96,7 +98,7 @@ The Budget Optimizer moves from manual "what if" analysis to algorithmic optimiz
 - **Objective Selector** --- Choose what you want to maximize (e.g., revenue, conversions) or set a target KPI value.
 - **Budget Constraint** --- Enter your total available budget.
 - **Channel Constraints** --- Optionally set minimum and maximum spend per channel. For example, you might require at least a baseline level of brand advertising or cap spend on an experimental channel.
-- **Optimization Results** --- After clicking **Optimize**, Simba displays:
+- **Optimization Results** --- After clicking **Optimize**, the platform displays:
   - The recommended allocation per channel
   - The expected KPI outcome with credible intervals
   - A comparison against your current allocation showing the estimated improvement
@@ -113,7 +115,7 @@ Read more: [Budget Optimization](../platform-guide/budget-optimization.md)
 The Scenario Planner lets you create and compare hypothetical budget allocations:
 
 - **Budget Sliders** --- Adjust each channel's spend up or down using sliders or direct numeric input. Changes are expressed as absolute values or percentage shifts from the current allocation.
-- **Simulation Output** --- As you adjust budgets, Simba recalculates the predicted KPI using your fitted model. Results include the median prediction and credible intervals.
+- **Simulation Output** --- As you adjust budgets, the platform recalculates the predicted KPI using your fitted model. Results include the median prediction and credible intervals.
 - **Scenario Comparison** --- Save multiple scenarios and view them side by side in a comparison table or chart. This is useful for presenting options to stakeholders.
 - **Scenario Library** --- Previously saved scenarios are stored here for reference and re-use.
 
@@ -181,7 +183,7 @@ Now that you know your way around the interface:
 
 - Follow the [Quick Start Guide](quick-start-guide.md) to build your first model using this interface.
 - Read about [Data Requirements](../data/data-requirements.md) to prepare your dataset.
-- Explore [Smart Defaults](../platform-guide/smart-defaults.md) to understand how Simba auto-generates model configuration.
+- Explore [Smart Defaults](../platform-guide/smart-defaults.md) to understand how the platform auto-generates model configuration.
 
 For questions about navigating the platform, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@1749.io**.
 
@@ -189,7 +191,7 @@ For questions about navigating the platform, [open a GitHub issue](https://githu
 
 ## Related Documentation
 
-- [What is Simba?](what-is-simba.md) --- Product overview and positioning
+- [What is the platform?](what-is-simba.md) --- Product overview and positioning
 - [Quick Start Guide](quick-start-guide.md) --- Step-by-step first model walkthrough
 - [Account Setup](account-setup.md) --- Plans, projects, and team management
 - [Data Validator](../platform-guide/data-auditor.md) --- Data validation and quality checks

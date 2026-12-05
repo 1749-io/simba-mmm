@@ -2,10 +2,10 @@ blank_issues_enabled: false
 contact_links:
   - name: Documentation
     url: https://github.com/nialloulton/simba-mmm/tree/main/docs
-    about: Browse the Simba documentation for guides, tutorials, and reference material.
-  - name: Simba Website
+    about: Browse the Simply Bayesian AI documentation for guides, tutorials, and reference material.
+  - name: Platform website
     url: https://getsimba.ai
-    about: Visit the official Simba website for product information and demos.
+    about: Visit the official the platform website for product information and demos.
   - name: Email Support
     url: mailto:info@1749.io
     about: Contact us directly for urgent issues or private inquiries.

@@ -1,8 +1,8 @@
 # Incrementality tests
 
-Simba keeps a record of every incrementality test a project has run: geo tests, owned-media A/B tests (a leaflet or email split, for example) and platform lift studies such as a Meta Conversion Lift. Each record holds what was tested, when, what it found and what it cost, and a completed test can calibrate any daily or weekly media mix model in the project. The calibration row is derived from the record against the chosen model, and every step of that derivation is shown.
+The platform keeps a record of every incrementality test a project has run: geo tests, owned-media A/B tests (a leaflet or email split, for example) and platform lift studies such as a Meta Conversion Lift. Each record holds what was tested, when, what it found and what it cost, and a completed test can calibrate any daily or weekly media mix model in the project. The calibration row is derived from the record against the chosen model, and every step of that derivation is shown.
 
-Tests are analysed in your own tool. Simba imports the result; it does not run geo or lift analyses itself.
+Tests are analysed in your own tool. The platform imports the result; it does not run geo or lift analyses itself.
 
 You can work with tests in the app (**Warehouse → Experiments → Incrementality tests**, and the model wizard), through the API, and through [Connect via MCP](../integrations/simba-mcp.md). The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) for the exact parameters of `list_incrementality_tests`, `get_incrementality_test`, `create_incrementality_test`, `import_incrementality_tests` and `create_model`.
 
@@ -45,7 +45,7 @@ Results from any other tool come in through the CSV template. Files up to 10 MB.
 
 ## Use a test with a model
 
-Each test's page has **Use with a model**. Pick a saved model and Simba shows the calibration row the test gives that model, with the steps that produced it, or the reason it can't be used.
+Each test's page has **Use with a model**. Pick a saved model and the platform shows the calibration row the test gives that model, with the steps that produced it, or the reason it can't be used.
 
 In the model wizard, the lift-test section has **Add from a recorded test**. Picked tests appear as read-only rows under the grid with their derived values for the model you are building. Only references to the tests are stored; the row is derived again when the model is fitted, from the model's own data.
 
@@ -140,7 +140,7 @@ When the study's validation pair is assessed, `incrementality_provenance` report
 
 ## Things to keep in mind
 
-- **Analysis stays in your tool.** Simba records and uses results; it doesn't design or run tests.
+- **Analysis stays in your tool.** the platform records and uses results; it doesn't design or run tests.
 - **Owned-media tests are recorded and reported.** Today they don't calibrate a model; a later release adds that.
 - **A one-sided interval can't calibrate.** Re-run the analysis two-sided, or record the tool's standard deviation.
 - **Deleting is blocked while a study uses the test.** Study revisions and published drafts keep a link to the test versions they used, so their inputs can always be reproduced. A model fitted directly through `create_model` keeps no link back, but does record what calibrated it.

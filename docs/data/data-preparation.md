@@ -1,15 +1,15 @@
 # Data Preparation --- Cleaning and Formatting Best Practices
 
-Good data preparation is the foundation of a reliable marketing mix model. This guide covers best practices for cleaning, formatting, and structuring your data before uploading it to Simba.
+Good data preparation is the foundation of a reliable marketing mix model. This guide covers best practices for cleaning, formatting, and structuring your data before uploading it to the platform.
 
 ![Data preparation workflow](./images/data-prep-workflow.png)
-*The four key steps for preparing your data before uploading to Simba.*
+*The four key steps for preparing your data before uploading to the platform.*
 
 ---
 
 ## Before You Start
 
-Simba's [Data Validator](../platform-guide/data-auditor.md) can detect many data quality issues after upload. It is not automatic --- you trigger it by clicking **Start Validator Agent** in the Warehouse configuration screen. However, addressing obvious problems beforehand leads to faster model setup and better results.
+The platform’s [Data Validator](../platform-guide/data-auditor.md) can detect many data quality issues after upload. It is not automatic --- you trigger it by clicking **Start Validator Agent** in the Warehouse configuration screen. However, addressing obvious problems beforehand leads to faster model setup and better results.
 
 ---
 
@@ -23,7 +23,7 @@ Marketing data typically lives across multiple platforms. Gather data from:
 - **Business systems** --- Revenue, sales, or conversion data from your CRM, ERP, or analytics platform
 - **External data** --- Pricing, weather, economic indicators
 
-Combine everything into a **single CSV file** with consistent time periods. Simba accepts CSV format only (10 MB max). Excel (.xlsx) is not supported --- export to CSV before uploading.
+Combine everything into a **single CSV file** with consistent time periods. The platform accepts CSV format only (10 MB max). Excel (.xlsx) is not supported --- export to CSV before uploading.
 
 ---
 
@@ -32,8 +32,8 @@ Combine everything into a **single CSV file** with consistent time periods. Simb
 All variables must share the same time granularity:
 
 - If your revenue data is weekly, aggregate all media data to weekly totals.
-- Simba auto-detects periodicity (daily, weekly, monthly) from the date column spacing. Any weekly alignment is accepted --- there is no requirement to use Monday-start weeks.
-- YYYY-MM-DD format is recommended for dates, but Simba supports 10 date formats and will auto-parse. See [Data Requirements](./data-requirements.md) for the full list.
+- The platform auto-detects periodicity (daily, weekly, monthly) from the date column spacing. Any weekly alignment is accepted --- there is no requirement to use Monday-start weeks.
+- YYYY-MM-DD format is recommended for dates, but the platform supports 10 date formats and will auto-parse. See [Data Requirements](./data-requirements.md) for the full list.
 
 ### Common Pitfalls
 
@@ -65,7 +65,7 @@ The model does **not** auto-fill missing values. All NaN/blank cells must be res
 
 ### Units
 
-- Use a **single currency** for all spend data (convert if needed). Simba does not perform currency conversion --- this is your responsibility.
+- Use a **single currency** for all spend data (convert if needed). The platform does not perform currency conversion --- this is your responsibility.
 - Keep impression data in consistent units (thousands, millions, or raw counts --- just be consistent).
 - Use the same revenue metric throughout (gross vs net --- pick one).
 
@@ -110,13 +110,13 @@ Enrich your model with non-media variables that explain business outcomes:
 - **Distribution changes** --- New store openings, distribution expansions.
 - **External shocks** --- Supply chain disruptions, competitor launches.
 
-Note: Holiday and event effects can be configured directly in Simba's model setup using the holiday selector (with country-based lookup), so you do not need to include them as columns in your data. See [Seasonality](../core-concepts/seasonality.md).
+Note: Holiday and event effects can be configured directly in the platform’s model setup using the holiday selector (with country-based lookup), so you do not need to include them as columns in your data. See [Seasonality](../core-concepts/seasonality.md).
 
 ---
 
 ## Final Checklist
 
-Before uploading to Simba:
+Before uploading to the platform:
 
 - [ ] All data is in a **single CSV file** (not Excel)
 - [ ] A date column exists with a recognized name (date, week, month, or period)
@@ -147,4 +147,4 @@ The Data Validator runs 10 specialized checks covering schema integrity, frequen
 
 - [Data Validation](./data-validation.md) --- Deep dive into the Data Validator results.
 - [Data Requirements](./data-requirements.md) --- What data you need and supported formats.
-- [Supported Channels](./supported-channels.md) --- Full list of channel types Simba recognizes.
+- [Supported Channels](./supported-channels.md) --- Full list of channel types the platform recognizes.

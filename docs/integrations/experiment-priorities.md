@@ -7,7 +7,7 @@ reads a saved model's marginal-return summaries and ranks channels for further
 experiment investigation. It never fits a model, changes spend or starts a test.
 It requires a backend with `/api/v1/models/{hash}/test-priorities` support.
 
-See the [v0.16.0 tool reference](https://github.com/1749-io/simba-mcp/blob/v0.16.0/docs/tools.md) for the versioned contract and the [connection guide](./simba-mcp.md) for setup. On a compatible Simba backend, the model's Media Results can expose **What to test next** using the same server-computed ranking; backend deployment and MCP package availability are separate prerequisites.
+See the [v0.16.0 tool reference](https://github.com/1749-io/simba-mcp/blob/v0.16.0/docs/tools.md) for the versioned contract and the [connection guide](./simba-mcp.md) for setup. On a compatible the platform backend, the model's Media Results can expose **What to test next** using the same server-computed ranking; backend deployment and MCP package availability are separate prerequisites.
 
 Example with a synthetic model you can access:
 

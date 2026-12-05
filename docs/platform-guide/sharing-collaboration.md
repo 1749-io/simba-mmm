@@ -1,6 +1,6 @@
 # Sharing and Collaboration --- Working with Teams
 
-Simba supports collaborative workflows through model sharing, portfolio sharing, and team management. Organize your work into projects, share models or portfolios with individuals or teams, and manage team membership from the Teams page.
+The platform supports collaborative workflows through model sharing, portfolio sharing, and team management. Organize your work into projects, share models or portfolios with individuals or teams, and manage team membership from the Teams page.
 
 ---
 
@@ -21,7 +21,7 @@ Every user has a default project. Models created without specifying a project ar
 
 ## Model Sharing
 
-Share individual models with other Simba users to enable collaborative analysis. You can share with a specific user by email or with an entire team.
+Share individual models with other users to enable collaborative analysis. You can share with a specific user by email or with an entire team.
 
 ### Sharing a Model
 
@@ -30,7 +30,7 @@ Share individual models with other Simba users to enable collaborative analysis.
 3. Enter the **email address** of the person you want to share with, or select a **team** to share with all team members.
 4. The model becomes accessible to the recipient(s).
 
-> **Important**: The user you're sharing with must already have a Simba account. There is no invitation link system — users must sign up first, then you can share with them by email.
+> **Important**: The user you're sharing with must already have an account. There is no invitation link system — users must sign up first, then you can share with them by email.
 
 ### Managing Shares
 
@@ -72,7 +72,7 @@ The user who creates the team is the **owner**.
 
 ### Managing Team Members
 
-- **Add members**: Add users by their email address. The user must already have a Simba account.
+- **Add members**: Add users by their email address. The user must already have an account.
 - **Remove members**: Remove users who no longer need access. Only the team owner can add or remove members.
 
 > **Note**: Teams have two roles: **owner** (creator, can manage members and delete the team) and **member** (can access models/portfolios shared with the team). There are no additional permission levels.
@@ -94,7 +94,7 @@ Enable 2FA from **Profile > Two-Factor Authentication** tab for an additional la
 
 ### Single Sign-On (SSO)
 
-Simba supports OAuth sign-in with:
+The platform supports OAuth sign-in with:
 - **Google** accounts
 - **Microsoft** accounts (Azure AD)
 

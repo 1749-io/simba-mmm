@@ -91,7 +91,7 @@ Categorize each column in your dataset by its role in the model using a three-pa
 
 ### Smart Variable Categorization
 
-Simba uses AI-powered semantic matching to automatically suggest variable categorizations based on column names. The system recognizes 15 channel types (TV, Social, Search, Video, OOH, etc.) and 8 metric types (spend, impressions, GRPs, clicks, etc.).
+The platform uses AI-powered semantic matching to automatically suggest variable categorizations based on column names. The system recognizes 15 channel types (TV, Social, Search, Video, OOH, etc.) and 8 metric types (spend, impressions, GRPs, clicks, etc.).
 
 ![Smart Categorization](./images/wizard-smart-categorization.png)
 

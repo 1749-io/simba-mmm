@@ -1,12 +1,12 @@
 # Smart Defaults --- Auto-Generated Model Starting Points
 
-Smart Defaults are Simba's automatically generated [prior](../core-concepts/priors-and-distributions.md) configurations for each channel in your model. They provide a data-informed starting point so you can run a [Bayesian](../core-concepts/bayesian-modeling.md) model without manually setting every parameter, while still producing reasonable results.
+Smart Defaults are the platform’s automatically generated [prior](../core-concepts/priors-and-distributions.md) configurations for each channel in your model. They provide a data-informed starting point so you can run a [Bayesian](../core-concepts/bayesian-modeling.md) model without manually setting every parameter, while still producing reasonable results.
 
 ---
 
 ## What Smart Defaults Are
 
-When you enter the [Model Creation Wizard](./model-creation-wizard.md) and reach Step 4 (Prior Builder), Simba can auto-generate a complete set of priors for every media and control variable: distribution type, coefficient mean and sigma, decay ranges, effect period, saturation scalar, and the saturation shape uncertainty (alpha_sd). These are the smart defaults.
+When you enter the [Model Creation Wizard](./model-creation-wizard.md) and reach Step 4 (Prior Builder), the platform can auto-generate a complete set of priors for every media and control variable: distribution type, coefficient mean and sigma, decay ranges, effect period, saturation scalar, and the saturation shape uncertainty (alpha_sd). These are the smart defaults.
 
 They are not arbitrary starting values. Each default is computed from a combination of:
 
@@ -59,7 +59,7 @@ The coefficient is then adjusted for the saturation curve by dividing by the tan
 
 ### 4. Semantic Channel Detection
 
-Simba parses variable names to detect channel types using a comprehensive ontology covering **15 channel categories**. Each channel type has calibrated decay bounds reflecting its typical [carryover](../core-concepts/adstock-effects.md) characteristics:
+The platform parses variable names to detect channel types using a comprehensive ontology covering **15 channel categories**. Each channel type has calibrated decay bounds reflecting its typical [carryover](../core-concepts/adstock-effects.md) characteristics:
 
 | Channel | Decay Lower | Decay Upper | Typical Carryover |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Each channel's saturation scalar is set to the **average value** of that channel
 
 ### 6. Control Variable Detection
 
-For control variables, Simba uses semantic matching to detect common types and apply appropriate priors:
+For control variables, the platform uses semantic matching to detect common types and apply appropriate priors:
 
 - **Price variables**: Detected by keywords like "price", "pricing", or "discount". Assigned a **TruncatedNormal** distribution constrained to negative values (mean = -1, sigma = 1, bounds [-4, -0.25]) because price increases typically reduce sales.
 - **Promotion variables**: Detected by keywords like "promo", "campaign", or "voucher". Assigned an **InverseGamma** distribution with positive mean (0.5) because promotions typically increase sales.

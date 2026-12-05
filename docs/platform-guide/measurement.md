@@ -2,7 +2,7 @@
 
 After fitting a model in the [Model Warehouse](./model-configuration.md), the **Active Model** page presents a comprehensive set of results tabs. This guide walks through every tab, explaining the metrics, charts, and controls available for both MMM and VAR models.
 
-Simba determines what each marketing channel actually contributed to your target variable, separating true media impact from baseline demand, seasonality, and other non-media factors using [Bayesian causal inference](../core-concepts/bayesian-modeling.md).
+The platform determines what each marketing channel actually contributed to your target variable, separating true media impact from baseline demand, seasonality, and other non-media factors using [Bayesian causal inference](../core-concepts/bayesian-modeling.md).
 
 ---
 
@@ -172,7 +172,7 @@ The Curves tab shows three types of response analysis:
 
 **Revenue Curves** --- Nonlinear response curves showing predicted revenue as a function of spend for each channel. These curves reflect the [tanh saturation function](../core-concepts/saturation-curves.md) combined with [adstock carryover](../core-concepts/adstock-effects.md). Current actual spend is marked on each curve, making it easy to see whether a channel is operating on the steep (underspending) or flat (saturated) portion of its curve.
 
-**Decay Curves** --- [Adstock](../core-concepts/adstock-effects.md) decay visualization showing how each channel's effect fades over time. Simba supports geometric and delayed adstock types --- there is no power law adstock.
+**Decay Curves** --- [Adstock](../core-concepts/adstock-effects.md) decay visualization showing how each channel's effect fades over time. The platform supports geometric and delayed adstock types --- there is no power law adstock.
 
 **Marginal Revenue Curves** --- The derivative (slope) of the response curve, showing how much additional revenue each next dollar of spend generates. Profit is maximized where marginal revenue equals marginal cost ($1). The breakeven line is drawn on the chart.
 
@@ -269,7 +269,7 @@ An **Analysis Configuration** card at the top summarizes the base variable, equi
 
 ### Base Sales vs Media Lift
 
-Simba decomposes the target variable into components:
+The platform decomposes the target variable into components:
 
 - **Base Sales** --- Value that would have occurred without any marketing activity, capturing organic demand, brand equity, [seasonal patterns](../core-concepts/seasonality.md), and macroeconomic factors. Base typically represents the largest share.
 - **Media Lift** --- The incremental value attributable to marketing channels. Each channel's lift is estimated independently through [Bayesian regression](../core-concepts/bayesian-modeling.md) with [saturation](../core-concepts/saturation-curves.md) and [adstock](../core-concepts/adstock-effects.md) transformations.
@@ -282,7 +282,7 @@ The model controls for confounders --- seasonality, holidays, promotions, and ot
 
 ### Lift Test Integration
 
-If you have run controlled experiments (geo-lift tests, conversion lift studies, or holdout tests), Simba incorporates those results as **likelihood observations** that calibrate the model. Tests are recorded once, under **Warehouse → Experiments → Incrementality tests**, and used by reference from Model Details during model creation; each one gives the model a row with the channel, its baseline level, the change in level, the observed change in outcome and the uncertainty, derived per model with the steps shown. See [Incrementality tests](./incrementality-tests.md).
+If you have run controlled experiments (geo-lift tests, conversion lift studies, or holdout tests), the platform incorporates those results as **likelihood observations** that calibrate the model. Tests are recorded once, under **Warehouse → Experiments → Incrementality tests**, and used by reference from Model Details during model creation; each one gives the model a row with the channel, its baseline level, the change in level, the observed change in outcome and the uncertainty, derived per model with the steps shown. See [Incrementality tests](./incrementality-tests.md).
 
 Lift test results constrain the [posterior estimates](../core-concepts/priors-and-distributions.md) of channel effectiveness to be consistent with experimental evidence. This bridges observational modeling and experimental evidence for more trustworthy attribution. See [Incrementality](../core-concepts/incrementality.md) for the underlying methodology.
 
@@ -370,7 +370,7 @@ If your model results look unexpected, use the diagnostics to identify the issue
 
 **Core concepts:**
 
-- [Bayesian Modeling](../core-concepts/bayesian-modeling.md) --- How Simba estimates effects
+- [Bayesian Modeling](../core-concepts/bayesian-modeling.md) --- How the platform estimates effects
 - [Saturation Curves](../core-concepts/saturation-curves.md) --- Diminishing returns modeling
 - [Adstock Effects](../core-concepts/adstock-effects.md) --- Carryover effect estimation
 - [Incrementality](../core-concepts/incrementality.md) --- Causal attribution methodology

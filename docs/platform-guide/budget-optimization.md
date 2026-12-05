@@ -72,7 +72,7 @@ Define how each channel is costed.
 | 2 | **Metric Type** | Dropdown per channel: 💰 Spend, 👁️ Impressions, 👆 Clicks, 📊 GRP, 📈 TRP. Halo (🌟) and Trademark (👑) channels are badged |
 | 3 | **Avg CPM / per-week columns** | Blue-highlighted average column auto-fills all weeks. Edit individual weeks for seasonal cost variation |
 
-Simba supports five metric types:
+The platform supports five metric types:
 
 | Metric Type | Cost Field | Description |
 |---|---|---|
@@ -237,7 +237,7 @@ Optimization results are recommendations, not automatic actions:
 1. **Review with your media team.** Check whether the suggested changes are operationally feasible (minimum buys, platform constraints, creative availability).
 2. **Apply business constraints.** If there are contractual commitments or strategic mandates, add these as constraints in Step 3 and re-run.
 3. **Phase large changes.** If the optimizer recommends a major shift, consider implementing in stages and monitoring actual performance.
-4. **Close the loop.** After implementing, feed new performance data back into Simba. Run [Incremental Measurement](./measurement.md) to update attribution, and the cycle continues.
+4. **Close the loop.** After implementing, feed new performance data back into the platform. Run [Incremental Measurement](./measurement.md) to update attribution, and the cycle continues.
 
 ---
 

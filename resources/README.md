@@ -5,5 +5,5 @@ Additional reference materials for understanding marketing mix modeling, Bayesia
 ## Contents
 
 - **[Glossary](glossary.md)** — Complete terminology reference for MMM and Bayesian statistics
-- **[PyMC-Marketing & Simba](pymc-marketing.md)** — How the open-source project and platform relate
+- **[PyMC-Marketing and the platform](pymc-marketing.md)** — How the open-source project and platform relate
 - **[Further Reading](further-reading.md)** — Papers, articles, and external resources for deeper learning

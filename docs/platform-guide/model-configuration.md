@@ -1,6 +1,6 @@
 # Model Configuration — Deep Reference Guide
 
-This guide provides a detailed reference for every configuration feature in Simba's model building workflow. For the step-by-step wizard overview, see the [Model Creation Wizard](./model-creation-wizard.md). For how [smart defaults](./smart-defaults.md) are calculated, see the Smart Defaults guide.
+This guide provides a detailed reference for every configuration feature in the platform’s model building workflow. For the step-by-step wizard overview, see the [Model Creation Wizard](./model-creation-wizard.md). For how [smart defaults](./smart-defaults.md) are calculated, see the Smart Defaults guide.
 
 The configuration workflow uses a five-step wizard (Source → Model Setup → Variable Selection → Prior Builder → Model Details) to build [Bayesian](../core-concepts/bayesian-modeling.md) Marketing Mix Models or [VAR](../core-concepts/var-modeling.md) models. This page dives deep into each configuration feature.
 

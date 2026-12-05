@@ -1,5 +1,5 @@
 name: Bug Report
-description: Report a bug or issue with the Simba platform
+description: Report a bug or issue with the platform
 title: "[Bug]: "
 labels: ["bug", "triage"]
 body:
@@ -106,8 +106,8 @@ body:
   - type: input
     id: plan
     attributes:
-      label: Simba Plan
-      description: Which Simba plan are you on?
+      label: Platform plan
+      description: Which the platform plan are you on?
       placeholder: e.g., Analyst, Pro, Scale, Enterprise
     validations:
       required: false

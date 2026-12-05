@@ -1,6 +1,6 @@
 # Data Validation — How the Data Validator Checks Your Data
 
-Simba includes an AI-powered Data Validator that checks your uploaded dataset against the requirements of a Bayesian Marketing Mix Model. It catches problems that would otherwise surface as poor model fit or unreliable results.
+The platform includes an AI-powered Data Validator that checks your uploaded dataset against the requirements of a Bayesian Marketing Mix Model. It catches problems that would otherwise surface as poor model fit or unreliable results.
 
 ## Why Data Validation Matters
 

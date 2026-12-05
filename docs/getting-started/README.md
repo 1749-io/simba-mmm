@@ -1,12 +1,14 @@
-# Getting Started with Simba
+<a id="getting-started-with-simba"></a>
 
-Simba is a fully transparent Bayesian Marketing Mix Modeling platform. Every assumption is visible, every prior is configurable, and supported outputs include uncertainty intervals with their definition and availability stated. No code required.
+# Getting started with the platform
+
+Every model assumption is visible, priors are configurable, and supported outputs include uncertainty intervals with their definitions. No code required.
 
 ---
 
 ## Where to Start
 
-- **New to marketing mix modeling?** Start with [What is Simba?](./what-is-simba.md) to understand the platform and methodology
+- **New to marketing mix modeling?** Start with [What is the platform?](./what-is-simba.md) to understand the platform and methodology
 - **Ready to build your first model?** Try the [hands-on tutorial](./first-model-tutorial.md) with sample data, or jump to the [Quick Start Guide](./quick-start-guide.md) for a step-by-step walkthrough
 - **Setting up your team or account?** See [Account Setup](./account-setup.md) for registration, plans, and project configuration
 - **Looking for a specific feature?** Browse the [Platform Overview](./platform-overview.md) to find where things are
@@ -19,7 +21,7 @@ Simba is a fully transparent Bayesian Marketing Mix Modeling platform. Every ass
 
 | Guide | Description |
 |---|---|
-| [What is Simba?](./what-is-simba.md) | What Simba does, who it is for, and how it differs from traditional MMM tools |
+| [What is the platform?](./what-is-simba.md) | What the platform does, who it is for, and how it differs from traditional MMM tools |
 | [Your First Model](./first-model-tutorial.md) | Hands-on tutorial with sample data — build a model in under 2 hours |
 | [Quick Start Guide](./quick-start-guide.md) | Step-by-step from sign-up to your first optimized budget recommendation |
 | [Account Setup](./account-setup.md) | Registration, current plans, and project configuration |
@@ -33,7 +35,7 @@ Simba is a fully transparent Bayesian Marketing Mix Modeling platform. Every ass
 
 ![The platform](./images/simba-platform-workflow.png)
 
-Simba is organized around four main areas:
+The platform is organized around four main areas:
 
 1. **Model Warehouse** --- Upload your data, run the Data Validator, configure your model through a 5-step wizard, and manage saved models and portfolios.
 2. **Active Model** --- Analyze your fitted model: channel contributions, response curves, ROAS, coefficient posteriors with 94% HDI (Highest Density Interval --- the range of most credible values), and diagnostics.
@@ -42,7 +44,9 @@ Simba is organized around four main areas:
 
 ---
 
-## Evaluating Simba?
+<a id="evaluating-simba"></a>
+
+## Evaluating the platform?
 
 If you're comparing tools or building a business case:
 
@@ -58,4 +62,4 @@ If you're comparing tools or building a business case:
 
 ---
 
-**Next step:** [What is Simba?](./what-is-simba.md) to understand the platform, or [Quick Start Guide](./quick-start-guide.md) to build your first model.
+**Next step:** [What is the platform?](./what-is-simba.md) to understand the platform, or [Quick Start Guide](./quick-start-guide.md) to build your first model.

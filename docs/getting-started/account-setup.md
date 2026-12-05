@@ -1,6 +1,6 @@
 # Account Setup --- Registration, Plans, and Project Configuration
 
-This guide covers everything you need to get your Simba account up and running: creating your account, understanding the available plans, and configuring your project.
+This guide covers everything you need to get your account up and running: creating your account, understanding the available plans, and configuring your project.
 
 ---
 
@@ -15,7 +15,7 @@ This guide covers everything you need to get your Simba account up and running: 
 
 ### The Free Trial
 
-Every new account starts with a **28-day free trial**. During this period, you have access to core Simba features so you can evaluate the platform with your own data. No credit card is required to begin.
+Every new account starts with a **28-day free trial**. During this period, you have access to core the platform features so you can evaluate the platform with your own data. No credit card is required to begin.
 
 The trial includes:
 
@@ -32,7 +32,7 @@ At the end of your trial, you can choose a plan to continue. Your data and model
 
 ## Plans
 
-Simba currently offers two plans. For current pricing and to discuss which is right for your team, visit [getsimba.ai](https://getsimba.ai) or contact **info@1749.io**.
+The platform currently offers two plans. For current pricing and to discuss which is right for your team, visit [getsimba.ai](https://getsimba.ai) or contact **info@1749.io**.
 
 ### Enterprise
 
@@ -48,7 +48,7 @@ Simba currently offers two plans. For current pricing and to discuss which is ri
 
 **Best for:** Organizations that want hands-off, expert-driven marketing mix modeling.
 
-- Simba's team of **PhD statisticians** builds, validates, and maintains your models
+- The platform’s team of **PhD statisticians** builds, validates, and maintains your models
 - Full platform access plus expert model configuration and interpretation
 - Regular reporting cadence tailored to your business
 - Strategic consultation on media optimization
@@ -62,7 +62,7 @@ Self-service tiers for individual analysts and smaller teams are coming soon. Th
 
 ## Project Configuration
 
-A **project** is your dedicated environment in Simba. It contains your datasets, model configurations, and results.
+A **project** is your dedicated environment in the platform. It contains your datasets, model configurations, and results.
 
 ### Setting Up Your Project
 
@@ -91,7 +91,7 @@ This is particularly useful for agencies or organizations that need strict data 
 
 ### Two-Factor Authentication (2FA)
 
-For additional account security, Simba supports two-factor authentication. To enable 2FA:
+For additional account security, the platform supports two-factor authentication. To enable 2FA:
 
 1. Go to **Settings > Security**.
 2. Click **Enable Two-Factor Authentication**.
@@ -102,14 +102,14 @@ Once enabled, you will need to provide a code from your authenticator app each t
 
 ### Single Sign-On (SSO)
 
-Simba supports sign-in via **Google** and **Microsoft** accounts.
+The platform supports sign-in via **Google** and **Microsoft** accounts.
 
-- **New to Simba?** Signing in with Google or Microsoft creates your account; no password is needed. If your provider has not verified your email address, we send a confirmation link first.
+- **New to the platform?** Signing in with Google or Microsoft creates your account; no password is needed. If your provider has not verified your email address, we send a confirmation link first.
 - **Already have an account?** Connect a provider to it yourself: go to **Profile > Sign-in methods** and click **Link** next to Google or Microsoft. If you sign in with a provider whose email matches an existing account instead, we email that address a link to connect the provider; nothing is connected until you click it.
 - One provider can be connected per account. **Unlink** it from the same tab at any time, as long as the account has a password.
 - If two-factor authentication is on, you enter your authenticator code after signing in with a provider too.
 
-For full details on Simba's security practices, see [Security and Compliance](../security/README.md).
+For full details on the platform’s security practices, see [Security and Compliance](../security/README.md).
 
 ---
 

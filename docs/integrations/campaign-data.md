@@ -1,6 +1,6 @@
 # Campaign data
 
-Simba models at channel level. **Campaign data** brings the campaigns and ad sets behind each channel into Simba — spend, impressions, clicks, and the platforms' own conversions and value, one row per campaign per day — so campaign-level reports and [campaign incrementality](./campaign-incrementality.md) can read them. It arrives through a data pipeline you already have, and the channel each campaign counts towards is something you declare, never something Simba guesses.
+The platform models at channel level. **Campaign data** brings the campaigns and ad sets behind each channel into the platform — spend, impressions, clicks, and the platforms' own conversions and value, one row per campaign per day — so campaign-level reports and [campaign incrementality](./campaign-incrementality.md) can read them. It arrives through a data pipeline you already have, and the channel each campaign counts towards is something you declare, never something the platform guesses.
 
 ## The shape
 
@@ -48,7 +48,7 @@ The map belongs to the model, so a refit or a second model has its own.
 
 ## Reports
 
-**In the app** the Campaigns tab shows the totals. **Over the API and MCP** the same facts answer questions such as "spend and conversions by campaign for August, weekly": `GET /api/v1/campaigns/report` and the MCP tool `get_campaign_report` run the data-report engine over the facts, grouped by platform, model channel, campaign or ad set, at daily, weekly, monthly, quarterly or yearly grain. Spend of unmapped campaigns appears as its own group, `unmapped`, and is never dropped. These are the platforms' attributed numbers, not Simba's incremental attribution.
+**In the app** the Campaigns tab shows the totals. **Over the API and MCP** the same facts answer questions such as "spend and conversions by campaign for August, weekly": `GET /api/v1/campaigns/report` and the MCP tool `get_campaign_report` run the data-report engine over the facts, grouped by platform, model channel, campaign or ad set, at daily, weekly, monthly, quarterly or yearly grain. Spend of unmapped campaigns appears as its own group, `unmapped`, and is never dropped. These are the platforms' attributed numbers, not the platform’s incremental attribution.
 
 ```
 GET /api/v1/campaigns?model=<hash>                       the campaigns and their channels under this model's map

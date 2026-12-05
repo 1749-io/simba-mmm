@@ -1,13 +1,15 @@
-# SIMBA — Bayesian Marketing Mix Modeling (MMM) Platform
+<a id="simba--bayesian-marketing-mix-modeling-mmm-platform"></a>
+
+# Simply Bayesian AI
 
 [![Website](https://img.shields.io/badge/Website-getsimba.ai-blue)](https://getsimba.ai)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)](#license)
 [![Built With](https://img.shields.io/badge/Built%20on-PyMC-orange)](https://www.pymc.io/)
 [![Security](https://img.shields.io/badge/Security-Cyber%20Essentials%20Certified-green)](#security--compliance)
 
-**Simba is a no-code Bayesian Marketing Mix Modeling platform that measures media effectiveness, optimizes budgets, and forecasts marketing ROI.** Replace spreadsheets, fragmented models, and black-box vendors with one transparent, enterprise-ready platform.
+**Simply Bayesian AI is a no-code Bayesian Marketing Mix Modeling platform that measures media effectiveness, optimizes budgets, and forecasts marketing ROI.** Replace spreadsheets, fragmented models, and black-box vendors with one transparent, enterprise-ready platform.
 
-Built on the open-source [PyMC](https://www.pymc.io/) framework, Simba combines the rigor of Bayesian statistics with an intuitive no-code interface — giving marketing teams enterprise-grade marketing mix modeling without writing a single line of code.
+Built on the open-source [PyMC](https://www.pymc.io/) framework, the platform combines the rigor of Bayesian statistics with an intuitive no-code interface — giving marketing teams enterprise-grade marketing mix modeling without writing a single line of code.
 
 ---
 
@@ -15,13 +17,15 @@ Built on the open-source [PyMC](https://www.pymc.io/) framework, Simba combines 
 
 Marketing Mix Modeling (MMM) is a statistical technique that measures the impact of marketing activities on business outcomes like revenue and conversions. Unlike last-click attribution or multi-touch attribution (MTA), MMM uses aggregate data to isolate the **incremental contribution** of each media channel — accounting for diminishing returns, carryover effects, seasonality, and external factors.
 
-Simba makes MMM accessible to marketing teams who need rigorous measurement without hiring a data science team. See [What is Marketing Mix Modeling?](docs/core-concepts/marketing-mix-modeling.md) for a full explanation.
+The platform makes MMM accessible to marketing teams who need rigorous measurement without hiring a data science team. See [What is Marketing Mix Modeling?](docs/core-concepts/marketing-mix-modeling.md) for a full explanation.
 
 ---
 
-## Why Choose Simba for Marketing Mix Modeling?
+<a id="why-choose-simba-for-marketing-mix-modeling"></a>
 
-| Challenge | How Simba Solves It |
+## Why use the platform for marketing mix modeling?
+
+| Challenge | How the platform solves it |
 |---|---|
 | Black-box MMM vendors deliver "trust me" results | Fully transparent — inspect every prior, parameter, and assumption |
 | Custom MMM models take months to build and maintain | No-code model configuration with smart defaults — first model in 15 minutes |
@@ -59,9 +63,11 @@ Measure long-term brand effects using Bayesian Vector Autoregression — impulse
 
 ---
 
-## How Simba Works
+<a id="how-simba-works"></a>
 
-Simba provides a complete workflow for marketing mix modeling:
+## How the platform works
+
+The platform provides a complete workflow for marketing mix modeling:
 
 **1. Validate** — The [Data Validator](docs/platform-guide/data-auditor.md) automatically audits your data for quality issues before modeling.
 
@@ -75,7 +81,7 @@ Simba provides a complete workflow for marketing mix modeling:
 
 ## The Bayesian Advantage
 
-Simba uses Bayesian Marketing Mix Modeling rather than frequentist regression. This matters because:
+The platform uses Bayesian Marketing Mix Modeling rather than frequentist regression. This matters because:
 
 - **Uncertainty quantification** — supported outputs come with intervals, including a 94% HDI (Highest Density Interval) on model coefficients and on each channel's marginal ROI, so you know how confident to be before acting on a result
 - **Prior knowledge** — encode domain expertise (e.g., "TV has longer carryover than paid search") directly into the model
@@ -90,7 +96,7 @@ Learn more: [Bayesian Modeling Explained](docs/core-concepts/bayesian-modeling.m
 ## Documentation
 
 ### Getting Started
-- [What is Simba?](docs/getting-started/what-is-simba.md) — Product overview and positioning
+- [What is the platform?](docs/getting-started/what-is-simba.md) — Product overview and positioning
 - [Quick Start Guide](docs/getting-started/quick-start-guide.md) — Build your first marketing mix model in 15 minutes
 - [Account Setup](docs/getting-started/account-setup.md) — Registration, plans, and project configuration
 - [Platform Overview](docs/getting-started/platform-overview.md) — UI walkthrough and navigation
@@ -130,16 +136,18 @@ Learn more: [Bayesian Modeling Explained](docs/core-concepts/bayesian-modeling.m
 
 ### Resources
 - [Glossary](resources/glossary.md) — Marketing mix modeling and Bayesian statistics terminology
-- [PyMC-Marketing & Simba](resources/pymc-marketing.md) — How the open-source project and platform relate
+- [PyMC-Marketing and the platform](resources/pymc-marketing.md) — How the open-source project and platform relate
 - [Further Reading](resources/further-reading.md) — Papers, articles, and external resources
 - [FAQ](docs/faq/README.md) — Frequently asked questions
 - [Pricing & Plans](docs/pricing/README.md) — See [getsimba.ai](https://getsimba.ai) for current plans
 
 ---
 
-## Simba vs. Other MMM Solutions
+<a id="simba-vs-other-mmm-solutions"></a>
 
-| Capability | Simba | Google Meridian | Meta Robyn | Custom In-House |
+## How the platform compares with other MMM solutions
+
+| Capability | Simply Bayesian AI | Google Meridian | Meta Robyn | Custom In-House |
 |---|---|---|---|---|
 | No-code UI | Yes | No (Python) | No (R) | No |
 | Bayesian framework | Yes (PyMC) | Yes (lightweight Bayesian) | Ridge regression | Varies |
@@ -167,7 +175,7 @@ For a detailed comparison against other tools, [talk to us](https://getsimba.ai)
 
 ## Built on PyMC
 
-Simba's models are written in [PyMC](https://www.pymc.io/), the open-source probabilistic programming framework. The engine is Simba's own; it does not import PyMC-Marketing. This means:
+The platform’s models are written in [PyMC](https://www.pymc.io/), the open-source probabilistic programming framework. The engine is the platform’s own; it does not import PyMC-Marketing. This means:
 
 - **Full transparency** — the probabilistic models driving your ROI are inspectable and auditable
 - **Scientific rigor** — built on decades of Bayesian statistics research
@@ -186,4 +194,4 @@ Read the [Privacy Policy](https://getsimba.ai/privacy/) and [Terms of Service](h
 
 ---
 
-<sub>[Simba](https://getsimba.ai) — Bayesian Marketing Mix Modeling platform. Built on [PyMC](https://www.pymc.io/).</sub>
+<sub>[Simply Bayesian AI](https://getsimba.ai) — Bayesian Marketing Mix Modeling platform. Built on [PyMC](https://www.pymc.io/).</sub>
