@@ -2,7 +2,7 @@
 
 # What is the platform? --- Bayesian Marketing Mix Modeling Platform
 
-You can build a Bayesian marketing mix model without writing code. [The platform](https://getsimba.ai) uses the statistical approach of [PyMC-Marketing](../core-concepts/bayesian-modeling.md), an open-source Bayesian marketing science framework.
+[Simba](https://getsimba.ai) helps you build a Bayesian marketing mix model without writing code. It uses the statistical approach of [PyMC-Marketing](../core-concepts/bayesian-modeling.md), an open-source Bayesian marketing science framework.
 
 Marketing Mix Modeling answers the fundamental question every marketer faces: **which channels are actually driving results, and how should I allocate my budget?** the platform gives you those answers with full statistical transparency, uncertainty quantification, and actionable optimization recommendations.
 
