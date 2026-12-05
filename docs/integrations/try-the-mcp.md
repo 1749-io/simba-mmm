@@ -2,7 +2,7 @@
 
 # Connect an assistant and ask your first question
 
-After your account is approved, you can connect an AI assistant and give it a question about the **sample model fitted on synthetic data**. For client-specific instructions, see [Connect via MCP](./simba-mcp.md).
+After your account is approved, you can connect an AI assistant to your measurement platform and ask it about the **sample model fitted on synthetic data**. For client-specific instructions, see [Connect via MCP](./simba-mcp.md).
 
 ## 1. Start free
 
