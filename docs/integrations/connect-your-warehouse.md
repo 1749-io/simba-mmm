@@ -1,6 +1,6 @@
 # Connect your warehouse
 
-A **data pipeline** reads your data where it already lives — a database, a data lake, a file — shapes it into Simba's modelling format, and saves each result as a versioned dataset you can build models on. You build a pipeline once in the app; after that it can be run by you, by an agent over the API or [Simba MCP](./simba-mcp.md), or on a schedule (see [Refresh data on a schedule](./refresh-data-on-a-schedule.md)).
+A **data pipeline** reads your data where it already lives — a database, a data lake, a file — shapes it into Simba's modelling format, and saves each result as a versioned dataset you can build models on. You build a pipeline once in the app; after that it can be run by you, by an agent over the API or [Connect via MCP](./simba-mcp.md), or on a schedule (see [Refresh data on a schedule](./refresh-data-on-a-schedule.md)).
 
 ## Sources
 

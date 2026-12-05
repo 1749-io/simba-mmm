@@ -70,5 +70,5 @@ Over MCP: `list_campaigns`, `get_campaign_report` and `set_campaign_mapping`. Re
 - [Campaign incrementality](./campaign-incrementality.md) — incremental ROAS per campaign beside the platform's own ROAS
 - [Connect your warehouse](./connect-your-warehouse.md) — build the pipeline that reads the campaign mart
 - [Refresh data on a schedule](./refresh-data-on-a-schedule.md) — keep the facts current
-- [Simba MCP](./simba-mcp.md) — the tools agents use for the same reads and the map
+- [Connect via MCP](./simba-mcp.md) — the tools agents use for the same reads and the map
 - [Incremental Measurement](../platform-guide/measurement.md) — what channel-level results mean

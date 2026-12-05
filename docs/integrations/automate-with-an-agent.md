@@ -108,4 +108,4 @@ A recurring run can prepare results and a recommendation. Acceptance, manual sig
 - [Refresh data on a schedule](./refresh-data-on-a-schedule.md)
 - [Build a model from a pipeline version](./model-from-a-pipeline-version.md)
 - [Studies](../platform-guide/studies.md)
-- [Simba MCP](./simba-mcp.md)
+- [Connect via MCP](./simba-mcp.md)

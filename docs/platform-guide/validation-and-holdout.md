@@ -2,7 +2,7 @@
 
 Every fitted model reports a table of fit diagnostics, and a model that reserved a holdout also saves its predictions for that window. A Study turns those saved numbers into pass, fail or not-evaluated against a quality policy you declare before the run.
 
-Everything on this page except the holdout fraction itself is read or declared through the API and through [Simba MCP](../integrations/simba-mcp.md). The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) for the exact parameters of `get_model_results`, `create_quality_policy`, `evaluate_study_run`, `assess_study_validation_pair` and `declare_study_holdout_use`.
+Everything on this page except the holdout fraction itself is read or declared through the API and through [Connect via MCP](../integrations/simba-mcp.md). The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) for the exact parameters of `get_model_results`, `create_quality_policy`, `evaluate_study_run`, `assess_study_validation_pair` and `declare_study_holdout_use`.
 
 ## Fit diagnostics a model reports
 
@@ -129,5 +129,5 @@ declare_study_holdout_use(run_id="run_8", declaration_id="3f6c2a10-...", source_
 
 - [Measurement](./measurement.md): reading the Model Stats and Actual vs Model tabs in the dashboard.
 - [Model creation wizard](./model-creation-wizard.md): the Train/Test Split slider and sampling options.
-- [Simba MCP](../integrations/simba-mcp.md): the Studies workflow from recipe to recommendation.
+- [Connect via MCP](../integrations/simba-mcp.md): the Studies workflow from recipe to recommendation.
 - [Incrementality tests](./incrementality-tests.md): calibrating a model with experiment results.
