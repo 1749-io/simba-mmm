@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in Simba, please report it responsibly. **Do not create a public GitHub issue for security vulnerabilities.**
+If you discover a security vulnerability in Simply Bayesian, please report it responsibly. **Do not create a public GitHub issue for security vulnerabilities.**
 
 ### How to Report
 
@@ -27,7 +27,7 @@ Email **info@1749.io** with:
 
 ## Security Overview
 
-Simba is Cyber Essentials certified and implements enterprise-grade security:
+Simply Bayesian is Cyber Essentials certified and implements enterprise-grade security:
 
 - **Encryption at rest**: AES-256 encryption for all stored data
 - **Encryption in transit**: TLS 1.2 or later for all data transmission
