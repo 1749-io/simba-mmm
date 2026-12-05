@@ -44,7 +44,7 @@ Simba’s automated Bayesian pipeline unified data ingestion, modeling, and pred
 
 ---
 
-<a id="how-simba-helps-agencies"></a>
+<a id="how-the-platform-helps-agencies"></a>
 
 ## How Simba helps agencies
 

@@ -93,7 +93,7 @@ Bayesian MMM produces full predictive distributions, not just point forecasts. W
 
 ---
 
-<a id="how-simba-implements-mmm"></a>
+<a id="how-the-platform-implements-mmm"></a>
 
 ## How Simba Implements MMM
 

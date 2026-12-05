@@ -1,4 +1,4 @@
-<a id="supported-channels--media-types-you-can-model-in-simba"></a>
+<a id="supported-channels--media-types-you-can-model-in-the-platform"></a>
 
 # Supported Channels --- Media Types You Can Model in Simba
 

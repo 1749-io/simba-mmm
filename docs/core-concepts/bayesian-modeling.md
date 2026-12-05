@@ -1,5 +1,7 @@
 <a id="bayesian-modeling--the-statistical-foundation-behind-simba"></a>
 
+<a id="bayesian-modeling--the-statistical-foundation-of-the-platform"></a>
+
 # Bayesian Modeling --- The statistical foundation of Simba
 
 > **In brief:** Bayesian modeling gives you a range of likely outcomes (not just a single number), so you can make decisions with known uncertainty. Simba runs the calculations automatically.
@@ -80,7 +82,7 @@ Frequentist analysis encourages a binary "significant or not" framing that is po
 
 ---
 
-<a id="how-simba-uses-pymc-for-bayesian-computation"></a>
+<a id="how-the-platform-uses-pymc-for-bayesian-computation"></a>
 
 ## How Simba Uses PyMC for Bayesian Computation
 
@@ -120,7 +122,7 @@ When Simba forecasts outcomes or optimizes budgets, it does not plug in point es
 
 ---
 
-<a id="benefits-of-bayesian-modeling-in-simba"></a>
+<a id="benefits-of-bayesian-modeling-in-the-platform"></a>
 
 ## Benefits of Bayesian Modeling in Simba
 

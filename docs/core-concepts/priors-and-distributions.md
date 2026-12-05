@@ -1,4 +1,4 @@
-<a id="priors-and-distributions--configuring-bayesian-priors-in-simba"></a>
+<a id="priors-and-distributions--configuring-bayesian-priors-in-the-platform"></a>
 
 # Priors and Distributions --- Configuring Bayesian Priors in Simba
 
@@ -35,7 +35,7 @@ Every prior is visible and inspectable. Stakeholders can review the assumptions 
 
 ---
 
-<a id="types-of-distributions-in-simba"></a>
+<a id="types-of-distributions-in-the-platform"></a>
 
 ## Types of Distributions in Simba
 
@@ -167,6 +167,8 @@ Channels marked as trademark or portfolio effects receive a **75% reduction** in
 ---
 
 <a id="how-to-set-priors-in-simbas-ui"></a>
+
+<a id="how-to-set-priors-in-the-platforms-ui"></a>
 
 ## How to Set Priors in the Prior Builder
 

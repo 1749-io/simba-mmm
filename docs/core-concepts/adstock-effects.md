@@ -96,7 +96,7 @@ These are general guidelines. Your specific results will depend on your brand, c
 
 ---
 
-<a id="configuring-decay-parameters-in-simba"></a>
+<a id="configuring-decay-parameters-in-the-platform"></a>
 
 ## Configuring Decay Parameters in Simba
 
@@ -181,7 +181,7 @@ A quick-service restaurant chain runs a three-month billboard campaign across a 
 
 ---
 
-<a id="adstock-types-in-simba"></a>
+<a id="adstock-types-in-the-platform"></a>
 
 ## Adstock Types in Simba
 

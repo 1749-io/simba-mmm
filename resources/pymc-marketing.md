@@ -1,5 +1,7 @@
 <a id="pymc-marketing--simba--how-the-open-source-project-and-platform-relate"></a>
 
+<a id="pymc-marketing-and-the-platform--how-the-open-source-project-and-platform-relate"></a>
+
 # PyMC-Marketing and Simba
 
 ## What is PyMC-Marketing?
@@ -13,7 +15,7 @@
 
 PyMC-Marketing is built on top of [PyMC](https://www.pymc.io/), one of the most widely used probabilistic programming frameworks in the world.
 
-<a id="how-simba-and-pymc-marketing-relate"></a>
+<a id="how-the-platform-and-pymc-marketing-relate"></a>
 
 ## How Simba and PyMC-Marketing relate
 
@@ -57,6 +59,8 @@ PyMC-Marketing benefits from contributions by statisticians, data scientists, an
 PyMC and PyMC-Marketing are used in academic research, published in peer-reviewed journals, and maintained by professional statisticians. This gives Simba a level of methodological credibility that proprietary tools can't match.
 
 <a id="what-simba-adds-on-top"></a>
+
+<a id="what-the-platform-adds-on-top"></a>
 
 ## What Simba adds
 

@@ -1,6 +1,6 @@
 <a id="platform-overview--navigating-the-simba-interface"></a>
 
-<a id="platform-overview----navigating-the-platform"></a>
+<a id="platform-overview--navigating-the-platform"></a>
 
 # Navigating Simba
 
