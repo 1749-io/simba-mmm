@@ -1,6 +1,6 @@
 # Build a model from a pipeline version
 
-Every pipeline run that produces output saves a version: the output rows, their column names, a row count and a checksum. You can build a model on one specific version over the API or [Simba MCP](./simba-mcp.md), so the model records exactly which data it was fitted on.
+Every pipeline run that produces output saves a version: the output rows, their column names, a row count and a checksum. You can build a model on one specific version over the API or [Connect via MCP](./simba-mcp.md), so the model records exactly which data it was fitted on.
 
 Building and running the pipeline itself is covered in [Connect your warehouse](./connect-your-warehouse.md). The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) for the exact parameters of `list_pipelines`, `list_pipeline_versions`, `get_recipe_draft_template`, `create_recipe_draft`, `publish_recipe_draft` and `launch_study_run`.
 
@@ -78,7 +78,7 @@ get_launch_eligibility(study_id="…", revision_id="…", policy_id="…")
 launch_study_run(study_id="…", revision_id="…", policy_id="…", submission_key="<persisted key>")
 ```
 
-Over HTTP the draft is `POST /api/v1/studies/{study_id}/recipe-drafts` with a body of `{"id": "<uuid>", "name": "…", "snapshot": {…}}` (201), and publication is `POST /api/v1/recipe-drafts/{draft_id}/publish` with `{"publication_id": "<uuid>", "expected_version": 1, "reason": "…"}`, which returns the new `revisions`. Publication may return multiple revisions, one per prepared brand; select and persist the intended revision explicitly. Launching starts a new fit and consumes an attempt. Reuse the same submission key, revision and policy after an ambiguous launch response; changing the key can start another fit. Saving re-checks the source bytes against the recorded origin and refuses a mismatch. Publication freezes the revision; it does not fit. The rest of the Studies flow (quality policies, launching, evaluation) is in [Simba MCP](./simba-mcp.md). After publishing, `get_recipe_revision` reports the recorded origin under `inspection.lineage`, with `available` telling you whether that version is still yours and still hashes the same.
+Over HTTP the draft is `POST /api/v1/studies/{study_id}/recipe-drafts` with a body of `{"id": "<uuid>", "name": "…", "snapshot": {…}}` (201), and publication is `POST /api/v1/recipe-drafts/{draft_id}/publish` with `{"publication_id": "<uuid>", "expected_version": 1, "reason": "…"}`, which returns the new `revisions`. Publication may return multiple revisions, one per prepared brand; select and persist the intended revision explicitly. Launching starts a new fit and consumes an attempt. Reuse the same submission key, revision and policy after an ambiguous launch response; changing the key can start another fit. Saving re-checks the source bytes against the recorded origin and refuses a mismatch. Publication freezes the revision; it does not fit. The rest of the Studies flow (quality policies, launching, evaluation) is in [Connect via MCP](./simba-mcp.md). After publishing, `get_recipe_revision` reports the recorded origin under `inspection.lineage`, with `available` telling you whether that version is still yours and still hashes the same.
 
 ## Which sources run today
 
@@ -104,5 +104,5 @@ A source whose driver is missing is hidden from the builder and refused at previ
 - [Connect your warehouse](./connect-your-warehouse.md)
 - [Refresh data on a schedule](./refresh-data-on-a-schedule.md)
 - [Report sales and media data](./report-sales-and-media-data.md)
-- [Simba MCP](./simba-mcp.md)
+- [Connect via MCP](./simba-mcp.md)
 - [Model configuration](../platform-guide/model-configuration.md)

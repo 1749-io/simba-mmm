@@ -132,7 +132,7 @@ Over HTTP a refusal is `{"error": <message>, "code": <code>}`. Codes are stable 
 
 ## Next steps
 
-- [Simba MCP](../integrations/simba-mcp.md) for connecting a client and the seven-step summary
+- [Connect via MCP](../integrations/simba-mcp.md) for connecting a client and the seven-step summary
 - [Model configuration](./model-configuration.md) for the settings a recipe freezes
 - [Incrementality tests](./incrementality-tests.md) for the lift-test records a recipe can calibrate on
 - [Measurement and diagnostics](./measurement.md) for R-hat and the error metrics a policy checks

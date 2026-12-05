@@ -144,7 +144,7 @@ Use the result to review a bounded reallocation under an explicit assumption tha
 - [Campaign data](./campaign-data.md): ingest daily facts and declare mappings.
 - [Campaign incrementality](./campaign-incrementality.md): understand factors and attribution warnings.
 - [Budget optimisation](../platform-guide/budget-optimization.md): plan channel-level budgets.
-- [Simba MCP](./simba-mcp.md): connect an assistant to the shared API.
+- [Connect via MCP](./simba-mcp.md): connect an assistant to the shared API.
 
 ### Core concepts
 

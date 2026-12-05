@@ -12,8 +12,8 @@ Simba is a no-code MMM platform built on [PyMC](https://www.pymc.io/) by the tea
 |---|---|
 | Understand what Simba does | [What is Simba?](./getting-started/what-is-simba.md) |
 | Build my first model | [Quick Start Guide](./getting-started/quick-start-guide.md) |
-| Try the MCP in five minutes on a sample model | [Try the MCP](./integrations/try-the-mcp.md) |
-| Connect agents to shared studies and models | [Simba MCP integration guide](./integrations/simba-mcp.md) |
+| Try an AI assistant on the sample model | [Connect an assistant](./integrations/try-the-mcp.md) |
+| Connect agents to shared studies and models | [Connect via MCP](./integrations/simba-mcp.md) |
 | Report sales and media data for any period | [Report sales and media data](./integrations/report-sales-and-media-data.md) |
 | Connect my data warehouse or lake | [Connect your warehouse](./integrations/connect-your-warehouse.md) |
 | Keep my data refreshed automatically | [Refresh data on a schedule](./integrations/refresh-data-on-a-schedule.md) |

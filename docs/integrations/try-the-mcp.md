@@ -1,12 +1,14 @@
-# Try the MCP: from sign-up to a first answer in five minutes
+<a id="try-the-mcp-from-sign-up-to-a-first-answer-in-five-minutes"></a>
 
-No sales call, no waiting for approval. Every new Simba account starts with a **sample model fitted on synthetic data**, so an AI assistant connected to your account has something real to answer about before you upload anything. This page walks the whole path; [Simba MCP](./simba-mcp.md) has the full connection details for every client.
+# Connect an assistant and ask your first question
+
+After your account is approved, you can connect an AI assistant and give it a question about the **sample model fitted on synthetic data**. For client-specific instructions, see [Connect via MCP](./simba-mcp.md).
 
 ## 1. Start free
 
 1. Go to [demo.simba-mmm.com/users/signup](https://demo.simba-mmm.com/users/signup). Enter your email address and a password, or sign up with **Google** or **Microsoft**.
-2. Click the confirmation link sent to your inbox. That activates your account.
-3. Sign in. Under **Models → Saved Models**, your Default Project holds **Sample model (synthetic data)**. Its results, curves, optimizer and scenarios all work; the numbers describe a synthetic dataset, and the model says so wherever its name appears.
+2. If you signed up with email and password, confirm your email using the link in your inbox. Then wait for the account approval email before trying to sign in.
+3. Once your account is approved, sign in. Under **Models → Saved Models**, look in your Default Project for **Sample model (synthetic data)**. Its results, curves, optimizer and scenarios all work; the numbers describe a synthetic dataset, and the model says so wherever its name appears.
 
 ## 2. Connect an assistant
 
