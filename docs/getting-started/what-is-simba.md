@@ -56,7 +56,7 @@ You need to understand the incremental impact of each channel, including those t
 
 ## How the platform Differs from Traditional MMM Tools
 
-| Aspect | Traditional MMM | Simply Bayesian AI |
+| Aspect | Traditional MMM | The platform |
 |---|---|---|
 | **Methodology** | Frequentist regression, often opaque | Bayesian inference via PyMC-Marketing, fully transparent |
 | **Uncertainty** | Single point estimates | Full posterior distributions with 94% HDI credible intervals |

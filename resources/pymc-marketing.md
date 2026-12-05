@@ -62,7 +62,7 @@ PyMC and PyMC-Marketing are used in academic research, published in peer-reviewe
 
 While PyMC-Marketing provides the statistical models, the platform adds the enterprise platform layer:
 
-| Capability | PyMC-Marketing | Simply Bayesian AI |
+| Capability | PyMC-Marketing | The platform |
 |------------|---------------|-------|
 | Bayesian MMM models | Yes | Yes (its own PyMC engine) |
 | No-code UI | No (Python required) | Yes |

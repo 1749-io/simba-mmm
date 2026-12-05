@@ -1,0 +1,21 @@
+<nav class="docs-nav" id="docs-navigation" aria-label="Documentation">
+  <a class="docs-nav-home" href="{{ '/' | relative_url }}"{% if current_path == '/' %} aria-current="page"{% endif %}>Documentation home</a>
+  {% for group in site.data.navigation %}
+    {% assign paths = group.links | map: 'path' %}
+    <details{% if paths contains current_path or group.path == current_path %} open{% elsif current_path == '/' and forloop.first %} open{% endif %}>
+      <summary>{{ group.title | escape }}</summary>
+      <ul>
+        {% if group.path %}
+          <li><a href="{{ group.path | relative_url }}"{% if group.path == current_path %} aria-current="page"{% endif %}>Overview</a></li>
+        {% endif %}
+        {% for link in group.links %}
+          <li><a href="{{ link.path | relative_url }}"{% if link.path == current_path %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </details>
+  {% endfor %}
+  <div class="mobile-external">
+    <a href="https://getsimba.ai">Website <span aria-hidden="true">↗</span></a>
+    <a href="https://demo.simba-mmm.com/users/login">Open platform <span aria-hidden="true">↗</span></a>
+  </div>
+</nav>

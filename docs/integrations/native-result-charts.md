@@ -1,6 +1,6 @@
 # Native result charts
 
-> **Available in [Simba MCP v0.16.0](https://github.com/1749-io/simba-mcp/releases/tag/v0.16.0), published on [PyPI](https://pypi.org/project/simba-mcp/0.16.0/).** Your connected MCP server must provide v0.16.0 or a later compatible release, with a compatible backend and an MCP Apps-capable client. Package publication does not upgrade a hosted server: check its version and tool list. Native-client acceptance has not yet been observed and is recorded separately.
+> **Requires [`simba-mcp` 0.16.0](https://github.com/1749-io/simba-mcp/releases/tag/v0.16.0) or later.** The minimum version is available on [PyPI](https://pypi.org/project/simba-mcp/0.16.0/). Your connected MCP server must run a compatible release, with a compatible backend and an MCP Apps-capable client. Package publication does not upgrade a hosted server: check its version and tool list. Native-client acceptance has not yet been observed and is recorded separately.
 
 Three read-only tools display existing results in hosts that support MCP Apps:
 

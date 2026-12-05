@@ -1,6 +1,8 @@
 <a id="simba--bayesian-marketing-mix-modeling-mmm-platform"></a>
 
-# Simply Bayesian AI
+<a id="simply-bayesian-ai"></a>
+
+# Bayesian measurement and planning
 
 [![Website](https://img.shields.io/badge/Website-getsimba.ai-blue)](https://getsimba.ai)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)](#license)
@@ -147,7 +149,7 @@ Learn more: [Bayesian Modeling Explained](docs/core-concepts/bayesian-modeling.m
 
 ## How the platform compares with other MMM solutions
 
-| Capability | Simply Bayesian AI | Google Meridian | Meta Robyn | Custom In-House |
+| Capability | The platform | Google Meridian | Meta Robyn | Custom In-House |
 |---|---|---|---|---|
 | No-code UI | Yes | No (Python) | No (R) | No |
 | Bayesian framework | Yes (PyMC) | Yes (lightweight Bayesian) | Ridge regression | Varies |
@@ -190,8 +192,8 @@ Copyright 2026 1749 Ltd. All rights reserved.
 
 This repository and its contents are proprietary. See [LICENSE](LICENSE) for details.
 
-Read the [Privacy Policy](https://getsimba.ai/privacy/) and [Terms of Service](https://getsimba.ai/terms/) for Simply Bayesian AI.
+Read the [Privacy Policy](https://getsimba.ai/privacy/) and [Terms of Service](https://getsimba.ai/terms/) for the service.
 
 ---
 
-<sub>[Simply Bayesian AI](https://getsimba.ai) — Bayesian Marketing Mix Modeling platform. Built on [PyMC](https://www.pymc.io/).</sub>
+<sub>[Platform website](https://getsimba.ai) · Built on [PyMC](https://www.pymc.io/).</sub>

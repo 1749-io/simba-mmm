@@ -1,0 +1,304 @@
+[
+  {
+    "title": "Get started",
+    "path": "/docs/getting-started/",
+    "links": [
+      {
+        "title": "Platform overview",
+        "path": "/docs/getting-started/what-is-simba.html"
+      },
+      {
+        "title": "Build your first model",
+        "path": "/docs/getting-started/quick-start-guide.html"
+      },
+      {
+        "title": "Follow a worked example",
+        "path": "/docs/getting-started/first-model-tutorial.html"
+      },
+      {
+        "title": "Set up your account",
+        "path": "/docs/getting-started/account-setup.html"
+      },
+      {
+        "title": "Find your way around",
+        "path": "/docs/getting-started/platform-overview.html"
+      }
+    ]
+  },
+  {
+    "title": "Prepare data",
+    "path": "/docs/data/",
+    "links": [
+      {
+        "title": "Data requirements",
+        "path": "/docs/data/data-requirements.html"
+      },
+      {
+        "title": "Prepare your dataset",
+        "path": "/docs/data/data-preparation.html"
+      },
+      {
+        "title": "Validate your data",
+        "path": "/docs/data/data-validation.html"
+      },
+      {
+        "title": "Supported channels",
+        "path": "/docs/data/supported-channels.html"
+      },
+      {
+        "title": "Export data from other platforms",
+        "path": "/docs/data/exporting-from-platforms.html"
+      }
+    ]
+  },
+  {
+    "title": "Use the platform",
+    "path": "/docs/platform-guide/",
+    "links": [
+      {
+        "title": "Studies",
+        "path": "/docs/platform-guide/studies.html"
+      },
+      {
+        "title": "Create a model",
+        "path": "/docs/platform-guide/model-creation-wizard.html"
+      },
+      {
+        "title": "Model configuration",
+        "path": "/docs/platform-guide/model-configuration.html"
+      },
+      {
+        "title": "Smart defaults",
+        "path": "/docs/platform-guide/smart-defaults.html"
+      },
+      {
+        "title": "Data Validator",
+        "path": "/docs/platform-guide/data-auditor.html"
+      },
+      {
+        "title": "Read measurement results",
+        "path": "/docs/platform-guide/measurement.html"
+      },
+      {
+        "title": "Incrementality tests",
+        "path": "/docs/platform-guide/incrementality-tests.html"
+      },
+      {
+        "title": "Validate against a holdout",
+        "path": "/docs/platform-guide/validation-and-holdout.html"
+      },
+      {
+        "title": "Compare scenarios",
+        "path": "/docs/platform-guide/scenario-planning.html"
+      },
+      {
+        "title": "Optimise budgets",
+        "path": "/docs/platform-guide/budget-optimization.html"
+      },
+      {
+        "title": "Portfolio analysis",
+        "path": "/docs/platform-guide/portfolio-analysis.html"
+      },
+      {
+        "title": "Halo and trademark channels",
+        "path": "/docs/platform-guide/halo-trademark-channels.html"
+      },
+      {
+        "title": "Long-term effects",
+        "path": "/docs/platform-guide/long-term-effects.html"
+      },
+      {
+        "title": "Set up a VAR model",
+        "path": "/docs/platform-guide/var-models.html"
+      },
+      {
+        "title": "KPI types and profit",
+        "path": "/docs/platform-guide/kpi-types-and-profit.html"
+      },
+      {
+        "title": "Promotions and pricing",
+        "path": "/docs/platform-guide/promotions-and-pricing.html"
+      },
+      {
+        "title": "Share and collaborate",
+        "path": "/docs/platform-guide/sharing-collaboration.html"
+      },
+      {
+        "title": "Export results and reports",
+        "path": "/docs/platform-guide/exports-reporting.html"
+      },
+      {
+        "title": "Usage tracking",
+        "path": "/docs/platform-guide/usage-tracking.html"
+      },
+      {
+        "title": "Troubleshooting",
+        "path": "/docs/platform-guide/troubleshooting.html"
+      }
+    ]
+  },
+  {
+    "title": "Connect AI & data",
+    "links": [
+      {
+        "title": "Connect an AI assistant",
+        "path": "/docs/integrations/simba-mcp.html"
+      },
+      {
+        "title": "Try with a sample model",
+        "path": "/docs/integrations/try-the-mcp.html"
+      },
+      {
+        "title": "Connect a data warehouse",
+        "path": "/docs/integrations/connect-your-warehouse.html"
+      },
+      {
+        "title": "Schedule a data refresh",
+        "path": "/docs/integrations/refresh-data-on-a-schedule.html"
+      },
+      {
+        "title": "Report sales and media data",
+        "path": "/docs/integrations/report-sales-and-media-data.html"
+      },
+      {
+        "title": "Work with campaign data",
+        "path": "/docs/integrations/campaign-data.html"
+      },
+      {
+        "title": "Measure campaign incrementality",
+        "path": "/docs/integrations/campaign-incrementality.html"
+      },
+      {
+        "title": "Get campaign budget recommendations",
+        "path": "/docs/integrations/campaign-budget-recommendations.html"
+      },
+      {
+        "title": "Build from a pipeline version",
+        "path": "/docs/integrations/model-from-a-pipeline-version.html"
+      },
+      {
+        "title": "Read results through MCP",
+        "path": "/docs/integrations/read-model-results.html"
+      },
+      {
+        "title": "Native result charts",
+        "path": "/docs/integrations/native-result-charts.html"
+      },
+      {
+        "title": "Decide what to test next",
+        "path": "/docs/integrations/experiment-priorities.html"
+      },
+      {
+        "title": "Run the optimiser through MCP",
+        "path": "/docs/integrations/optimize-over-mcp.html"
+      },
+      {
+        "title": "Automate a recurring workflow",
+        "path": "/docs/integrations/automate-with-an-agent.html"
+      }
+    ]
+  },
+  {
+    "title": "Understand the methods",
+    "path": "/docs/core-concepts/",
+    "links": [
+      {
+        "title": "Marketing mix modelling",
+        "path": "/docs/core-concepts/marketing-mix-modeling.html"
+      },
+      {
+        "title": "Bayesian modelling",
+        "path": "/docs/core-concepts/bayesian-modeling.html"
+      },
+      {
+        "title": "Priors and distributions",
+        "path": "/docs/core-concepts/priors-and-distributions.html"
+      },
+      {
+        "title": "Incrementality",
+        "path": "/docs/core-concepts/incrementality.html"
+      },
+      {
+        "title": "Saturation curves",
+        "path": "/docs/core-concepts/saturation-curves.html"
+      },
+      {
+        "title": "Adstock effects",
+        "path": "/docs/core-concepts/adstock-effects.html"
+      },
+      {
+        "title": "Seasonality",
+        "path": "/docs/core-concepts/seasonality.html"
+      },
+      {
+        "title": "Budget optimisation methods",
+        "path": "/docs/core-concepts/budget-optimization.html"
+      },
+      {
+        "title": "Halo effects",
+        "path": "/docs/core-concepts/halo-effects.html"
+      },
+      {
+        "title": "Bayesian VAR",
+        "path": "/docs/core-concepts/var-modeling.html"
+      }
+    ]
+  },
+  {
+    "title": "Examples & reference",
+    "links": [
+      {
+        "title": "Use cases",
+        "path": "/docs/use-cases/"
+      },
+      {
+        "title": "Brand marketers",
+        "path": "/docs/use-cases/brand-marketers.html"
+      },
+      {
+        "title": "Agencies",
+        "path": "/docs/use-cases/agencies.html"
+      },
+      {
+        "title": "Retail and ecommerce",
+        "path": "/docs/use-cases/retail-and-ecommerce.html"
+      },
+      {
+        "title": "Portfolio modelling",
+        "path": "/docs/use-cases/portfolio-modeling.html"
+      },
+      {
+        "title": "Notebooks",
+        "path": "/notebooks/"
+      },
+      {
+        "title": "Resources",
+        "path": "/resources/"
+      },
+      {
+        "title": "Glossary",
+        "path": "/resources/glossary.html"
+      },
+      {
+        "title": "PyMC-Marketing",
+        "path": "/resources/pymc-marketing.html"
+      },
+      {
+        "title": "Further reading",
+        "path": "/resources/further-reading.html"
+      },
+      {
+        "title": "Pricing and access",
+        "path": "/docs/pricing/"
+      },
+      {
+        "title": "Security and compliance",
+        "path": "/docs/security/"
+      },
+      {
+        "title": "Frequently asked questions",
+        "path": "/docs/faq/"
+      }
+    ]
+  }
+]
