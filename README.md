@@ -7,7 +7,7 @@
 
 **Simba is a no-code Bayesian Marketing Mix Modeling platform that measures media effectiveness, optimizes budgets, and forecasts marketing ROI.** Replace spreadsheets, fragmented models, and black-box vendors with one transparent, enterprise-ready platform.
 
-Built on the open-source [PyMC](https://www.pymc.io/) framework by [PyMC Labs](https://www.pymc-labs.com/), the team behind [PyMC-Marketing](https://www.pymc-marketing.io/), Simba combines the rigor of Bayesian statistics with an intuitive no-code interface — giving marketing teams enterprise-grade marketing mix modeling without writing a single line of code.
+Built on the open-source [PyMC](https://www.pymc.io/) framework, Simba combines the rigor of Bayesian statistics with an intuitive no-code interface — giving marketing teams enterprise-grade marketing mix modeling without writing a single line of code.
 
 ---
 
@@ -158,7 +158,7 @@ For a detailed comparison against other tools, [talk to us](https://getsimba.ai)
 ## Getting Help
 
 - **[GitHub Issues](https://github.com/nialloulton/simba-mmm/issues)** — Bug reports, feature requests, and support questions
-- **Email**: info@pymc-labs.com
+- **Email**: info@1749.io
 - **Website**: [getsimba.ai](https://getsimba.ai)
 - **Start free**: [demo.simba-mmm.com/users/signup](https://demo.simba-mmm.com/users/signup)
 - **Book a demo**: [Schedule a call](https://calendly.com/niall-oulton)
@@ -167,7 +167,7 @@ For a detailed comparison against other tools, [talk to us](https://getsimba.ai)
 
 ## Built on PyMC
 
-Simba's models are written in [PyMC](https://www.pymc.io/), the open-source probabilistic programming framework, by [PyMC Labs](https://www.pymc-labs.com/), the team behind [PyMC-Marketing](https://www.pymc-marketing.io/). The engine is Simba's own; it does not import PyMC-Marketing. This means:
+Simba's models are written in [PyMC](https://www.pymc.io/), the open-source probabilistic programming framework. The engine is Simba's own; it does not import PyMC-Marketing. This means:
 
 - **Full transparency** — the probabilistic models driving your ROI are inspectable and auditable
 - **Scientific rigor** — built on decades of Bayesian statistics research
@@ -186,4 +186,4 @@ This repository and its contents are proprietary. See [LICENSE](LICENSE) for det
 
 ---
 
-<sub>[Simba](https://getsimba.ai) — Bayesian Marketing Mix Modeling platform. Built on [PyMC](https://www.pymc.io/) by [PyMC Labs](https://www.pymc-labs.com/), the team behind [PyMC-Marketing](https://www.pymc-marketing.io/).</sub>
+<sub>[Simba](https://getsimba.ai) — Bayesian Marketing Mix Modeling platform. Built on [PyMC](https://www.pymc.io/).</sub>

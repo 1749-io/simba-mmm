@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Need help with Simba? Ask your question below. For urgent issues, you can also email info@pymc-labs.com.
+        Need help with Simba? Ask your question below. For urgent issues, you can also email info@1749.io.
 
   - type: dropdown
     id: category

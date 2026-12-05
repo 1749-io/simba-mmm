@@ -380,4 +380,4 @@ If your model results look unexpected, use the diagnostics to identify the issue
 
 ---
 
-For questions about interpreting model results, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email [info@pymc-labs.com](mailto:info@pymc-labs.com).
+For questions about interpreting model results, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email [info@1749.io](mailto:info@1749.io).

@@ -49,7 +49,7 @@ Trial includes, per 30 days:
 
 ## Self-Service Tiers (Coming Soon)
 
-Self-service tiers for individual analysts and smaller teams are coming soon, offering different levels of access at various price points. Visit [getsimba.ai](https://getsimba.ai) for updates or contact **info@pymc-labs.com** to be notified when they launch.
+Self-service tiers for individual analysts and smaller teams are coming soon, offering different levels of access at various price points. Visit [getsimba.ai](https://getsimba.ai) for updates or contact **info@1749.io** to be notified when they launch.
 
 ---
 
@@ -86,7 +86,7 @@ When your 28-day trial ends:
 
 **Want to estimate your return?** [Talk to us](https://getsimba.ai) and we will walk through it with your numbers.
 
-For specific pricing, visit [getsimba.ai](https://getsimba.ai) or contact our sales team at **info@pymc-labs.com**.
+For specific pricing, visit [getsimba.ai](https://getsimba.ai) or contact our sales team at **info@1749.io**.
 
 > [Start free](https://demo.simba-mmm.com/users/signup) | [Book a call](https://calendly.com/niall-oulton)
 

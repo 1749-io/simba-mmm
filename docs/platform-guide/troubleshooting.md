@@ -86,5 +86,5 @@ If your issue isn't covered above:
 
 1. **Check the [FAQ](../faq/README.md)** for general questions
 2. **Open a GitHub issue** at [github.com/nialloulton/simba-mmm/issues](https://github.com/nialloulton/simba-mmm/issues) for documentation gaps
-3. **Email support** at [info@pymc-labs.com](mailto:info@pymc-labs.com) for platform issues
+3. **Email support** at [info@1749.io](mailto:info@1749.io) for platform issues
 4. **Book a call** at [calendly.com/simba-onboarding](https://calendly.com/simba-onboarding) for hands-on help

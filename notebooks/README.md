@@ -55,4 +55,4 @@ The `data/` directory contains synthetic marketing datasets used across notebook
 
 ## About
 
-Built by [PyMC Labs](https://www.pymc-labs.com/) as companion materials for [Simba MMM](https://www.simba-mmm.com/). The open-source [PyMC-Marketing](https://github.com/pymc-labs/pymc-marketing) library provides the foundation; these notebooks show you how to use it effectively.
+These notebooks are companion materials for [Simba MMM](https://www.simba-mmm.com/). The open-source [PyMC-Marketing](https://github.com/pymc-labs/pymc-marketing) library provides the foundation; these notebooks show you how to use it effectively.

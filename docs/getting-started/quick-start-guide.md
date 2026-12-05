@@ -186,7 +186,7 @@ Congratulations — you have built, interpreted, and optimized your first Bayesi
 | **Poor model fit** | Review diagnostics and consider adding control variables, adjusting priors, or checking data quality. A poor fit often means the model is missing an important driver (seasonality, promotions, competitor activity). See [Model Diagnostics](../platform-guide/measurement.md). |
 | **Results seem unreasonable** | Check your priors and data. Common causes: overly vague priors allowing unrealistic coefficients, missing control variables that inflate channel credit, or data errors. See [Setting Priors](../platform-guide/model-configuration.md). |
 
-For additional help, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@pymc-labs.com**.
+For additional help, [open a GitHub issue](https://github.com/nialloulton/simba-mmm/issues) or email **info@1749.io**.
 
 ---
 
