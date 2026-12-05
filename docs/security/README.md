@@ -21,10 +21,10 @@ Your marketing data is encrypted, isolated, and protected by enterprise-grade in
 
 ## Enterprise
 
-For organizations with advanced security, compliance, or data residency requirements, contact **info@pymc-labs.com** or [book a call](https://calendly.com/niall-oulton).
+For organizations with advanced security, compliance, or data residency requirements, contact **info@1749.io** or [book a call](https://calendly.com/niall-oulton).
 
 ---
 
 ## Report a Vulnerability
 
-If you discover a security issue, email **info@pymc-labs.com**. Please do not publicly disclose until we have had an opportunity to address it.
+If you discover a security issue, email **info@1749.io**. Please do not publicly disclose until we have had an opportunity to address it.

@@ -66,7 +66,7 @@ For a detailed comparison against specific tools (Meta's Robyn, Google's Meridia
 
 ## The PyMC-Marketing Foundation
 
-Simba is built on [PyMC-Marketing](../core-concepts/bayesian-modeling.md), the open-source Bayesian marketing science library maintained by the PyMC Labs team. This means:
+Simba is built on [PyMC-Marketing](../core-concepts/bayesian-modeling.md), the open-source Bayesian marketing science library maintained by its open-source contributors. This means:
 
 - **Proven methodology.** PyMC-Marketing implements peer-reviewed Bayesian media mix modeling techniques used by leading data science teams worldwide.
 - **Active development.** The underlying engine benefits from continuous improvements by a global open-source community.

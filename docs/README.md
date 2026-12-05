@@ -178,11 +178,11 @@ How different teams and industries use Simba.
 ## Getting Help
 
 - **[GitHub Issues](https://github.com/1749-io/simba-mmm/issues)** --- Bug reports, feature requests, documentation feedback
-- **Email**: info@pymc-labs.com
+- **Email**: info@1749.io
 - **Website**: [getsimba.ai](https://getsimba.ai)
 - **Start free**: [demo.simba-mmm.com/users/signup](https://demo.simba-mmm.com/users/signup)
 - **Book a demo**: [Schedule a call](https://calendly.com/niall-oulton)
 
 ---
 
-<sub>Built on [PyMC-Marketing](https://www.pymc-marketing.io/) by [PyMC Labs](https://www.pymc-labs.com/). Documentation for [Simba](https://getsimba.ai) --- Bayesian Marketing Mix Modeling platform.</sub>
+<sub>Documentation for [Simba](https://getsimba.ai) --- Bayesian Marketing Mix Modeling platform.</sub>

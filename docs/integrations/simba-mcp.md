@@ -141,7 +141,7 @@ Releases so far have kept existing tool names, required inputs and default paylo
 
 > Inspect my connected Simba backend capabilities and list my studies for the project I select. Summarize available workflow operations and any unknown capabilities. Do not upload data, create a model or launch a run.
 
-For setup problems, include the server version and tool names in a [public MCP issue](https://github.com/1749-io/simba-mcp/issues), without credentials or private data, or contact [info@pymc-labs.com](mailto:info@pymc-labs.com).
+For setup problems, include the server version and tool names in a [public MCP issue](https://github.com/1749-io/simba-mcp/issues), without credentials or private data, or contact [info@1749.io](mailto:info@1749.io).
 
 ## Next steps
 
