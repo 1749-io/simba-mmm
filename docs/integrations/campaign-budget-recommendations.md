@@ -14,7 +14,7 @@ This contract requires a backend and MCP version that provide the campaign margi
 | Incremental ROAS | Attributed incremental revenue divided by observed spend. An average return, distinct from marginal return. |
 | Unavailable | The evidence or constraints cannot support this calculation. It does not mean zero return. |
 
-The model's planning curve includes [carryover](../core-concepts/adstock-effects.md) after the spending period. Dividing a budget by days does not produce a forecast of revenue realised on each day. The feature does not choose different budgets for Mondays, weekends or individual future dates.
+The model's planning curve includes [carryover](../core-concepts/adstock-effects.md) after the spending period. Dividing a budget by days does not produce a forecast of revenue realized on each day. The feature does not choose different budgets for Mondays, weekends or individual future dates.
 
 ## Required evidence
 
@@ -62,7 +62,7 @@ r_daily,c(d) = e_c × s_c × R_ch(q × d / s_c) / q
 m_daily,c(d) = e_c × R'_ch(q × d / s_c)
 ```
 
-The daily response expression is a unit conversion of the planning response, including its carryover convention. It is not a daily realised-revenue forecast.
+The daily response expression is a unit conversion of the planning response, including its carryover convention. It is not a daily realized-revenue forecast.
 
 ## Bounds, allocation and rounding
 
@@ -84,7 +84,7 @@ These are synthetic figures explaining the method, not a recommendation for an a
 
 ## Read through the API or MCP
 
-Both routes require `read:models` and enforce model ownership. Neither starts a fit, creates an optimiser run, changes mappings nor applies platform budgets. The marginal route reads point evidence without starting a posterior interval job.
+Both routes require `read:models` and enforce model ownership. Neither starts a fit, creates an optimizer run, changes mappings nor applies platform budgets. The marginal route reads point evidence without starting a posterior interval job.
 
 ```text
 GET /api/v1/campaigns/marginal?model=<hash>&start=2026-09-01&end=2026-09-28&level=campaign
@@ -143,11 +143,11 @@ Use the result to review a bounded reallocation under an explicit assumption tha
 
 - [Campaign data](./campaign-data.md): ingest daily facts and declare mappings.
 - [Campaign incrementality](./campaign-incrementality.md): understand factors and attribution warnings.
-- [Budget optimisation](../platform-guide/budget-optimization.md): plan channel-level budgets.
+- [Budget optimization](../platform-guide/budget-optimization.md): plan channel-level budgets.
 - [Connect via MCP](./simba-mcp.md): connect an assistant to the shared API.
 
 ### Core concepts
 
 - [Saturation curves](../core-concepts/saturation-curves.md)
-- [Marginal-return optimisation](../core-concepts/budget-optimization.md)
+- [Marginal-return optimization](../core-concepts/budget-optimization.md)
 - [Incrementality](../core-concepts/incrementality.md)

@@ -16,7 +16,7 @@ This guide covers every major feature of the platform, organized around the four
 
 - **[Validation Metrics, Holdouts and Quality Policies](./validation-and-holdout.md)** --- Fit diagnostics and their thresholds, reserving a holdout, saved prediction windows, and declaring the quality policy a study run is scored against.
 
-- **[Studies](./studies.md)** --- One shared record of a modelling question: drafts, published revisions, diffs, calibration, quality policies, evaluations and the Champion a person finally chooses.
+- **[Studies](./studies.md)** --- One shared record of a modeling question: drafts, published revisions, diffs, calibration, quality policies, evaluations and the Champion a person finally chooses.
 
 ### Step 3: Predict
 

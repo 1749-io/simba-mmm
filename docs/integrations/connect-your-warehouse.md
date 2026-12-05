@@ -1,6 +1,6 @@
 # Connect your warehouse
 
-A **data pipeline** reads data from a connected source, such as a database, data lake or file, and shapes it for modelling.
+A **data pipeline** reads data from a connected source, such as a database, data lake or file, and shapes it for modeling.
 
 You configure data sources in the Simba application. With the appropriate permissions, an AI assistant or agent can use MCP to run a configured pipeline. Simba’s backend connects to the source and saves the output as a versioned dataset for marketing measurement.
 

@@ -90,7 +90,7 @@ The platform bridges this gap by letting you **calibrate the model with lift tes
 This creates a virtuous cycle:
 
 1. Run a lift test on a high-priority channel.
-2. Record the result as an incrementality test, or import it from the tool that analysed it, and add it to the model from the Model Details step.
+2. Record the result as an incrementality test, or import it from the tool that analyzed it, and add it to the model from the Model Details step.
 3. The model uses this likelihood constraint to improve estimates for all channels (because a better-calibrated response curve for one channel reduces ambiguity for correlated channels).
 4. Use model output to prioritize the next lift test.
 

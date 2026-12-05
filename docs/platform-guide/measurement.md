@@ -316,7 +316,7 @@ When you start a model fit, it progresses through these statuses:
 | **Under Way** | Bayesian inference actively running with progress indicator |
 | **Complete** | Model finished successfully; results available for review |
 | **Failed** | Error during fitting --- check the error message for data issues, prior misconfiguration, or convergence problems |
-| **Revoked** | Manually cancelled before completion |
+| **Revoked** | Manually canceled before completion |
 | **Time Exceeded** | Exceeded maximum computation time; consider reducing complexity |
 
 You can navigate away during model fitting and return when it completes. Model status is visible in the Warehouse and on the Dashboard.

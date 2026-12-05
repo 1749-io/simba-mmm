@@ -31,7 +31,7 @@ After building a model, it appears in the **Available Models** tab with real-tim
 | **COMPLETE** | Check (green) | Successfully fitted. View, save, and delete actions available. |
 | **FAILED** | AlertTriangle (red) | Fitting failed. Click for error details. Delete available. |
 | **TIME_EXCEEDED** | Clock (orange) | Fitting exceeded the time limit. Treated like a failure. |
-| **REVOKED** | PauseCircle (blue) | User cancelled the fitting process. |
+| **REVOKED** | PauseCircle (blue) | User canceled the fitting process. |
 | **REVOKE_IN_PROGRESS** | MoreHorizontal (blue) | Cancellation in progress. |
 
 ### Saved Models & Projects

@@ -8,7 +8,7 @@ Both features are available through the API and through [Connect via MCP](./simb
 
 A report needs to know what each column means: the KPI, a brand, a spend line, a price. **The platform never guesses this from a column name.** You declare column roles once, when you upload the data, or with each report request.
 
-Only three names are recognised without a declaration, because the data schema itself defines them:
+Only three names are recognized without a declaration, because the data schema itself defines them:
 
 - a column named `date`;
 - `{channel}_spend`, which is spend for that channel;

@@ -36,11 +36,11 @@ The factor is 120,000 ÷ 200,000 = 0.60. Brand exact keeps the highest increment
 
 ## When there is no platform value
 
-A channel whose campaigns carry no platform value (a CSV without conversions, or an ad platform that reports none) has no split to scale. Its incremental revenue is shared across its campaigns **by spend**, labelled `spend share` on every row; add `platform_value` to the pipeline's output for the attribution-scaled numbers. A campaign without platform value in a channel that has some gets no incremental ROAS and is named; it is never given a share.
+A channel whose campaigns carry no platform value (a CSV without conversions, or an ad platform that reports none) has no split to scale. Its incremental revenue is shared across its campaigns **by spend**, labeled `spend share` on every row; add `platform_value` to the pipeline's output for the attribution-scaled numbers. A campaign without platform value in a channel that has some gets no incremental ROAS and is named; it is never given a share.
 
 ## Credible intervals
 
-The 94% HDI (3%–97%) on each factor comes from the model's posterior draws. The first time a window is asked for, a background job summarises the draws for that window; until then the page says the intervals are on their way and shows the point estimates, then refreshes itself when they arrive. A model whose draws cannot be loaded says so and shows point estimates only. No band is ever estimated in their place. When a channel's interval spans zero the factor is marked **uninformative**: the model is not sure the channel is incremental at all, and a per-campaign number for it says little.
+The 94% HDI (3%–97%) on each factor comes from the model's posterior draws. The first time a window is asked for, a background job summarizes the draws for that window; until then the page says the intervals are on their way and shows the point estimates, then refreshes itself when they arrive. A model whose draws cannot be loaded says so and shows point estimates only. No band is ever estimated in their place. When a channel's interval spans zero the factor is marked **uninformative**: the model is not sure the channel is incremental at all, and a per-campaign number for it says little.
 
 ## In the app
 

@@ -1,6 +1,6 @@
 # Recurring automation: a weekly refresh and report from an external agent
 
-An external scheduler can refresh a pipeline, freeze its output in a Studies recipe, launch an authorised fit and read its results. The scheduler supplies the cadence, credentials, durable job state and model-authoring rules. The platform does not automatically approve the resulting model or select it as Champion.
+An external scheduler can refresh a pipeline, freeze its output in a Studies recipe, launch an authorized fit and read its results. The scheduler supplies the cadence, credentials, durable job state and model-authoring rules. The platform does not automatically approve the resulting model or select it as Champion.
 
 This guide describes the current pipeline-version workflow. New pipeline runs store their output as a `PipelineVersion`; they do not create an uploaded-file dataset. Do not discover a fresh version by searching `list_uploads` for a generated filename.
 
@@ -8,7 +8,7 @@ This guide describes the current pipeline-version workflow. New pipeline runs st
 
 Use a synthetic pipeline, a study in a project you own, and an explicit active quality policy for your rehearsal. Replace every example id with an id returned from your account. Author and validate the model configuration before enabling a recurring fit. A source template provides bytes and defaults, not a validated specification.
 
-Keep an API key in the scheduler's secret store. The workflow needs `ingest` for pipeline discovery, `read:models` for templates and study reads, `create:models` for pipeline runs, drafts, publication and model launches, and `read:results` for the report. Keys expire and require rotation. Creating a key, choosing scientific thresholds and authorising recurring compute are setup decisions, not actions the example performs.
+Keep an API key in the scheduler's secret store. The workflow needs `ingest` for pipeline discovery, `read:models` for templates and study reads, `create:models` for pipeline runs, drafts, publication and model launches, and `read:results` for the report. Keys expire and require rotation. Creating a key, choosing scientific thresholds and authorizing recurring compute are setup decisions, not actions the example performs.
 
 ## Refresh and pin the exact version
 
@@ -43,7 +43,7 @@ A repeated draft creation with the same UUID and content returns the existing dr
 
 ## Runnable launch and report stage
 
-The following Python example requires `requests`, an already published synthetic revision and an active policy. It **starts a new fit** on its first successful submission. Run it only after authorising that compute. It is the launch/report stage, not a complete unattended authoring integration. The pipeline refresh and version-to-snapshot authoring steps above must be implemented and validated for your data before scheduling the whole cycle.
+The following Python example requires `requests`, an already published synthetic revision and an active policy. It **starts a new fit** on its first successful submission. Run it only after authorizing that compute. It is the launch/report stage, not a complete unattended authoring integration. The pipeline refresh and version-to-snapshot authoring steps above must be implemented and validated for your data before scheduling the whole cycle.
 
 Set `SIMBA_API_URL` to the service origin, `SIMBA_API_KEY` from a secret store, and `SIMBA_STUDY_ID`, `SIMBA_REVISION_ID`, `SIMBA_POLICY_ID`, `SIMBA_SUBMISSION_KEY` to your persisted job values. Keep the same values on retry.
 

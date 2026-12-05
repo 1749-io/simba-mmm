@@ -52,7 +52,7 @@ A margin is a fraction of revenue in (0, 1]. You can supply it in two ways, and 
 | Parameter | Shape | Rule |
 |---|---|---|
 | `operating_margin` | One number, for example `0.30` | Applied to every date in the dataset |
-| `operating_margin_column` | Name of a column in the uploaded CSV | Values must be uniformly fractions in (0, 1] or uniformly percentages in (1, 100]; percentages are normalised; mixed units are refused |
+| `operating_margin_column` | Name of a column in the uploaded CSV | Values must be uniformly fractions in (0, 1] or uniformly percentages in (1, 100]; percentages are normalized; mixed units are refused |
 
 In the app you pick the margin column in Variable Selection; yearly margins can simply repeat across each year's rows.
 
@@ -92,7 +92,7 @@ With only these two sections requested, Profit is Revenue times the forward scal
 
 ## Optimize for profit
 
-The optimizer's default objective is revenue. With `objective="profit"` it maximises the margin-weighted response minus spend, risk-adjusted by `gamma` in the same way as the revenue objective. A stored margin is used automatically; otherwise pass `forward_margin`, or the run is refused.
+The optimizer's default objective is revenue. With `objective="profit"` it maximizes the margin-weighted response minus spend, risk-adjusted by `gamma` in the same way as the revenue objective. A stored margin is used automatically; otherwise pass `forward_margin`, or the run is refused.
 
 ```
 run_optimizer(model_hash="abc123", total_budget=1000000, num_periods=4, gamma=0.0, currency="USD",

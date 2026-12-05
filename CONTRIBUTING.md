@@ -38,6 +38,8 @@ If you'd like to improve the documentation itself:
 
 ### Documentation Style Guide
 
+- Use American English in documentation, navigation, and image descriptions. Keep official names, published titles, and exact quotations as written.
+
 - Use clear, concise language accessible to marketing professionals
 - Explain technical concepts (Bayesian modeling, priors, etc.) in plain terms before diving into detail
 - Include practical examples wherever possible

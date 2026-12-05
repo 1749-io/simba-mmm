@@ -98,7 +98,7 @@ Under the `aumann_shapley`, `shapley` and `proportional_normalized` conventions 
 
 `posterior` has one row per fitted coefficient (each channel and control in the model's prior table) with `Variable`, `mean`, `sd`, `hdi_3%`, `hdi_97%` and `r_hat`. The interval is the 94% highest density interval (3% to 97%); quote it next to the mean. The same columns are shown on the [Coefficients tab](../platform-guide/measurement.md#coefficients).
 
-`r_hat` has one row per parameter, `{"Parameter", "R_hat"}`, over all posterior variables, including transform parameters such as `tv_activity_decay` that the `posterior` rows do not cover; multi-dimensional variables are labelled with their coordinate, and when a model has more parameters than the stored table holds, the rows with the highest R-hat are kept. `model_stats` is a list of rows with `Test Name`, `Output`, `Evaluation` and a `Status` flag; its `Max R_hat` row reads "Model has converged." when the maximum is 1.2 or below, and "Model has not converged, simplify the model." above 1.2. Use `r_hat` to find which parameter block is responsible.
+`r_hat` has one row per parameter, `{"Parameter", "R_hat"}`, over all posterior variables, including transform parameters such as `tv_activity_decay` that the `posterior` rows do not cover; multi-dimensional variables are labeled with their coordinate, and when a model has more parameters than the stored table holds, the rows with the highest R-hat are kept. `model_stats` is a list of rows with `Test Name`, `Output`, `Evaluation` and a `Status` flag; its `Max R_hat` row reads "Model has converged." when the maximum is 1.2 or below, and "Model has not converged, simplify the model." above 1.2. Use `r_hat` to find which parameter block is responsible.
 
 ## Join on channel names
 
@@ -120,7 +120,7 @@ The body is one `# section` header followed by a CSV block per section, blocks s
 
 ## Things to keep in mind
 
-- **Results cover the model's training period.** `start`, `end` and `granularity` cut the per-period sections to a window and recompute `channel_summary`; that behaviour is described in [Cut model results to a window](./report-sales-and-media-data.md#cut-model-results-to-a-window). Bucketed rows carry `period_start` and `period_end` instead of `Date`, bucketed `coefficients` rows add `Periods` (native periods in the bucket), and bucketed `actual_vs_model` rows drop the `hdi_` bands.
+- **Results cover the model's training period.** `start`, `end` and `granularity` cut the per-period sections to a window and recompute `channel_summary`; that behavior is described in [Cut model results to a window](./report-sales-and-media-data.md#cut-model-results-to-a-window). Bucketed rows carry `period_start` and `period_end` instead of `Date`, bucketed `coefficients` rows add `Periods` (native periods in the bucket), and bucketed `actual_vs_model` rows drop the `hdi_` bands.
 - **Dates in the per-period sections are millisecond epoch integers**, not strings.
 - **Contributions are in KPI units; revenue lives in `coefficients`.** Do not multiply a contribution by a single multiplier yourself: each period has its own.
 - **`Overlap` is not a channel.** Never rank it, share it, or feed it to the optimizer or a scenario.

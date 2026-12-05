@@ -1,6 +1,6 @@
 # Studies: drafts, published revisions, diffs, calibration, quality policies and the Champion
 
-A study is a shared record of one modelling question: the recipes that were tried, every run they produced, how each run scored against a quality policy, and which model a person finally chose. Analysts in the application and agents over the API or MCP read and write the same study objects, so nothing about a study lives only in a chat.
+A study is a shared record of one modeling question: the recipes that were tried, every run they produced, how each run scored against a quality policy, and which model a person finally chose. Analysts in the application and agents over the API or MCP read and write the same study objects, so nothing about a study lives only in a chat.
 
 The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) for the exact parameters of every tool named below. The short [Studies workflow](../integrations/simba-mcp.md#a-studies-workflow) on the MCP page gives the seven-step summary; this page walks the lifecycle end to end.
 
@@ -62,7 +62,7 @@ The eligibility read returns `can_launch`, `blockers`, the `budget`, the `policy
 |---|---|
 | `permission_denied` | Ask the project owner to launch; this study is shared read-only |
 | `policy_not_found`, `policy_retired` | Choose an active policy that belongs to this study |
-| `study_inactive` | Resume the study; a paused study blocks new reservations without cancelling running work |
+| `study_inactive` | Resume the study; a paused study blocks new reservations without canceling running work |
 | `revision_not_found` | Choose a saved revision of a recipe in this study |
 | `attempts_exhausted`, `concurrency_exhausted` | Raise the attempt limit in study settings, or wait for a running fit to finish |
 | `unsupported_family` | Only MMM and VAR recipes launch from a study |
@@ -86,7 +86,7 @@ evaluate_study_run(run_id=..., policy_id=...)
 
 Built-in metrics are `r_hat_max`, `mae`, `rmse`, `wape`, `prediction_mae`, `prediction_rmse` and `prediction_wape`; WAPE is a fraction. Artifact-backed checks read saved diagnostics, retained-sampling counts and provenance status; custom numeric, boolean and manual checks are described in the tool reference. To change a policy, create a new one with `derived_from_policy_id` and read `diff_quality_policies` to see what moved; `retire_quality_policy` stops a policy taking new launches and assessments while keeping it readable everywhere it is already named.
 
-An assessment is immutable once saved. Each check reports `pass`, `fail` or `not_evaluated`. The report status is `fail` when any required check failed, `not_evaluated` when any required check had no evidence or the policy has no required checks, and otherwise `review_required`. A report never says "pass": the best outcome is `review_required`, because built-in errors describe the fitted window, not held-out validation, and business validity is a human judgement. VAR runs are reported as `not_evaluated` with scope `unsupported_model_family` today, whatever policy is named; quality-policy checks establish nothing for a VAR run. `compare_study_runs` ranks 2 to 20 runs under one policy and refuses to rank rows whose family, dataset, outcome, units, window or output kind differ.
+An assessment is immutable once saved. Each check reports `pass`, `fail` or `not_evaluated`. The report status is `fail` when any required check failed, `not_evaluated` when any required check had no evidence or the policy has no required checks, and otherwise `review_required`. A report never says "pass": the best outcome is `review_required`, because built-in errors describe the fitted window, not held-out validation, and business validity is a human judgment. VAR runs are reported as `not_evaluated` with scope `unsupported_model_family` today, whatever policy is named; quality-policy checks establish nothing for a VAR run. `compare_study_runs` ranks 2 to 20 runs under one policy and refuses to rank rows whose family, dataset, outcome, units, window or output kind differ.
 
 ## Recommend, then a person decides
 

@@ -29,7 +29,7 @@ Seeing the sample model confirms the assistant can read your models. If it is mi
 
 ## Try the full sample workflow
 
-Under the connection options, **Set-up and test prompt** has a **Copy prompt** button for a longer exercise. It includes an optimiser run and a scenario. These use planning allowances and create saved runs, so approve the planning permissions and choose to run this exercise when you are ready. Review the prompt before pasting it. It does two things:
+Under the connection options, **Set-up and test prompt** has a **Copy prompt** button for a longer exercise. It includes an optimizer run and a scenario. These use planning allowances and create saved runs, so approve the planning permissions and choose to run this exercise when you are ready. Review the prompt before pasting it. It does two things:
 
 1. **Set-up.** It tells the assistant how it is connected (the URL, or the key and config) and asks it to confirm the connection by listing your models, where it should find the sample model.
 2. **A six-step workflow on the sample model.** Results (which channels drove revenue, ROI and contribution per channel, fit and convergence), response curves (which channel is nearest saturation, which has headroom), marginal ROI at today's spend, an optimizer run at the current budget, one scenario that moves 10% of the largest channel's spend to the channel with most headroom, and a description of the dataset behind the model.

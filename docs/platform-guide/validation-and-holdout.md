@@ -21,7 +21,7 @@ The `model_stats` section is a list of rows. Each row has a `Test Name`, an `Out
 | `Leave-One-Out-CV` | expected log predictive density from leave-one-out cross-validation | relative metric, higher is better; status `info` |
 | `Pareto K (% influential)` | share of observations whose Pareto k is above 0.7 | `warning` when above 10%, or when any observation is above 1 |
 | `Jarque-Bera (p value)` | normality of the residuals | p above 0.05 means the residuals are normal |
-| `Out-of-Sample MAPE (%)`, `Out-of-Sample R-Squared`, `Out-of-Sample RMSE` | the same fit statistics on the holdout window | present only when the model reserved a holdout; out-of-sample MAPE below 10 generalises well, above 20 is a `warning` |
+| `Out-of-Sample MAPE (%)`, `Out-of-Sample R-Squared`, `Out-of-Sample RMSE` | the same fit statistics on the holdout window | present only when the model reserved a holdout; out-of-sample MAPE below 10 generalizes well, above 20 is a `warning` |
 
 Two more things about convergence:
 

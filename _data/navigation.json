@@ -92,7 +92,7 @@
         "path": "/docs/platform-guide/scenario-planning.html"
       },
       {
-        "title": "Optimise budgets",
+        "title": "Optimize budgets",
         "path": "/docs/platform-guide/budget-optimization.html"
       },
       {
@@ -193,7 +193,7 @@
         "path": "/docs/integrations/experiment-priorities.html"
       },
       {
-        "title": "Run the optimiser through MCP",
+        "title": "Run the optimizer through MCP",
         "path": "/docs/integrations/optimize-over-mcp.html"
       },
       {
@@ -207,11 +207,11 @@
     "path": "/docs/core-concepts/",
     "links": [
       {
-        "title": "Marketing mix modelling",
+        "title": "Marketing mix modeling",
         "path": "/docs/core-concepts/marketing-mix-modeling.html"
       },
       {
-        "title": "Bayesian modelling",
+        "title": "Bayesian modeling",
         "path": "/docs/core-concepts/bayesian-modeling.html"
       },
       {
@@ -235,7 +235,7 @@
         "path": "/docs/core-concepts/seasonality.html"
       },
       {
-        "title": "Budget optimisation methods",
+        "title": "Budget optimization methods",
         "path": "/docs/core-concepts/budget-optimization.html"
       },
       {
@@ -268,7 +268,7 @@
         "path": "/docs/use-cases/retail-and-ecommerce.html"
       },
       {
-        "title": "Portfolio modelling",
+        "title": "Portfolio modeling",
         "path": "/docs/use-cases/portfolio-modeling.html"
       },
       {
