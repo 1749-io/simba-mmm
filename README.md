@@ -188,7 +188,7 @@ The platform’s models are written in [PyMC](https://www.pymc.io/), the open-so
 
 ## License
 
-Copyright 2026 1749 Ltd. All rights reserved.
+Copyright 2026 [1749 Ltd](https://getsimba.ai/company-details/). All rights reserved.
 
 This repository and its contents are proprietary. See [LICENSE](LICENSE) for details.
 
