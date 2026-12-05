@@ -1,6 +1,6 @@
 # Resources
 
-Additional reference materials for understanding marketing mix modeling, Bayesian statistics, and the Simba platform.
+Additional reference materials for understanding marketing mix modeling, Bayesian statistics, and the platform.
 
 ## Contents
 

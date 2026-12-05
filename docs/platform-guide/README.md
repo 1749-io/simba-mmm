@@ -1,6 +1,6 @@
 # Platform Guide
 
-This guide covers every major feature of the Simba MMM platform, organized around the four-step workflow: **Audit, Measure, Predict, Optimize**. Each page explains what a feature does, how to use it, and how to interpret the results.
+This guide covers every major feature of the platform, organized around the four-step workflow: **Audit, Measure, Predict, Optimize**. Each page explains what a feature does, how to use it, and how to interpret the results.
 
 ## The Simba Workflow
 

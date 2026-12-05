@@ -1,6 +1,6 @@
 # Glossary --- Marketing Mix Modeling and Bayesian Statistics Terminology
 
-A comprehensive reference of terms used in marketing mix modeling (MMM), Bayesian statistics, and the Simba platform.
+A comprehensive reference of terms used in marketing mix modeling (MMM), Bayesian statistics, and the platform.
 
 ---
 

@@ -4,7 +4,7 @@ Thank you for your interest in improving the Simba documentation. This guide exp
 
 ## Reporting Bugs
 
-If you've found a bug in the Simba platform, please let us know:
+If you've found a bug in the platform, please let us know:
 
 1. **Check existing issues** — search [open issues](https://github.com/1749-io/simba-mmm/issues) to avoid duplicates
 2. **Create a bug report** — use our [bug report template](https://github.com/1749-io/simba-mmm/issues/new?template=bug_report.yml)
