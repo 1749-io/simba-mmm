@@ -1,6 +1,8 @@
 <a id="what-is-simba--bayesian-marketing-mix-modeling-platform"></a>
 
-# What is the platform? --- Bayesian Marketing Mix Modeling Platform
+<a id="what-is-the-platform--bayesian-marketing-mix-modeling-platform"></a>
+
+# What is Simba?
 
 [Simba](https://getsimba.ai) helps you build a Bayesian marketing mix model without writing code. It uses the statistical approach of [PyMC-Marketing](../core-concepts/bayesian-modeling.md), an open-source Bayesian marketing science framework.
 
