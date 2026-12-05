@@ -15,7 +15,7 @@ This guide covers everything you need to get your account up and running: creati
 
 ### The Free Trial
 
-Every new account starts with a **28-day free trial**. During this period, you have access to core the platform features so you can evaluate the platform with your own data. No credit card is required to begin.
+Every new account starts with a **28-day free trial**. During this period, you have access to Simba’s core features so you can evaluate it with your own data. No credit card is required to begin.
 
 The trial includes:
 

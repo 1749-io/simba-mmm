@@ -52,4 +52,4 @@ Don't wait for quarterly reviews. The platform’s budget optimizer provides ong
 
 ---
 
-*See also: [Agencies](agencies.md) | [What is the platform?](../getting-started/what-is-simba.md)*
+*See also: [Agencies](agencies.md) | [What is Simba?](../getting-started/what-is-simba.md)*

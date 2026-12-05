@@ -1,6 +1,6 @@
 # Marketing Mix Modeling (MMM) --- What It Is and Why It Matters
 
-> **In brief:** MMM measures how each marketing channel drives revenue, so you can reallocate budget to what actually works. In the platform, you upload spend and revenue data and the model estimates each channel's contribution automatically.
+> **In brief:** MMM measures how each marketing channel drives revenue, so you can reallocate budget to what actually works. In Simba, you upload spend and revenue data and the model estimates each channel's contribution automatically.
 
 Marketing Mix Modeling is a statistical technique that quantifies the impact of marketing activities on business outcomes such as revenue, conversions, or customer acquisition. By analyzing historical data across all channels simultaneously, MMM answers the question every marketing leader asks: **"Where should I spend my next dollar?"**
 
@@ -23,7 +23,7 @@ Two forces have driven MMM's modern renaissance:
 
 1. **Privacy regulation and signal loss.** The deprecation of third-party cookies, Apple's App Tracking Transparency, and regulations like GDPR and CCPA have eroded the accuracy of digital attribution. Multi-touch attribution (MTA) systems that depend on user-level tracking are losing the data they need to function.
 
-2. **Open-source tooling.** Libraries like PyMC-Marketing have democratized Bayesian MMM, making it possible for teams of any size to build rigorous models without seven-figure consulting budgets. The platform builds on this foundation to deliver a no-code experience.
+2. **Open-source tooling.** Libraries like PyMC-Marketing have democratized Bayesian MMM, making it possible for teams of any size to build rigorous models without seven-figure consulting budgets. Simba builds on this foundation to deliver a no-code experience.
 
 ---
 
@@ -47,7 +47,7 @@ MTA tells you which touchpoints a converting user encountered. MMM tells you how
 
 Randomized experiments are the gold standard for causal inference on a single channel. If you can run a geo-based holdout test for paid search, the result is a clean estimate of incremental lift.
 
-The limitation is scale: you cannot run simultaneous experiments on every channel every quarter. MMM fills the gap by providing **always-on, cross-channel measurement**. The platform also lets you integrate lift test results as calibration data, combining the rigor of experiments with the breadth of modeling. See [Incrementality](./incrementality.md) for details.
+The limitation is scale: you cannot run simultaneous experiments on every channel every quarter. MMM fills the gap by providing **always-on, cross-channel measurement**. Simba also lets you integrate lift test results as calibration data, combining the rigor of experiments with the breadth of modeling. See [Incrementality](./incrementality.md) for details.
 
 ---
 
@@ -66,7 +66,7 @@ The limitation is scale: you cannot run simultaneous experiments on every channe
 
 Traditional MMM uses ordinary least squares (OLS) or similar frequentist regression techniques. These approaches produce point estimates --- single "best guess" numbers --- with no natural way to express uncertainty or incorporate prior knowledge.
 
-Bayesian MMM, the approach the platform uses, improves on traditional MMM in several critical ways:
+Bayesian MMM, the approach Simba uses, improves on traditional MMM in several critical ways:
 
 ### 1. Full Uncertainty Quantification
 
@@ -87,38 +87,38 @@ Marketing datasets are often short --- one to three years of weekly data means 5
 ### 5. Coherent Probabilistic Predictions
 
 ![Bayesian vs frequentist MMM comparison](./images/bayesian-vs-frequentist.png)
-*Traditional MMM gives point estimates with error bars. Bayesian MMM (the platform) provides full posterior distributions showing the complete range of plausible values for each channel, with 94% HDI intervals.*
+*Traditional MMM gives point estimates with error bars. Bayesian MMM in Simba provides full posterior distributions showing the complete range of plausible values for each channel, with 94% HDI intervals.*
 
-Bayesian MMM produces full predictive distributions, not just point forecasts. When the platform’s optimizer recommends a budget allocation, it can quantify the probability that the recommendation will outperform the status quo.
+Bayesian MMM produces full predictive distributions, not just point forecasts. When Simba’s optimizer recommends a budget allocation, it can quantify the probability that the recommendation will outperform the status quo.
 
 ---
 
-<a id="how-simba-implements-mmm"></a>
+<a id="how-the-platform-implements-mmm"></a>
 
-## How the platform Implements MMM
+## How Simba Implements MMM
 
-The platform provides no-code Bayesian MMM built on **PyMC**, using its own model engine. Here is how the platform brings MMM to life:
+Simba provides no-code Bayesian MMM through its own **PyMC** model engine.
 
 ### The Four-Step Workflow
 
-![the platform four-step workflow](./images/simba-workflow.png)
+![Simba four-step workflow](./images/simba-workflow.png)
 
 
 1. **Audit** --- Upload your data, then choose **Start Validator Agent** and choose a validation AI model to request checks for missing values, date gaps, outliers and structural issues. Review the findings before building a model; uploading alone does not start this agent.
 
-2. **Measure** --- Configure your model through the UI. Select your target variable, choose channels, set [priors](./priors-and-distributions.md), and define [saturation](./saturation-curves.md) and [adstock](./adstock-effects.md) structures. The platform fits a full Bayesian model and returns posterior distributions over every parameter.
+2. **Measure** --- Configure your model through the UI. Select your target variable, choose channels, set [priors](./priors-and-distributions.md), and define [saturation](./saturation-curves.md) and [adstock](./adstock-effects.md) structures. Simba fits a full Bayesian model and returns posterior distributions over every parameter.
 
-3. **Predict** --- Use the fitted model to forecast outcomes under hypothetical spend scenarios. The platform propagates uncertainty through every prediction so you see the range of likely outcomes, not just a single number.
+3. **Predict** --- Use the fitted model to forecast outcomes under hypothetical spend scenarios. Simba propagates uncertainty through every prediction so you see the range of likely outcomes, not just a single number.
 
-4. **Optimize** --- the platform’s budget optimizer finds the spend allocation that maximizes your expected incremental outcome, subject to constraints you define (minimum spend floors, maximum caps, total budget).
+4. **Optimize** --- the Budget Optimizer finds the spend allocation that maximizes your expected incremental outcome, subject to constraints you define (minimum spend floors, maximum caps, total budget).
 
 ### Fully Transparent
 
-The platform is not a black box. Every prior, every parameter estimate, and every model diagnostic is visible and inspectable in the UI. You can see the [saturation curves](./saturation-curves.md), examine the [adstock decay](./adstock-effects.md), review convergence diagnostics, and export the full posterior for offline analysis. This transparency is essential for building trust with stakeholders and for scientific rigor.
+Simba is not a black box. Every prior, every parameter estimate, and every model diagnostic is visible and inspectable in the UI. You can see the [saturation curves](./saturation-curves.md), examine the [adstock decay](./adstock-effects.md), review convergence diagnostics, and export the full posterior for offline analysis. This transparency is essential for building trust with stakeholders and for scientific rigor.
 
 ### No-Code Configuration
 
-You do not need to write Python, Stan, or any code to build a production-grade Bayesian MMM in the platform. The UI exposes all the configuration options --- channel selection, prior specification, saturation function choice, seasonality controls --- through intuitive forms and visual feedback. Data scientists who want deeper control can inspect the underlying PyMC model specification at any time.
+You do not need to write Python, Stan, or any code to build a production-grade Bayesian MMM in Simba. The UI exposes all the configuration options --- channel selection, prior specification, saturation function choice, seasonality controls --- through intuitive forms and visual feedback. Data scientists who want deeper control can inspect the underlying PyMC model specification at any time.
 
 ---
 
@@ -126,8 +126,8 @@ You do not need to write Python, Stan, or any code to build a production-grade B
 
 - MMM measures the causal contribution of each marketing channel to business outcomes using aggregate, privacy-safe data.
 - It complements (and in many cases replaces) multi-touch attribution and fills the gaps between experiments.
-- Bayesian MMM --- the approach the platform uses --- provides uncertainty quantification, prior knowledge integration, and superior small-sample performance compared to traditional regression.
-- The platform operationalizes Bayesian MMM through a four-step workflow (Audit, Measure, Predict, Optimize) with full transparency and no-code configuration.
+- Bayesian MMM --- the approach Simba uses --- provides uncertainty quantification, prior knowledge integration, and superior small-sample performance compared to traditional regression.
+- Simba operationalizes Bayesian MMM through a four-step workflow (Audit, Measure, Predict, Optimize) with full transparency and no-code configuration.
 
 ---
 
@@ -138,5 +138,5 @@ You do not need to write Python, Stan, or any code to build a production-grade B
 ## Next Steps
 
 - [Bayesian Modeling](./bayesian-modeling.md) --- Understand the statistical foundation in depth.
-- [Incrementality](./incrementality.md) --- Learn how the platform isolates causal impact.
+- [Incrementality](./incrementality.md) --- Learn how Simba isolates causal impact.
 - [Saturation Curves](./saturation-curves.md) --- Explore diminishing returns modeling.

@@ -37,4 +37,4 @@ Growth Dynamics used the platform to deliver weekly, transparent model updates t
 
 ---
 
-*See also: [What is the platform?](../getting-started/what-is-simba.md) | [Pricing](../pricing/README.md)*
+*See also: [What is Simba?](../getting-started/what-is-simba.md) | [Pricing](../pricing/README.md)*

@@ -8,10 +8,10 @@ Every model assumption is visible, priors are configurable, and supported output
 
 ## Where to Start
 
-- **New to marketing mix modeling?** Start with [What is the platform?](./what-is-simba.md) to understand the platform and methodology
+- **New to marketing mix modeling?** Start with [What is Simba?](./what-is-simba.md) to learn how Simba works
 - **Ready to build your first model?** Try the [hands-on tutorial](./first-model-tutorial.md) with sample data, or jump to the [Quick Start Guide](./quick-start-guide.md) for a step-by-step walkthrough
 - **Setting up your team or account?** See [Account Setup](./account-setup.md) for registration, plans, and project configuration
-- **Looking for a specific feature?** Browse the [Platform Overview](./platform-overview.md) to find where things are
+- **Looking for a specific feature?** Read [Navigating Simba](./platform-overview.md) to find the tab you need
 
 > **Unfamiliar with a term?** See the [Glossary](../../resources/glossary.md) for definitions.
 
@@ -21,11 +21,11 @@ Every model assumption is visible, priors are configurable, and supported output
 
 | Guide | Description |
 |---|---|
-| [What is the platform?](./what-is-simba.md) | What the platform does, who it is for, and how it differs from traditional MMM tools |
+| [What is Simba?](./what-is-simba.md) | What Simba does, who it is for, and how it differs from traditional MMM tools |
 | [Your First Model](./first-model-tutorial.md) | Hands-on tutorial with sample data — build a model in under 2 hours |
 | [Quick Start Guide](./quick-start-guide.md) | Step-by-step from sign-up to your first optimized budget recommendation |
 | [Account Setup](./account-setup.md) | Registration, current plans, and project configuration |
-| [Platform Overview](./platform-overview.md) | Navigating the interface --- every tab, wizard step, and feature location |
+| [Navigating Simba](./platform-overview.md) | A guide to the interface --- every tab, wizard step, and feature location |
 
 ---
 
@@ -62,4 +62,4 @@ If you're comparing tools or building a business case:
 
 ---
 
-**Next step:** [What is the platform?](./what-is-simba.md) to understand the platform, or [Quick Start Guide](./quick-start-guide.md) to build your first model.
+**Next step:** [What is Simba?](./what-is-simba.md) to learn how Simba works, or [Quick Start Guide](./quick-start-guide.md) to build your first model.

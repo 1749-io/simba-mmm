@@ -1,10 +1,12 @@
 <a id="bayesian-modeling--the-statistical-foundation-behind-simba"></a>
 
-# Bayesian Modeling --- The statistical foundation of the platform
+<a id="bayesian-modeling--the-statistical-foundation-of-the-platform"></a>
 
-> **In brief:** Bayesian modeling gives you a range of likely outcomes (not just a single number), so you can make decisions with known uncertainty. In the platform, this runs automatically — no statistics knowledge needed.
+# Bayesian Modeling --- The statistical foundation of Simba
 
-The platform is built on Bayesian statistics. This page explains what that means, why it matters for marketing measurement, and how it works in practice --- all without assuming a statistics background.
+> **In brief:** Bayesian modeling gives you a range of likely outcomes (not just a single number), so you can make decisions with known uncertainty. Simba runs the calculations automatically.
+
+Simba is built on Bayesian statistics. This page explains what that means, why it matters for marketing measurement, and how it works in practice --- all without assuming a statistics background.
 
 ---
 
@@ -24,19 +26,19 @@ Every Bayesian model follows the same logical structure:
 
 ### Step 1: Define the Prior
 
-The **prior** represents what you believe about a parameter before seeing the data. In the platform, priors describe your expectations about things like:
+The **prior** represents what you believe about a parameter before seeing the data. In Simba, priors describe your expectations about things like:
 
 - How effective each channel is at driving conversions
 - How quickly the impact of an ad decays over time ([adstock](./adstock-effects.md))
 - How steeply a channel's response saturates ([saturation curves](./saturation-curves.md))
 
-Priors can be **informative** (expressing strong expectations based on domain knowledge) or **weakly informative** (expressing only broad constraints, like "this parameter should be positive"). The platform provides smart default priors that work well for most use cases, and you can adjust them when you have domain knowledge. See [Priors and Distributions](./priors-and-distributions.md) for a full guide.
+Priors can be **informative** (expressing strong expectations based on domain knowledge) or **weakly informative** (expressing only broad constraints, like "this parameter should be positive"). Simba provides smart default priors that work well for most use cases, and you can adjust them when you have domain knowledge. See [Priors and Distributions](./priors-and-distributions.md) for a full guide.
 
 ### Step 2: Define the Likelihood
 
 The **likelihood** describes how the observed data relates to the model parameters. In an MMM context, the likelihood encodes the relationship between channel spend (after saturation and adstock transformations), control variables, seasonality, and the outcome variable. It answers the question: "Given a specific set of parameter values, how probable is the data we actually observed?"
 
-You do not need to define the likelihood manually in the platform. The platform constructs it automatically from your data and model configuration.
+Simba builds the likelihood from your data and model settings.
 
 ### Step 3: Compute the Posterior
 
@@ -80,15 +82,15 @@ Frequentist analysis encourages a binary "significant or not" framing that is po
 
 ---
 
-<a id="how-simba-uses-pymc-for-bayesian-computation"></a>
+<a id="how-the-platform-uses-pymc-for-bayesian-computation"></a>
 
-## How the platform Uses PyMC for Bayesian Computation
+## How Simba Uses PyMC for Bayesian Computation
 
-The platform’s statistical engine is powered by **PyMC-Marketing**, an open-source probabilistic programming library maintained by the PyMC development team. PyMC-Marketing is purpose-built for marketing science applications, providing pre-built components for saturation functions, adstock transformations, and time-varying effects.
+Simba’s modelling engine uses **PyMC**, an open-source probabilistic programming library. It shares statistical foundations with [PyMC-Marketing](../../resources/pymc-marketing.md), which provides components for saturation, adstock and time-varying effects.
 
 Under the hood, PyMC uses advanced sampling algorithms --- specifically **Markov Chain Monte Carlo (MCMC)** methods (algorithms that draw thousands of random samples to map out the posterior distribution) --- to explore the posterior distribution. The core sampler is the **No-U-Turn Sampler (NUTS)** (an efficient MCMC algorithm that automatically tunes its step size), a state-of-the-art variant of Hamiltonian Monte Carlo that efficiently handles high-dimensional parameter spaces.
 
-You do not need to understand MCMC to use the platform. The platform manages sampling configuration, convergence diagnostics, and chain validation automatically. But if you are a data scientist who wants to go deeper, the platform exposes convergence metrics (R-hat, effective sample size, trace plots) for full diagnostic transparency.
+Simba manages sampling and checks convergence automatically. You can inspect R-hat, effective sample size and trace plots in the model diagnostics.
 
 ---
 
@@ -103,7 +105,7 @@ A **credible interval** (sometimes called a Bayesian confidence interval) is a r
 - "There is a 94% probability that paid search ROAS is between 2.1x and 3.8x."
 - "There is a 94% probability that TV's incremental contribution last quarter was between $1.2M and $2.0M."
 
-The platform uses **94% credible intervals** by default, which is a common convention in Bayesian analysis (chosen for technical reasons related to the tails of the posterior distribution).
+Simba uses **94% credible intervals** by default, which is a common convention in Bayesian analysis (chosen for technical reasons related to the tails of the posterior distribution).
 
 ### Why Uncertainty Matters for Decisions
 
@@ -116,13 +118,13 @@ A naive analysis would favor Channel B because its point estimate is higher. But
 
 ### Propagating Uncertainty Through Predictions
 
-When the platform forecasts outcomes or optimizes budgets, it does not plug in point estimates. It samples from the full posterior distribution and propagates uncertainty through every calculation. The result is a predictive distribution --- a range of likely outcomes --- rather than a single number. This means budget recommendations come with honest assessments of upside and downside risk.
+When Simba forecasts outcomes or optimizes budgets, it does not plug in point estimates. It samples from the full posterior distribution and propagates uncertainty through every calculation. The result is a predictive distribution --- a range of likely outcomes --- rather than a single number. This means budget recommendations come with honest assessments of upside and downside risk.
 
 ---
 
-<a id="benefits-of-bayesian-modeling-in-simba"></a>
+<a id="benefits-of-bayesian-modeling-in-the-platform"></a>
 
-## Benefits of Bayesian Modeling in the platform
+## Benefits of Bayesian Modeling in Simba
 
 ### Incorporate Domain Knowledge
 Encode industry benchmarks and expert intuition as informative priors. Lift test results are integrated separately as likelihood observations in the Model Details step. The model treats this knowledge as evidence, weighting it against the observed data.
@@ -137,7 +139,7 @@ Every parameter in the model has a full posterior distribution, not just a point
 Bayesian methods offer natural tools for comparing model specifications (e.g., with or without a channel, different saturation functions) without relying on fragile hypothesis tests.
 
 ### Fully Transparent
-The platform’s UI lets you inspect every prior, posterior, and diagnostic. You can see exactly what the model assumed, how the data updated those assumptions, and how confident the final estimates are.
+Simba’s UI lets you inspect every prior, posterior, and diagnostic. You can see exactly what the model assumed, how the data updated those assumptions, and how confident the final estimates are.
 
 ---
 
@@ -146,8 +148,8 @@ The platform’s UI lets you inspect every prior, posterior, and diagnostic. You
 - Bayesian inference updates prior beliefs with observed data to produce posterior distributions --- full probability statements about every parameter.
 - Bayesian credible intervals are more intuitive and more useful for decision-making than frequentist confidence intervals.
 - Priors let you incorporate domain knowledge, stabilize estimation with limited data, and avoid implausible results.
-- The platform uses PyMC-Marketing's MCMC sampling engine to compute posteriors automatically, with full diagnostic transparency.
-- Uncertainty propagation means the platform’s predictions and optimizations are risk-aware by default.
+- Simba uses PyMC’s MCMC samplers to estimate posteriors and displays the convergence diagnostics.
+- Uncertainty propagation means Simba’s predictions and optimizations are risk-aware by default.
 
 ---
 
@@ -157,6 +159,6 @@ The platform’s UI lets you inspect every prior, posterior, and diagnostic. You
 
 ## Next Steps
 
-- [Priors and Distributions](./priors-and-distributions.md) --- Learn how to configure priors in the platform’s UI.
+- [Priors and Distributions](./priors-and-distributions.md) --- Learn how to configure priors in the Prior Builder.
 - [Marketing Mix Modeling](./marketing-mix-modeling.md) --- See how Bayesian inference powers MMM.
 - [Incrementality](./incrementality.md) --- Understand how Bayesian posteriors quantify causal impact.

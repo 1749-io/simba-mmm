@@ -28,29 +28,29 @@ The client required agile insights across both digital and physical channels to 
 
 ### The Solution
 
-Using the platform, Growth Dynamics brought advanced MMM capabilities in-house. They now deliver **weekly, transparent model updates** to their client, enabling agile budget shifts across digital and physical channels without waiting for quarterly reports.
+Using Simba, Growth Dynamics brought advanced MMM capabilities in-house. They now deliver **weekly, transparent model updates** to their client, enabling agile budget shifts across digital and physical channels without waiting for quarterly reports.
 
-The platform’s automated Bayesian pipeline unified data ingestion, modeling, and predictive forecasting in a single interface. The built-in validation and diagnostics ensured every weekly update was robust, reliable, and explainable --- giving the client confidence to act on insights immediately.
+Simba’s automated Bayesian pipeline unified data ingestion, modeling, and predictive forecasting in a single interface. The built-in validation and diagnostics ensured every weekly update was robust, reliable, and explainable --- giving the client confidence to act on insights immediately.
 
 ### The Outcomes
 
 - **12x faster reporting** --- Reduced the reporting cycle from quarterly to weekly, enabling the client to react to market trends in days rather than months.
 - **Omnichannel visibility** --- For the first time, a single model captured both online revenue and brick-and-mortar sales across all marketing channels, replacing fragmented platform-specific reports.
-- **Agency differentiation** --- Growth Dynamics elevated their positioning from analytics vendor to strategic advisor, powered by the platform’s transparent, enterprise-grade MMM capabilities.
+- **Agency differentiation** --- Growth Dynamics elevated their positioning from analytics vendor to strategic advisor, powered by Simba’s transparent, enterprise-grade MMM capabilities.
 
-> *"the platform has been an excellent solution for our team, offering the flexibility to utilise sophisticated models without the burden of internal maintenance. Its ability to quickly ingest our data into a highly customisable framework has significantly reduced our technical overhead and saved valuable time. The built-in safeguards and robust support have made the platform a reliable, efficient tool, perfectly suited for analytics teams focused on actionable outcomes rather than infrastructure management. We consider the platform a strong, dependable partner in our analytics workflow."*
+> *"SIMBA has been an excellent solution for our team, offering the flexibility to utilise sophisticated models without the burden of internal maintenance. Its ability to quickly ingest our data into a highly customisable framework has significantly reduced our technical overhead and saved valuable time. The built-in safeguards and robust support have made SIMBA a reliable, efficient tool, perfectly suited for analytics teams focused on actionable outcomes rather than infrastructure management. We consider SIMBA a strong, dependable partner in our analytics workflow."*
 >
 > --- **Charlie de Thibault**, Head of Analytics at Growth Dynamics
 
 ---
 
-<a id="how-simba-helps-agencies"></a>
+<a id="how-the-platform-helps-agencies"></a>
 
-## How the platform Helps Agencies
+## How Simba helps agencies
 
 ### Manage Multiple Clients in One Platform
 
-The platform supports agencies with multi-project environments where each client has isolated data storage. Cross-client optimizations and portfolio modeling let you compare and optimize across brands.
+Simba supports agencies with multi-project environments where each client has isolated data storage. Cross-client optimizations and portfolio modeling let you compare and optimize across brands.
 
 ### Consistent Methodology, Client-Specific Results
 
@@ -66,7 +66,7 @@ For agencies managing multiple brands or multi-market clients, [portfolio models
 
 ### Move from Quarterly to Weekly
 
-With the platform’s automated pipeline, agencies can deliver weekly model refreshes to clients --- as Growth Dynamics demonstrated. The [Data Validator](../data/data-validation.md) ensures each data refresh is clean, and the model fitting process takes minutes, not days.
+With Simba’s automated pipeline, agencies can deliver weekly model refreshes to clients --- as Growth Dynamics demonstrated. The [Data Validator](../data/data-validation.md) ensures each data refresh is clean, and the model fitting process takes minutes, not days.
 
 ### Fully Transparent Client Trust
 
@@ -82,7 +82,7 @@ When clients ask "how does this work?", you can show them. Every [prior is visib
 4. **Run measurement** --- Fit the model and generate incremental attribution by channel.
 5. **Build scenarios** --- Create budget scenarios for client strategy sessions using the Scenario Planner.
 6. **Optimize** --- Run the Budget Optimizer to find the allocation that maximizes each client's return.
-7. **Report** --- Use the platform’s contribution charts, response curves, and waterfall visualizations for client presentations.
+7. **Report** --- Use Simba’s contribution charts, response curves, and waterfall visualizations for client presentations.
 8. **Refresh weekly** --- Update the data and refit to keep insights current.
 
 ---

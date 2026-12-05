@@ -1,6 +1,8 @@
 <a id="pymc-marketing--simba--how-the-open-source-project-and-platform-relate"></a>
 
-# PyMC-Marketing and the platform — How the Open-Source Project and Platform Relate
+<a id="pymc-marketing-and-the-platform--how-the-open-source-project-and-platform-relate"></a>
+
+# PyMC-Marketing and Simba
 
 ## What is PyMC-Marketing?
 
@@ -13,25 +15,25 @@
 
 PyMC-Marketing is built on top of [PyMC](https://www.pymc.io/), one of the most widely used probabilistic programming frameworks in the world.
 
-<a id="how-simba-and-pymc-marketing-relate"></a>
+<a id="how-the-platform-and-pymc-marketing-relate"></a>
 
-## How the platform and PyMC-Marketing Relate
+## How Simba and PyMC-Marketing relate
 
-The platform was **built on PyMC by the team behind PyMC-Marketing**. The platform’s modeling engine is its own PyMC code; it does not import PyMC-Marketing. The two share the same statistical foundations and conventions (adstock, saturation, lift tests as likelihood observations), and the tutorial notebooks in this repository use PyMC-Marketing to teach them. Think of it this way:
+The team behind PyMC-Marketing built Simba on **PyMC**. Simba runs its own PyMC modelling engine. The two share the same statistical foundations and conventions (adstock, saturation, lift tests as likelihood observations), and the tutorial notebooks in this repository use PyMC-Marketing to teach them. Think of it this way:
 
 | Layer | What It Is |
 |-------|-----------|
 | **PyMC** | The probabilistic programming engine (open-source) |
 | **PyMC-Marketing** | The marketing-specific modeling library (open-source), by the same team |
-| **the platform** | The enterprise platform, with its own PyMC engine, UI, data validation, scenario planning, and optimization |
+| **Simba** | The enterprise platform, with its own PyMC engine, UI, data validation, scenario planning, and optimization |
 
-The platform **writes the PyMC code so you don't have to**. The platform translates your UI configurations (priors, saturation, decay) into a PyMC model, runs Bayesian inference, and presents results through an intuitive interface.
+Simba takes the priors, saturation and decay settings you choose, builds a PyMC model, runs Bayesian inference and displays the results.
 
 ## What This Means for Users
 
 ### Full Transparency
 
-Because the platform is built on open-source foundations:
+Because Simba is built on open-source foundations:
 
 - The modeling methodology is **publicly available and peer-reviewed**
 - You can inspect how priors, saturation, and adstock are implemented
@@ -50,19 +52,21 @@ Your modeling logic is built on an open standard. If you ever wanted to:
 
 ### Community-Driven Improvement
 
-PyMC-Marketing benefits from contributions by statisticians, data scientists, and marketing analysts worldwide. Improvements to the open-source library flow into the platform as platform updates.
+PyMC-Marketing benefits from contributions by statisticians, data scientists, and marketing analysts worldwide. The two projects draw on research and feedback from the same community.
 
 ### Scientific Rigor
 
-PyMC and PyMC-Marketing are used in academic research, published in peer-reviewed journals, and maintained by professional statisticians. This gives the platform a level of methodological credibility that proprietary tools can't match.
+PyMC and PyMC-Marketing are used in academic research, published in peer-reviewed journals, and maintained by professional statisticians. This gives Simba a level of methodological credibility that proprietary tools can't match.
 
 <a id="what-simba-adds-on-top"></a>
 
-## What the platform Adds on Top
+<a id="what-the-platform-adds-on-top"></a>
 
-While PyMC-Marketing provides the statistical models, the platform adds the enterprise platform layer:
+## What Simba adds
 
-| Capability | PyMC-Marketing | The platform |
+Use PyMC-Marketing to build models in Python. Simba adds a browser workflow for fitting models and using the results to make budget decisions.
+
+| Capability | PyMC-Marketing | Simba |
 |------------|---------------|-------|
 | Bayesian MMM models | Yes | Yes (its own PyMC engine) |
 | No-code UI | No (Python required) | Yes |
@@ -77,9 +81,9 @@ While PyMC-Marketing provides the statistical models, the platform adds the ente
 
 ## For Technical Users
 
-If you're familiar with PyMC-Marketing and want to understand how the platform maps to the library:
+If you're familiar with PyMC-Marketing and want to understand how Simba maps to the library:
 
-- **Model configuration** in the platform corresponds to defining a PyMC-Marketing `MMM` model with custom priors, saturation functions, and adstock transformations; the concepts map one to one even though the code is the platform’s own
+- **Model configuration** in Simba corresponds to defining a PyMC-Marketing `MMM` model with custom priors, saturation functions, and adstock transformations; the concepts map one to one even though the code is Simba’s own
 - **Model fit** runs Bayesian inference using PyMC's MCMC sampling
 - **Smart defaults** are derived from your data and industry benchmarks; PyMC-Marketing's documented parameter ranges are a useful cross-check
 - **Optimization** uses the fitted posterior distributions to find optimal budget allocations
@@ -88,8 +92,8 @@ If you're familiar with PyMC-Marketing and want to understand how the platform m
 
 - **PyMC-Marketing**: [pymc-marketing.io](https://www.pymc-marketing.io/)
 - **PyMC**: [pymc.io](https://www.pymc.io/)
-- **the platform**: [getsimba.ai](https://getsimba.ai)
+- **Simba**: [getsimba.ai](https://getsimba.ai)
 
 ---
 
-*See also: [Bayesian Modeling](../docs/core-concepts/bayesian-modeling.md) | [What is the platform?](../docs/getting-started/what-is-simba.md)*
+*See also: [Bayesian Modeling](../docs/core-concepts/bayesian-modeling.md) | [What is Simba?](../docs/getting-started/what-is-simba.md)*

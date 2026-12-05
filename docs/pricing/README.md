@@ -92,4 +92,4 @@ For specific pricing, visit [getsimba.ai](https://getsimba.ai) or contact our sa
 
 ---
 
-*See also: [What is the platform?](../getting-started/what-is-simba.md) | [Account Setup](../getting-started/account-setup.md) | [FAQ](../faq/README.md)*
+*See also: [What is Simba?](../getting-started/what-is-simba.md) | [Account Setup](../getting-started/account-setup.md) | [FAQ](../faq/README.md)*

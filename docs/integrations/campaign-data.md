@@ -1,6 +1,6 @@
 # Campaign data
 
-The platform models at channel level. **Campaign data** brings the campaigns and ad sets behind each channel into the platform — spend, impressions, clicks, and the platforms' own conversions and value, one row per campaign per day — so campaign-level reports and [campaign incrementality](./campaign-incrementality.md) can read them. It arrives through a data pipeline you already have, and the channel each campaign counts towards is something you declare, never something the platform guesses.
+Simba models at channel level. **Campaign data** brings the campaigns and ad sets behind each channel into Simba for campaign-level reports and [campaign incrementality](./campaign-incrementality.md). It includes spend, impressions, clicks and the conversions and value reported by each ad platform, one row per campaign per day. The data arrives through an existing pipeline, and you choose which model channel each campaign counts towards.
 
 ## The shape
 
@@ -10,15 +10,15 @@ One row per campaign (or ad set) per day per platform account:
 |---|---|---|
 | `date` | yes | YYYY-MM-DD |
 | `platform` | yes | `meta`, `google_ads`, `tiktok` or `other` |
-| `campaign_id` | yes | the platform's id, as text |
+| `campaign_id` | yes | the ad platform's ID, as text |
 | `spend` | yes | account currency, major units |
-| `account_id` | | the platform's account id |
+| `account_id` | | the ad platform's account ID |
 | `campaign_name`, `adset_id`, `adset_name` | | ad-set rows roll up to their campaign |
 | `currency` | | ISO 4217; one per account |
 | `impressions`, `clicks` | | counts |
-| `platform_conversions`, `platform_value` | | the platform's attributed conversions and value |
+| `platform_conversions`, `platform_value` | | conversions and value attributed by the ad platform |
 | `last_click_conversions`, `last_click_value` | | from an analytics source such as a GA4 export, if you have one |
-| `platform_channel_type` | | the platform's own label (`search`, `video`, `pmax`, `display`, `social`), used for suggestions only |
+| `platform_channel_type` | | the ad platform's label (`search`, `video`, `pmax`, `display`, `social`), used for suggestions only |
 
 Column names are matched without regard to case, spaces or dashes. Unknown columns are ignored and listed; nothing is inferred. Rows that share a key (platform, account, campaign, ad set, day) are added together, so an ad-level file rolls up to its ad sets.
 
@@ -30,7 +30,7 @@ Column names are matched without regard to case, spaces or dashes. Unknown colum
 
 ## Register the pipeline
 
-Build the pipeline, run it, then on its Output card press **Use as campaign facts**. The dialog asks one thing: the **restatement window**, 28 days unless you choose otherwise. From then on every successful run of that pipeline refreshes the campaign facts: rows inside the window overwrite what was stored, a day the platform withdrew disappears, and older history is left alone. Platforms restate conversions for weeks, which is what the window is for.
+Build the pipeline, run it, then on its Output card press **Use as campaign facts**. The dialog asks one thing: the **restatement window**, 28 days unless you choose otherwise. From then on every successful run of that pipeline refreshes the campaign facts: rows inside the window overwrite what was stored, a day the ad platform withdrew disappears, and older history is left alone. Ad platforms restate conversions for weeks, which is what the window is for.
 
 The card says what the last ingest did. If a run's output lacks a required column, the pipeline run itself still succeeds and its version is saved, but the card and the run log say the facts were not ingested and why. **Stop** on the card ends the registration; facts already ingested are kept.
 
@@ -38,9 +38,9 @@ A scheduled pipeline keeps the facts fresh with no extra set-up — see [Refresh
 
 ## Map campaigns to channels
 
-Open a saved MMM model and its **Campaigns** tab. Every campaign is listed with its spend in the window, the platform's own label, and a **Model channel** selector. Choose the channel each campaign counts towards and press **Save map**.
+Open a saved MMM model and its **Campaigns** tab. Every campaign is listed with its spend in the window, the ad platform's label, and a **Model channel** selector. Choose the channel each campaign counts towards and press **Save map**.
 
-- **Declared, never inferred.** A campaign no row covers is *unmapped*: it stays listed with its spend and is not counted towards any channel. A suggestion drawn from the platform's label and the campaign's name may be offered; it counts for nothing until you choose it.
+- **Declared, never inferred.** A campaign no row covers is *unmapped*: it stays listed with its spend and is not counted towards any channel. A suggestion drawn from the ad platform's label and the campaign's name may be offered; it counts for nothing until you choose it.
 - **One channel per campaign per date.** Map rows can also match campaigns by a name pattern (`YouTube*`) and can carry dates, so a campaign that moved between channels is mapped for each period. A row for an exact campaign id beats any pattern. A map that would count one campaign towards two channels on the same dates is refused, and nothing is saved.
 - **Drift is a warning.** The tab compares the spend of the campaigns mapped to each channel with the model's own spend for that channel over the dates both have. A gap beyond the warning threshold (5% unless you change it) is shown, and the map still saves. The usual causes are a campaign that belongs elsewhere, or model data that stops before the campaigns do.
 
@@ -48,7 +48,7 @@ The map belongs to the model, so a refit or a second model has its own.
 
 ## Reports
 
-**In the app** the Campaigns tab shows the totals. **Over the API and MCP** the same facts answer questions such as "spend and conversions by campaign for August, weekly": `GET /api/v1/campaigns/report` and the MCP tool `get_campaign_report` run the data-report engine over the facts, grouped by platform, model channel, campaign or ad set, at daily, weekly, monthly, quarterly or yearly grain. Spend of unmapped campaigns appears as its own group, `unmapped`, and is never dropped. These are the platforms' attributed numbers, not the platform’s incremental attribution.
+**In the app** the Campaigns tab shows the totals. **Over the API and MCP** the same facts answer questions such as "spend and conversions by campaign for August, weekly": `GET /api/v1/campaigns/report` and the MCP tool `get_campaign_report` run the data-report engine over the facts, grouped by platform, model channel, campaign or ad set, at daily, weekly, monthly, quarterly or yearly grain. Spend of unmapped campaigns appears as its own group, `unmapped`, and is never dropped. The report shows conversions and value as attributed by each ad platform. See [campaign incrementality](./campaign-incrementality.md) for Simba’s incremental attribution.
 
 ```
 GET /api/v1/campaigns?model=<hash>                       the campaigns and their channels under this model's map
@@ -67,7 +67,7 @@ Over MCP: `list_campaigns`, `get_campaign_report` and `set_campaign_mapping`. Re
 
 ## Next steps
 
-- [Campaign incrementality](./campaign-incrementality.md) — incremental ROAS per campaign beside the platform's own ROAS
+- [Campaign incrementality](./campaign-incrementality.md) --- compare Simba’s incremental attribution with the ad platform’s reported ROAS for each campaign
 - [Connect your warehouse](./connect-your-warehouse.md) — build the pipeline that reads the campaign mart
 - [Refresh data on a schedule](./refresh-data-on-a-schedule.md) — keep the facts current
 - [Connect via MCP](./simba-mcp.md) — the tools agents use for the same reads and the map

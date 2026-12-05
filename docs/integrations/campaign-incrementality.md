@@ -1,31 +1,31 @@
 # Campaign incrementality
 
-The platform measures incrementality at **channel** level. **Campaign incrementality** pushes that result down to the campaigns and ad sets behind each channel, so an incremental ROAS sits beside the platform's own ROAS and last-click ROAS for every campaign, on one window and one currency. It needs [campaign data](./campaign-data.md) and a saved campaign map.
+Simba measures incrementality at **channel** level. **Campaign incrementality** allocates that result across the campaigns and ad sets behind each channel. It shows Simba’s incremental attribution alongside the ad platform’s reported ROAS and last-click ROAS for the same dates and currency. It needs [campaign data](./campaign-data.md) and a saved campaign map.
 
 ## The assumption, first
 
-For each model channel over a window, the platform computes an **incrementality factor**:
+For each model channel over a window, Simba computes an **incrementality factor**:
 
 ```
 factor(channel) = the model's incremental revenue for the channel
-                  ÷ the platform-attributed value of the campaigns mapped to it
+                  ÷ the value ad platforms attribute to the campaigns mapped to that channel
 ```
 
-Each campaign's incremental ROAS is **that factor × its own platform ROAS**, so campaign incremental revenue always adds up to the channel's. The platform supplies the split between campaigns; the model supplies the level.
+Each campaign's incremental ROAS is **that factor × the ad platform’s reported ROAS** for that campaign. The ad platform’s attribution determines how revenue is split across campaigns. The model determines the channel total.
 
-**This assumes the platform over-credits every campaign in a channel equally. It does not.** Platforms over-credit retargeting and brand search more than prospecting, so a single factor flatters them: a brand campaign's incremental ROAS here is optimistic. The platform warns when brand or retargeting campaigns (by name) share a channel with others, and every row says how it was made. Nothing on this page is a causal per-campaign measurement.
+**A single factor assumes the same degree of over-crediting across campaigns in a channel.** Ad platforms can over-credit retargeting and brand search more than prospecting, so a shared factor can overstate incremental ROAS for those campaigns. Simba flags brand or retargeting campaigns by name when they share a channel with others and labels the calculation method on every row. Treat the campaign figures as allocations of channel-level incrementality.
 
 Three things make the number honest where it matters:
 
 1. **Split the channel.** Map brand or retargeting campaigns to their own model channel (the model needs that channel as a media column). Each then gets its own factor.
-2. **Calibrate with a test.** A completed [incrementality test](../platform-guide/incrementality-tests.md) that names the channel and overlaps the window replaces the model's factor with the test's: its measured lift over the channel's platform value during the test. The model's factor stays beside it.
+2. **Calibrate with a test.** A completed [incrementality test](../platform-guide/incrementality-tests.md) that names the channel and overlaps the window replaces the model's factor with the test's: its measured lift over the ad-platform value reported for that channel during the test. The model's factor stays beside it.
 3. **Read the labels.** Every row carries `method` and `factor_source`; the factors card says where each channel's number came from and what to doubt.
 
 ## A worked example
 
 A four-week window. Paid Search earned 120,000 of incremental revenue in the model. Three campaigns are mapped to it:
 
-| Campaign | Spend | Platform value | Platform ROAS | Incremental revenue | Incremental ROAS |
+| Campaign | Spend | Ad-platform value | Ad-platform ROAS | Incremental revenue | Incremental ROAS |
 |---|---|---|---|---|---|
 | Brand exact | 20,000 | 100,000 | 5.00 | 60,000 | 3.00 |
 | Generic kitchen | 30,000 | 60,000 | 2.00 | 36,000 | 1.20 |
@@ -36,7 +36,7 @@ The factor is 120,000 ÷ 200,000 = 0.60. Brand exact keeps the highest increment
 
 ## When there is no platform value
 
-A channel whose campaigns carry no platform value (a CSV without conversions, or a platform that reports none) has no split to scale. Its incremental revenue is shared across its campaigns **by spend**, labelled `spend share` on every row; add `platform_value` to the pipeline's output for the attribution-scaled numbers. A campaign without platform value in a channel that has some gets no incremental ROAS and is named; it is never given a share.
+A channel whose campaigns carry no platform value (a CSV without conversions, or an ad platform that reports none) has no split to scale. Its incremental revenue is shared across its campaigns **by spend**, labelled `spend share` on every row; add `platform_value` to the pipeline's output for the attribution-scaled numbers. A campaign without platform value in a channel that has some gets no incremental ROAS and is named; it is never given a share.
 
 ## Credible intervals
 
@@ -46,12 +46,12 @@ The 94% HDI (3%–97%) on each factor comes from the model's posterior draws. Th
 
 Open a saved MMM model, its **Campaigns** tab, and map campaigns to channels as in [campaign data](./campaign-data.md). Once a campaign counts to a channel the tab shows:
 
-- three columns per campaign: **Incremental ROAS** (with its interval and, under it, the method and the factor used), **Platform ROAS** and **Last-click ROAS**; hover a column heading for what it means;
-- a **Channel factors** card: the model's revenue, the platform value, the factor, its interval, its source (the model, or a named test) and notes in words;
+- three columns per campaign: **Incremental ROAS** (with its interval and, under it, the method and the factor used), **Platform ROAS** (from the ad platform’s reported value) and **Last-click ROAS**; hover a column heading for what it means;
+- a **Channel factors** card: the model's revenue, the ad-platform value, the factor, its interval, its source (the model, or a named test) and notes in words;
 - a grain selector for **ad sets**, which inherit their campaign's channel and factor and add up to it;
 - the warnings in words: the campaigns one factor flatters, intervals on their way, no interval, spend share, a test override, an uninformative factor.
 
-An unmapped campaign still shows its platform and last-click ROAS, with "map it to a channel to get one" where the incremental ROAS would be.
+An unmapped campaign still shows the ad platform’s reported ROAS and the campaign’s last-click ROAS, with "map it to a channel to get one" where the incremental ROAS would be.
 
 ## Over the API and MCP
 

@@ -6,7 +6,7 @@
 
 **A guide to Bayesian marketing mix modeling, from your first upload to budget recommendations.**
 
-The platform supports no-code marketing mix modeling and is built on [PyMC](https://www.pymc.io/) by the team behind [PyMC-Marketing](https://www.pymc-marketing.io/). Every model is fully transparent, every prior is configurable, and every result includes calibrated uncertainty intervals.
+Simba supports no-code marketing mix modeling and is built on [PyMC](https://www.pymc.io/) by the team behind [PyMC-Marketing](https://www.pymc-marketing.io/). Every model is fully transparent, every prior is configurable, and every result includes calibrated uncertainty intervals.
 
 ---
 
@@ -14,7 +14,7 @@ The platform supports no-code marketing mix modeling and is built on [PyMC](http
 
 | I want to... | Start here |
 |---|---|
-| Understand what the platform does | [What is the platform?](./getting-started/what-is-simba.md) |
+| Understand what Simba does | [What is Simba?](./getting-started/what-is-simba.md) |
 | Build my first model | [Quick Start Guide](./getting-started/quick-start-guide.md) |
 | Try an AI assistant on the sample model | [Connect an assistant](./integrations/try-the-mcp.md) |
 | Connect agents to shared studies and models | [Connect via MCP](./integrations/simba-mcp.md) |
@@ -22,7 +22,7 @@ The platform supports no-code marketing mix modeling and is built on [PyMC](http
 | Connect my data warehouse or lake | [Connect your warehouse](./integrations/connect-your-warehouse.md) |
 | Keep my data refreshed automatically | [Refresh data on a schedule](./integrations/refresh-data-on-a-schedule.md) |
 | Bring campaign and ad-set data in and map it to my channels | [Campaign data](./integrations/campaign-data.md) |
-| See incremental ROAS per campaign beside the platform's own ROAS | [Campaign incrementality](./integrations/campaign-incrementality.md) |
+| Compare Simba’s incremental attribution with the ad platform’s reported ROAS for each campaign | [Campaign incrementality](./integrations/campaign-incrementality.md) |
 | Explore bounded daily-equivalent campaign budgets | [Campaign budget recommendations](./integrations/campaign-budget-recommendations.md) |
 | Build a model on one pipeline version | [Build a model from a pipeline version](./integrations/model-from-a-pipeline-version.md) |
 | Read actual KPI, spend and media units per period | [Read model results](./integrations/read-model-results.md) |
@@ -47,20 +47,20 @@ The platform supports no-code marketing mix modeling and is built on [PyMC](http
 
 ## Getting Started
 
-New to the platform? Start here.
+New to Simba? Start here.
 
-- **[What is the platform?](./getting-started/what-is-simba.md)** --- Platform overview, who it's for, and how it compares to other MMM tools
+- **[What is Simba?](./getting-started/what-is-simba.md)** --- Platform overview, who it's for, and how it compares to other MMM tools
 - **[Quick Start Guide](./getting-started/quick-start-guide.md)** --- Build your first marketing mix model step by step
 - **[Your First Model (Tutorial)](./getting-started/first-model-tutorial.md)** --- Hands-on walkthrough with sample data
 - **[Account Setup](./getting-started/account-setup.md)** --- Registration, plans, and project configuration
 - **[Try the MCP](./integrations/try-the-mcp.md)** --- Start free, connect an AI assistant and test it on the sample model
-- **[Platform Overview](./getting-started/platform-overview.md)** --- Navigating the platform interface: Model Warehouse, Active Model, Optimization, and Scenario Planner
+- **[Navigating Simba](./getting-started/platform-overview.md)** --- Model Warehouse, Active Model, Optimization, and Scenario Planner
 
 ---
 
 ## Core Concepts
 
-The statistical and marketing foundations behind every model built in the platform. Read these to understand *why* the platform works the way it does.
+The statistical and marketing foundations behind every model built in Simba. Read these to understand *why* Simba works the way it does.
 
 | Concept | What you'll learn |
 |---|---|
@@ -79,7 +79,7 @@ The statistical and marketing foundations behind every model built in the platfo
 
 ## Platform Guide
 
-Step-by-step guides for every feature in the platform interface.
+Step-by-step guides for every feature in Simba interface.
 
 ### Model Setup
 
@@ -123,7 +123,7 @@ Step-by-step guides for every feature in the platform interface.
 
 ## Data
 
-Everything about preparing data for the platform --- from export to upload.
+Everything about preparing data for Simba --- from export to upload.
 
 - **[Data Requirements](./data/data-requirements.md)** --- What you need: CSV format (10 MB max), date column, target KPI, media + cost pairs, 52+ weeks recommended
 - **[Data Preparation](./data/data-preparation.md)** --- Cleaning, formatting, handling missing values, and time alignment
@@ -135,7 +135,7 @@ Everything about preparing data for the platform --- from export to upload.
 
 ## Use Cases
 
-How different teams and industries use the platform.
+How different teams and industries use Simba.
 
 - **[Brand Marketers](./use-cases/brand-marketers.md)** --- In-house teams measuring and optimizing cross-channel ROI
 - **[Agencies](./use-cases/agencies.md)** --- Multi-client management with portfolio modeling (includes Growth Dynamics case study)
@@ -153,7 +153,7 @@ How different teams and industries use the platform.
 ## Additional Resources
 
 - **[Glossary](../resources/glossary.md)** --- Definitions for MMM and Bayesian statistics terminology
-- **[PyMC-Marketing and the platform](../resources/pymc-marketing.md)** --- How the open-source foundation and platform relate
+- **[PyMC-Marketing and Simba](../resources/pymc-marketing.md)** --- How Simba and the open-source project relate
 - **[Further Reading](../resources/further-reading.md)** --- Academic papers, articles, and external resources
 - **[FAQ](./faq/README.md)** --- Frequently asked questions
 - **[Pricing & Plans](./pricing/README.md)** --- Current plan details at [getsimba.ai](https://getsimba.ai)
@@ -162,7 +162,9 @@ How different teams and industries use the platform.
 
 <a id="how-simba-works"></a>
 
-## How the platform works
+<a id="how-the-platform-works"></a>
+
+## How Simba works
 
 ```
  CSV Upload ──→ Data Validator ──→ Model Configuration ──→ Bayesian Fitting
