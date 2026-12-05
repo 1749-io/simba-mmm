@@ -1,0 +1,20 @@
+---
+layout: null
+---
+[
+{% assign first = true %}
+{% for group in site.data.navigation %}
+  {% for entry in group.links %}
+    {% assign index_path = entry.path | append: 'index.html' %}
+    {% assign document = site.pages | where: 'url', entry.path | first %}
+    {% unless document %}
+      {% assign document = site.pages | where: 'url', index_path | first %}
+    {% endunless %}
+    {% if document %}
+      {% unless first %},{% endunless %}
+      {"title":{{ entry.title | jsonify }},"section":{{ group.title | jsonify }},"url":{{ entry.path | relative_url | jsonify }},"text":{{ document.content | markdownify | strip_html | normalize_whitespace | truncate: 16000, "" | jsonify }}}
+      {% assign first = false %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+]

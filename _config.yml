@@ -1,11 +1,16 @@
-title: Simply Bayesian AI documentation
-description: Bayesian marketing mix modeling — guides, concepts, integrations and the MCP server
+title: SIM·BA documentation
+description: Guides for Bayesian marketing mix modelling, experiment evidence, budget planning and MCP.
 url: "https://docs.simba-mmm.com"
 exclude:
   - CONTRIBUTING.md
   - CODE_OF_CONDUCT.md
   - CITATION.cff
   - notebooks/data
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
 relative_links:
   enabled: true
   collections: true

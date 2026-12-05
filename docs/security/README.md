@@ -1,4 +1,6 @@
-# Security --- How Simply Bayesian AI Protects Your Data
+<a id="security--how-simply-bayesian-ai-protects-your-data"></a>
+
+# Security and data protection
 
 Your marketing data is encrypted, isolated, and protected by enterprise-grade infrastructure.
 

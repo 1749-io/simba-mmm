@@ -2,9 +2,9 @@
 
 # Connect an AI assistant via MCP
 
-The server reports its version and its tool list when a client connects. The generated reference at [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) lists every tool of the current release with its parameters and whether it reads or writes; it is rendered from the running server, so no count or version is typed by hand. The connected backend determines which operations are supported; installing the package does not upgrade that backend.
+Connect your AI assistant to your measurement platform to read model results, compare budget scenarios and work with shared studies. The [open-source MCP server](https://github.com/1749-io/simba-mcp) exposes the [Bayesian marketing mix models](../core-concepts/bayesian-modeling.md) and study records available to your account.
 
-The [open-source MCP server](https://github.com/1749-io/simba-mcp) connects your AI client to your measurement platform so it can work with your [Bayesian marketing mix models](../core-concepts/bayesian-modeling.md). Analysts and agents use the same backend services and persisted objects. Studies, recipe revisions, hashes, lineage, quality policies, evaluations and decisions live in the platform database. MCP does not maintain another study store or run another modelling engine.
+The connected server reports its version and supported tools. The generated [tool reference](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) lists the parameters and permissions for the current package release. Check the connected backend's capabilities before using a tool in a new workflow.
 
 ## Connect a client
 

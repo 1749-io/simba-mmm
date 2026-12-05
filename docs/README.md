@@ -1,6 +1,8 @@
 <a id="simba-documentation"></a>
 
-# Simply Bayesian AI Documentation
+<a id="simply-bayesian-ai-documentation"></a>
+
+# Documentation index
 
 **A guide to Bayesian marketing mix modeling, from your first upload to budget recommendations.**
 
@@ -189,4 +191,4 @@ How different teams and industries use the platform.
 
 ---
 
-<sub>Documentation for [Simply Bayesian AI](https://getsimba.ai) --- Bayesian Marketing Mix Modeling platform.</sub>
+<sub>[Platform website](https://getsimba.ai)</sub>
