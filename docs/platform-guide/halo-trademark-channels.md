@@ -1,6 +1,6 @@
 # Halo and Trademark Channels — Configuring Cross-Brand Effects
 
-This guide explains how to configure halo and trademark channels in Simba for multi-brand portfolio analysis. These features are configured during the Variable Selection step of the [Model Creation Wizard](./model-creation-wizard.md) and directly affect how [smart defaults](./smart-defaults.md) calculate [prior distributions](../core-concepts/priors-and-distributions.md). For the conceptual background, see [Halo Effects](../core-concepts/halo-effects.md).
+This guide explains how to configure halo and trademark channels in the platform for multi-brand portfolio analysis. These features are configured during the Variable Selection step of the [Model Creation Wizard](./model-creation-wizard.md) and directly affect how [smart defaults](./smart-defaults.md) calculate [prior distributions](../core-concepts/priors-and-distributions.md). For the conceptual background, see [Halo Effects](../core-concepts/halo-effects.md).
 
 ---
 
@@ -31,7 +31,7 @@ Halo channels represent brand awareness activities (TV, OOH, sponsorships) whose
 
 ### Semantic Detection
 
-Simba's AI analyzes variable names to suggest likely halo channels:
+The platform’s AI analyzes variable names to suggest likely halo channels:
 
 - **Halo keywords** (increase confidence): awareness, brand, branding, tv, television, video, youtube, social, display, sponsorship, pr, influence, ooh, outdoor
 - **Performance keywords** (decrease confidence): search, sem, ppc, performance, conversion, retargeting, remarketing, affiliate, direct
@@ -137,7 +137,7 @@ When running [portfolio optimization](./portfolio-analysis.md) with halo and tra
 
 ## Best Practices
 
-- **Start with AI suggestions** — review Simba's semantic detection before manually configuring. The suggestions are calibrated to common naming patterns with a 60% confidence threshold.
+- **Start with AI suggestions** — review the platform’s semantic detection before manually configuring. The suggestions are calibrated to common naming patterns with a 60% confidence threshold.
 - **Use trademark for umbrella campaigns** — if a campaign is not brand-specific, it's a trademark channel
 - **Use halo for brand-specific spillover** — if Brand A's TV campaign lifts Brand B, mark Brand A's TV as a halo channel
 - **Don't mark everything as halo** — at least one brand needs non-halo channels for the model to estimate direct effects

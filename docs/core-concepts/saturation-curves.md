@@ -1,6 +1,6 @@
 # Saturation Curves --- Understanding Diminishing Returns in Media Spend
 
-> **In brief:** Saturation curves show when extra spend stops producing proportional returns — the point of diminishing returns for each channel. In Simba, these are estimated automatically per channel and displayed on the response curves tab.
+> **In brief:** Saturation curves show when extra spend stops producing proportional returns — the point of diminishing returns for each channel. In the platform, these are estimated automatically per channel and displayed on the response curves tab.
 
 Every marketing channel hits a point of diminishing returns. The first thousand dollars you spend on paid search generates more conversions per dollar than the hundred-thousandth dollar. Saturation curves model this relationship mathematically, and they are one of the most important components of any Marketing Mix Model.
 
@@ -23,11 +23,11 @@ Ignoring diminishing returns leads to dramatically wrong conclusions. A linear m
 
 ## The tanh Saturation Function
 
-Simba uses the **hyperbolic tangent (tanh)** saturation function to model diminishing returns. The function takes the adstocked spend for a channel and maps it to a value between 0 and 1, representing the fraction of maximum possible effect.
+The platform uses the **hyperbolic tangent (tanh)** saturation function to model diminishing returns. The function takes the adstocked spend for a channel and maps it to a value between 0 and 1, representing the fraction of maximum possible effect.
 
 ### The Formula
 
-The exact formula implemented in Simba is:
+The exact formula implemented in the platform is:
 
 > **effective_spend = tanh( x / (scalar x alpha) )**
 
@@ -55,7 +55,7 @@ These are implementation details that do not affect the mathematical interpretat
 
 ## The Two Saturation Parameters
 
-Unlike simpler formulations that use a single "scale" parameter, Simba's tanh function uses two distinct parameters that serve complementary roles.
+Unlike simpler formulations that use a single "scale" parameter, the platform’s tanh function uses two distinct parameters that serve complementary roles.
 
 ### Scalar (Scale)
 
@@ -84,7 +84,7 @@ A wider alpha_sd gives the model more freedom to learn the saturation shape from
 
 ## Interpreting Saturation Curves
 
-Simba visualizes the fitted saturation curve for each channel, showing the relationship between spend and modeled effect.
+The platform visualizes the fitted saturation curve for each channel, showing the relationship between spend and modeled effect.
 
 ![Saturation zones and marginal returns](./images/saturation-marginal-returns.png)
 *Left: the saturation curve with three spend zones highlighted. Right: the marginal return curve (the derivative of the saturation function) shows the incremental effect of each additional dollar.*
@@ -103,7 +103,7 @@ When the curve flattens, additional spend produces very little incremental effec
 
 ### Marginal Return Curves
 
-The **marginal return curve** --- the derivative of the saturation function --- shows the incremental effect of one additional dollar at each spend level. This is directly used by Simba's optimizer: it allocates budget such that the marginal return per dollar is equalized across all channels, maximizing total incremental outcome for a given budget.
+The **marginal return curve** --- the derivative of the saturation function --- shows the incremental effect of one additional dollar at each spend level. This is directly used by the platform’s optimizer: it allocates budget such that the marginal return per dollar is equalized across all channels, maximizing total incremental outcome for a given budget.
 
 ---
 
@@ -121,13 +121,13 @@ Typical patterns:
 - **Video (YouTube, CTV)** may have a larger saturation point because the available audience is vast and frequency can build over time before fatigue sets in.
 - **TV** often has the largest saturation point because of its massive reach potential, though this varies significantly by market and category.
 
-Simba estimates the saturation parameters from your data, with alpha_sd controlling how much freedom the model has to deviate from the prior mean of 1.7. If you have domain knowledge about a channel's saturation behavior, you can adjust the scalar and alpha_sd in the prior table. See [Priors and Distributions](./priors-and-distributions.md).
+The platform estimates the saturation parameters from your data, with alpha_sd controlling how much freedom the model has to deviate from the prior mean of 1.7. If you have domain knowledge about a channel's saturation behavior, you can adjust the scalar and alpha_sd in the prior table. See [Priors and Distributions](./priors-and-distributions.md).
 
 ---
 
 ## The Transformation Pipeline: Adstock Then Saturation
 
-A critical aspect of Simba's model is the **order of operations**. For each media channel, the transformation pipeline is:
+A critical aspect of the platform’s model is the **order of operations**. For each media channel, the transformation pipeline is:
 
 1. **Adstock (carryover)** is applied first, spreading each period's spend across subsequent periods according to the channel's decay rate.
 2. **Saturation (diminishing returns)** is applied to the adstocked values, mapping them to the 0--1 range via the tanh function.
@@ -142,11 +142,11 @@ This ordering matters because adstock smooths out spend spikes before saturation
 
 ## Configuring Saturation in Model Setup
 
-When setting up a model in Simba, you configure saturation as part of the channel prior specification.
+When setting up a model in the platform, you configure saturation as part of the channel prior specification.
 
 ### Smart Defaults
 
-Simba's smart priors automatically calculate saturation parameters for each channel:
+The platform’s smart priors automatically calculate saturation parameters for each channel:
 
 - **Scalar** is pre-populated with the **average** non-zero activity level for the channel in the UI (the backend will use the channel's maximum value during model fitting).
 - **Alpha_sd** (labeled "Diminishing Return" in the prior table) is calculated based on a scale factor (starting from 1.7, adjusted for cost share and spend variability) multiplied by 0.15, with an activation frequency penalty for sparse channels. It is capped at `scale x 0.25`.
@@ -170,7 +170,7 @@ An important detail of smart prior calculation: channel coefficient priors are *
 
 Saturation curves are the single most important input to [budget optimization](../platform-guide/budget-optimization.md). Without them, an optimizer would simply recommend putting all budget into the channel with the highest average ROAS --- which ignores the fact that ROAS declines as spend increases.
 
-Simba's optimizer evaluates the full response curve (adstock + saturation + coefficient) across **all posterior samples** to account for parameter uncertainty. It can:
+The platform’s optimizer evaluates the full response curve (adstock + saturation + coefficient) across **all posterior samples** to account for parameter uncertainty. It can:
 
 1. Identify channels that are **under-saturated** (spending in the steep part of the curve) and recommend increasing investment.
 2. Identify channels that are **over-saturated** (spending in the flat part of the curve) and recommend shifting budget elsewhere.
@@ -183,7 +183,7 @@ The optimizer uses the exact same tanh function and posterior parameter samples 
 ## Key Takeaways
 
 - Diminishing returns are a universal feature of marketing spend. Linear models ignore this and produce misleading results.
-- Simba uses the **tanh saturation function**: `tanh(x / (scalar x alpha))`, where scalar anchors to data scale and alpha controls curvature.
+- The platform uses the **tanh saturation function**: `tanh(x / (scalar x alpha))`, where scalar anchors to data scale and alpha controls curvature.
 - **Alpha** follows a Gamma prior with a fixed mean of **1.7** and channel-specific standard deviation (alpha_sd).
 - **Scalar** is fixed from data (max observed activity per channel), not estimated.
 - Adstock is applied **before** saturation --- this order smooths spend spikes before diminishing returns are applied.

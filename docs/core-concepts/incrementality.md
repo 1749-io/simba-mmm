@@ -1,10 +1,10 @@
 # Incrementality --- Measuring the True Causal Impact of Marketing
 
-> **In brief:** Incrementality measures what revenue would NOT have happened without your marketing — the true causal lift above baseline demand. In Simba, the model separates organic demand from media-driven revenue, and lift tests sharpen those estimates.
+> **In brief:** Incrementality measures what revenue would NOT have happened without your marketing — the true causal lift above baseline demand. In the platform, the model separates organic demand from media-driven revenue, and lift tests sharpen those estimates.
 
 Not every sale that follows an ad was caused by that ad. Incrementality measurement answers the most important question in marketing analytics: **"How many conversions would I have lost if I had not spent on this channel?"**
 
-Simba's Bayesian MMM isolates incremental impact by decomposing your outcome variable into its constituent parts --- base demand, seasonal patterns, control variable effects, and the incremental contribution of each media channel.
+The platform’s Bayesian MMM isolates incremental impact by decomposing your outcome variable into its constituent parts --- base demand, seasonal patterns, control variable effects, and the incremental contribution of each media channel.
 
 ---
 
@@ -20,7 +20,7 @@ The revenue that would have happened regardless is your **base demand**. The rev
 
 ## The Decomposition
 
-Simba decomposes every observation into additive components, each estimated simultaneously in a single Bayesian model:
+The platform decomposes every observation into additive components, each estimated simultaneously in a single Bayesian model:
 
 ![Revenue decomposition](./images/incrementality-decomposition.png)
 *Stacked area showing how total observed revenue breaks down into base demand (intercept + trend), seasonality, control variable effects, and incremental media contributions from each channel. The media layers at the top represent the causal lift from marketing.*
@@ -64,7 +64,7 @@ A key strength of MMM-based incrementality is that it attributes outcomes **caus
 - **Correlational attribution** (e.g., last-click): "The user clicked a paid search ad before converting, so paid search gets credit." This ignores the possibility that the user would have converted anyway --- perhaps driven by a TV ad they saw earlier that week.
 - **Causal attribution** (MMM): "Controlling for all other channels, seasonality, and baseline demand, the observed variation in paid search spend is associated with X additional conversions." This isolates the effect of the channel from confounding factors.
 
-Simba achieves causal attribution by modeling all channels simultaneously. When the model estimates the effect of TV spend, it holds paid search, social, display, and every other channel constant. This controls for the fact that channels often scale up and down together (e.g., during a product launch) and prevents double-counting.
+The platform achieves causal attribution by modeling all channels simultaneously. When the model estimates the effect of TV spend, it holds paid search, social, display, and every other channel constant. This controls for the fact that channels often scale up and down together (e.g., during a product launch) and prevents double-counting.
 
 ### Handling Correlated Channels
 
@@ -82,7 +82,7 @@ Lift tests (also called incrementality tests, geo tests, or holdout experiments)
 
 While lift tests are the gold standard for single-channel causal measurement, they have practical limitations --- you can only test one or two channels at a time, and running them continuously is impractical.
 
-Simba bridges this gap by letting you **calibrate the model with lift test results**. A test is recorded once, under Warehouse → Experiments → Incrementality tests, and used by reference when a model is built (see [Incrementality tests](../platform-guide/incrementality-tests.md)); it enters the model as an additional likelihood term (not a prior). The model then combines this experimental evidence with the observational time-series data, producing posterior estimates that are consistent with both.
+The platform bridges this gap by letting you **calibrate the model with lift test results**. A test is recorded once, under Warehouse → Experiments → Incrementality tests, and used by reference when a model is built (see [Incrementality tests](../platform-guide/incrementality-tests.md)); it enters the model as an additional likelihood term (not a prior). The model then combines this experimental evidence with the observational time-series data, producing posterior estimates that are consistent with both.
 
 ![How lift tests calibrate the Bayesian model](./images/incrementality-lift-test.png)
 *Left: a lift test produces a measured lift (e.g., +15% with a confidence interval). Center: this enters the Bayesian model as a likelihood observation alongside the time-series data, constraining the response curve for that channel. Right: the resulting posterior is calibrated to be consistent with both the experiment and the observational data --- improving estimates for all channels.*
@@ -100,7 +100,7 @@ This creates a virtuous cycle:
 
 ### Media Contributions Are Non-Negative
 
-In Simba's model, media channel coefficients use priors that enforce non-negative values (InverseGamma or positive-bounded distributions). This means media contributions are always zero or positive --- the model will not estimate that spending on a channel actively hurts revenue.
+In the platform’s model, media channel coefficients use priors that enforce non-negative values (InverseGamma or positive-bounded distributions). This means media contributions are always zero or positive --- the model will not estimate that spending on a channel actively hurts revenue.
 
 This is a deliberate modeling choice: if a channel truly has zero incremental value, its coefficient will be estimated near zero (with the contribution shrinking accordingly). If you believe a channel may have a genuinely negative effect, this would need to be investigated outside the standard MMM framework.
 
@@ -119,7 +119,7 @@ Incrementality is not the same as last-touch attribution, first-touch attributio
 ## Key Takeaways
 
 - Incrementality measures the causal impact of marketing --- the revenue that would not have occurred without media spend.
-- Simba decomposes outcomes into base demand (intercept + trend), seasonality, control variables, and incremental media contributions.
+- The platform decomposes outcomes into base demand (intercept + trend), seasonality, control variables, and incremental media contributions.
 - Each channel's contribution is computed as `coefficient x tanh(adstocked_spend / (scalar x alpha))` --- the full adstock + saturation + coefficient pipeline.
 - Media contributions are always non-negative (positive-bounded priors). Control variables can have negative effects.
 - Lift test results enter the model as likelihood observations, calibrating the response curves and reducing ambiguity between correlated channels.

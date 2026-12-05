@@ -1,6 +1,6 @@
 # Troubleshooting --- Common Issues and How to Fix Them
 
-This page covers the most common issues users encounter in Simba, organized by category. For each issue: what you see, why it happens, and how to fix it.
+This page covers the most common issues users encounter in the platform, organized by category. For each issue: what you see, why it happens, and how to fix it.
 
 ---
 
@@ -10,7 +10,7 @@ This page covers the most common issues users encounter in Simba, organized by c
 |---------|-------------|-----|
 | Upload fails with "invalid file" | File is not CSV, or exceeds 10 MB limit | Save as `.csv` (not `.xlsx`). If file is too large, aggregate to weekly granularity or reduce the date range. See [Data Requirements](../data/data-requirements.md). |
 | Columns not detected correctly | Column names don't match expected patterns | Rename columns to clear names (e.g., `tv_spend`, `revenue`). The [semantic matcher](smart-defaults.md) works best with descriptive names. |
-| Date column not recognized | Date format is unusual or inconsistent | Use `YYYY-MM-DD` format. Simba supports 10+ formats but inconsistent formats within a column will fail. See [Data Preparation](../data/data-preparation.md). |
+| Date column not recognized | Date format is unusual or inconsistent | Use `YYYY-MM-DD` format. The platform supports 10+ formats but inconsistent formats within a column will fail. See [Data Preparation](../data/data-preparation.md). |
 | "Too few observations" warning | Fewer than ~52 rows of data | The model needs at least 1 year of data (52 weekly rows or equivalent) to estimate seasonality and media effects reliably. Ideally use 2+ years. |
 
 ---

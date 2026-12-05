@@ -2,7 +2,9 @@
 
 This guide covers every major feature of the platform, organized around the four-step workflow: **Audit, Measure, Predict, Optimize**. Each page explains what a feature does, how to use it, and how to interpret the results.
 
-## The Simba Workflow
+<a id="the-simba-workflow"></a>
+
+## The platform workflow
 
 ### Step 1: Audit
 

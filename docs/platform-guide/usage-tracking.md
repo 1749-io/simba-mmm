@@ -1,6 +1,6 @@
 # Usage Tracking --- Understanding Plan Limits and Usage
 
-Simba tracks usage of key platform actions against your plan's limits. Understanding how usage is tracked helps you plan your modeling activities and avoid hitting limits at critical moments.
+The platform tracks usage of key platform actions against your plan's limits. Understanding how usage is tracked helps you plan your modeling activities and avoid hitting limits at critical moments.
 
 > **Latest pricing and plans**: Visit [getsimba.ai](https://getsimba.ai) for current plan details and pricing.
 
@@ -8,7 +8,7 @@ Simba tracks usage of key platform actions against your plan's limits. Understan
 
 ## What Is Tracked
 
-Simba meters the following actions:
+The platform meters the following actions:
 
 | Resource | Type | Description |
 |---|---|---|
@@ -102,7 +102,7 @@ To view your current usage:
 
 ## Unsaved Model Cleanup
 
-Simba automatically manages unsaved models to keep your account organized:
+The platform automatically manages unsaved models to keep your account organized:
 
 - A maximum of **10 unsaved models** can exist at any time
 - When an 11th unsaved model is created, the **oldest unsaved model is automatically deleted**

@@ -1,8 +1,10 @@
-# Priors and Distributions --- Configuring Bayesian Priors in Simba
+<a id="priors-and-distributions--configuring-bayesian-priors-in-simba"></a>
 
-> **In brief:** Priors encode what you already know before seeing data, keeping the model realistic and preventing nonsensical results. In Simba, [Smart Defaults](../platform-guide/smart-defaults.md) set priors automatically, but you can customize every one.
+# Priors and Distributions --- Configuring Bayesian Priors in the platform
 
-Priors are one of the most powerful features of Bayesian modeling. They let you tell the model what you already know --- or believe --- about a parameter before it sees any data. In Simba, priors are fully configurable through the UI, giving you control over every aspect of the model while providing sensible defaults that work out of the box.
+> **In brief:** Priors encode what you already know before seeing data, keeping the model realistic and preventing nonsensical results. In the platform, [Smart Defaults](../platform-guide/smart-defaults.md) set priors automatically, but you can customize every one.
+
+Priors are one of the most powerful features of Bayesian modeling. They let you tell the model what you already know --- or believe --- about a parameter before it sees any data. In the platform, priors are fully configurable through the UI, giving you control over every aspect of the model while providing sensible defaults that work out of the box.
 
 ---
 
@@ -29,22 +31,24 @@ When a channel was only active for a few weeks, the data alone may not be suffic
 
 ### 4. Transparency
 
-Because Simba is a fully transparent platform, every prior is visible and inspectable. Stakeholders can review the assumptions encoded in the model and challenge them if needed. This is far more transparent than the implicit assumptions buried in frequentist model specifications.
+Every prior is visible and inspectable. Stakeholders can review the assumptions encoded in the model and challenge them if needed. This is far more transparent than the implicit assumptions buried in frequentist model specifications.
 
 ---
 
-## Types of Distributions in Simba
+<a id="types-of-distributions-in-simba"></a>
 
-Simba's prior builder UI exposes four distribution types that you can select directly. The model also uses additional distributions internally for specific parameter types (decay rates, saturation shape). All distributions are backed by [PyMC](https://www.pymc.io/).
+## Types of Distributions in the platform
 
-![Prior distributions available in Simba](./images/prior-distributions-gallery.png)
+The platform’s prior builder UI exposes four distribution types that you can select directly. The model also uses additional distributions internally for specific parameter types (decay rates, saturation shape). All distributions are backed by [PyMC](https://www.pymc.io/).
+
+![Prior distributions available in the platform](./images/prior-distributions-gallery.png)
 *Top row: the three user-selectable continuous distributions. Bottom row: Beta and Gamma are used internally for decay rates and saturation shape; TVP allows coefficients to vary smoothly over time.*
 
 ### Normal
 
 The **Normal** (Gaussian) distribution is defined on the entire real line. It is symmetric and bell-shaped.
 
-**When Simba uses Normal:**
+**When the platform uses Normal:**
 - Control variable coefficients and other unconstrained parameters
 - Parameters where both positive and negative values are plausible
 
@@ -54,13 +58,13 @@ The **Normal** (Gaussian) distribution is defined on the entire real line. It is
 
 ### InverseGamma
 
-The **InverseGamma** distribution is defined on positive real numbers and has a right-skewed shape. In Simba, this is the **default distribution for media channel coefficients** because it naturally constrains effects to be positive while allowing for a long right tail.
+The **InverseGamma** distribution is defined on positive real numbers and has a right-skewed shape. In the platform, this is the **default distribution for media channel coefficients** because it naturally constrains effects to be positive while allowing for a long right tail.
 
-**When Simba uses InverseGamma:**
+**When the platform uses InverseGamma:**
 - **Default prior for all media channel coefficients** (smart priors assign InverseGamma automatically)
 - Any parameter that must be positive and could plausibly take a wide range of values
 
-**Key parameters (in Simba's parameterization):**
+**Key parameters (in the platform’s parameterization):**
 - **mu (mean)** --- The expected value of the coefficient, derived from industry benchmarks and channel activity.
 - **sigma (standard deviation)** --- How uncertain you are about the coefficient.
 
@@ -70,7 +74,7 @@ The **InverseGamma** distribution is defined on positive real numbers and has a 
 
 The **TruncatedNormal** distribution is a normal (bell-curve) distribution that is cut off at specified lower and/or upper bounds. This is useful when you want a roughly bell-shaped prior but need to enforce hard constraints.
 
-**When Simba uses TruncatedNormal:**
+**When the platform uses TruncatedNormal:**
 - An alternative choice for channel coefficients when you want to set explicit bounds
 - Control variables where you know the direction of effect
 
@@ -104,19 +108,19 @@ These distributions are used internally by the model for specific parameter type
 
 #### Beta (Decay Rates)
 
-The **Beta** distribution is defined on the interval (0, 1), making it a natural choice for adstock decay rates. Simba fits a constrained Beta prior based on the decay lower and upper bounds you set in the UI, concentrating 70% of the probability mass within your specified range.
+The **Beta** distribution is defined on the interval (0, 1), making it a natural choice for adstock decay rates. The platform fits a constrained Beta prior based on the decay lower and upper bounds you set in the UI, concentrating 70% of the probability mass within your specified range.
 
 #### Gamma (Saturation Alpha and Theta)
 
 The **Gamma** distribution is used for:
-- **Saturation alpha (shape):** Controls the curvature of the [tanh saturation function](./saturation-curves.md). Simba uses a Gamma prior with a **fixed mean of 1.7** across all channels; the spread is controlled by the `alpha_sd` parameter you set in the UI (labeled "Diminishing Return" in the prior table).
+- **Saturation alpha (shape):** Controls the curvature of the [tanh saturation function](./saturation-curves.md). The platform uses a Gamma prior with a **fixed mean of 1.7** across all channels; the spread is controlled by the `alpha_sd` parameter you set in the UI (labeled "Diminishing Return" in the prior table).
 - **Theta (peak delay):** For channels using [delayed adstock](./adstock-effects.md), the theta parameter follows a Gamma prior with a default mean of 2.0 and standard deviation of 1.0.
 
 ---
 
 ## How Smart Priors Work
 
-When you configure a model, Simba calculates smart default priors for every media channel. These are not arbitrary --- they are derived from a multi-step process that incorporates industry knowledge and your specific data.
+When you configure a model, the platform calculates smart default priors for every media channel. These are not arbitrary --- they are derived from a multi-step process that incorporates industry knowledge and your specific data.
 
 ![How smart priors are calculated](./images/smart-priors-workflow.png)
 *Smart priors flow from industry benchmarks through channel-level analysis to produce calibrated defaults. Special adjustments handle halo and trademark channels.*
@@ -162,13 +166,15 @@ Channels marked as trademark or portfolio effects receive a **75% reduction** in
 
 ---
 
-## How to Set Priors in Simba's UI
+<a id="how-to-set-priors-in-simbas-ui"></a>
 
-Simba's model configuration screen exposes prior settings for every parameter in the model. Here is the workflow:
+## How to Set Priors in the platform’s UI
+
+The platform’s model configuration screen exposes prior settings for every parameter in the model. Here is the workflow:
 
 ### Step 1: Review the Defaults
 
-When you add a channel or configure a model component, Simba automatically assigns smart default priors. The prior table displays each parameter with its distribution type, mean, sigma, and (for media channels) adstock and saturation settings.
+When you add a channel or configure a model component, the platform automatically assigns smart default priors. The prior table displays each parameter with its distribution type, mean, sigma, and (for media channels) adstock and saturation settings.
 
 ### Step 2: Decide Whether to Customize
 
@@ -190,7 +196,7 @@ For any parameter, you can modify the distribution type and its parameters direc
 
 ### Step 4: Validate Visually
 
-Before fitting the model, review the prior summary. Simba shows a live visualization of each prior distribution that updates as you change values, so you can see the shape and range at a glance. Look for:
+Before fitting the model, review the prior summary. The platform shows a live visualization of each prior distribution that updates as you change values, so you can see the shape and range at a glance. Look for:
 
 - Priors that are unexpectedly wide or narrow
 - Channels where the distribution type may not match the expected behavior
@@ -222,9 +228,9 @@ Manual configuration is worth the effort when:
 
 ## Lift Tests: Likelihood Observations, Not Priors
 
-A common misconception is that lift test results should be encoded as priors. In Simba, lift tests are integrated as **additional likelihood observations** --- they enter the model as data, not as prior beliefs.
+A common misconception is that lift test results should be encoded as priors. In the platform, lift tests are integrated as **additional likelihood observations** --- they enter the model as data, not as prior beliefs.
 
-When you add a lift test in the Model Details step, Simba:
+When you add a lift test in the Model Details step, the platform:
 
 1. Takes the experimental result (the change in spend and the observed change in outcome).
 2. Computes the expected lift from the model's current response curve for that channel.
@@ -244,7 +250,7 @@ This approach is more principled than encoding lift tests as priors because:
 
 Suppose a geo-based lift test for paid social showed a 15% incremental lift with a confidence interval of 10% to 20%.
 
-**Action:** Add the lift test result as a calibration observation in the Model Details step (Step 5 of the wizard). Simba integrates it as a likelihood term that constrains the paid social response curve to be consistent with the experimental result. This is more effective than manually adjusting priors because it lets the model determine the best coefficient values that satisfy both the time-series data and the experimental evidence.
+**Action:** Add the lift test result as a calibration observation in the Model Details step (Step 5 of the wizard). The platform integrates it as a likelihood term that constrains the paid social response curve to be consistent with the experimental result. This is more effective than manually adjusting priors because it lets the model determine the best coefficient values that satisfy both the time-series data and the experimental evidence.
 
 ### Scenario: A Channel Has Limited History
 
@@ -268,7 +274,7 @@ You are presenting results to stakeholders and want to show that the conclusions
 
 ## Fully Transparent Prior Configuration
 
-One of Simba's core design principles is that every assumption is visible. The prior configuration panel is a key expression of this principle:
+One of the platform’s core design principles is that every assumption is visible. The prior configuration panel is a key expression of this principle:
 
 - Every prior is displayed with its distribution type and parameters.
 - The posterior is shown alongside the prior after model fitting, so you can see how much the data updated your initial beliefs. Results use a **94% Highest Density Interval (HDI)** spanning the 3rd to 97th percentiles.
@@ -281,7 +287,7 @@ This transparency ensures that no assumption is hidden. Stakeholders can review 
 ## Key Takeaways
 
 - Priors encode your beliefs about model parameters before observing data. They are combined with data to produce posterior distributions.
-- Simba's UI offers four selectable distributions: **Normal** (unconstrained parameters), **InverseGamma** (default for media coefficients --- positive, right-skewed), **TruncatedNormal** (bounded parameters), and **TVP** (time-varying coefficients). **Beta** and **Gamma** are used internally for decay rates and saturation shape.
+- The platform’s UI offers four selectable distributions: **Normal** (unconstrained parameters), **InverseGamma** (default for media coefficients --- positive, right-skewed), **TruncatedNormal** (bounded parameters), and **TVP** (time-varying coefficients). **Beta** and **Gamma** are used internally for decay rates and saturation shape.
 - Smart defaults derive priors from industry benchmarks, channel activity patterns, and special adjustments for halo and trademark channels.
 - Lift test results should be added as **calibration observations** (likelihood terms), not encoded as priors.
 - Results report a **94% HDI** (3%--97%) for posterior summaries.

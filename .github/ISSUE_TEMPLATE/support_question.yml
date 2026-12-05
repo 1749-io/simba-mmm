@@ -1,12 +1,12 @@
 name: Support Question
-description: Ask a question or get help with Simba
+description: Ask a question or get help with the platform
 title: "[Support]: "
 labels: ["question", "support"]
 body:
   - type: markdown
     attributes:
       value: |
-        Need help with Simba? Ask your question below. For urgent issues, you can also email info@1749.io.
+        Need help with the platform? Ask your question below. For urgent issues, you can also email info@1749.io.
 
   - type: dropdown
     id: category

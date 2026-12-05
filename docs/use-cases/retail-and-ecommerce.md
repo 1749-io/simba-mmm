@@ -11,21 +11,23 @@ Retail and e-commerce brands face unique marketing measurement challenges:
 - **Seasonal peaks** — Black Friday, holiday seasons, and back-to-school create massive spend fluctuations
 
 ![Retail seasonal revenue decomposition](./images/retail-seasonal-decomposition.png)
-*Simba decomposes retail revenue into base demand, seasonal effects, media contributions, and promotional impact — ensuring Black Friday and holiday spikes are not wrongly attributed to media spend.*
+*The platform decomposes retail revenue into base demand, seasonal effects, media contributions, and promotional impact — ensuring Black Friday and holiday spikes are not wrongly attributed to media spend.*
 
-## How Simba Helps Retail Brands
+<a id="how-simba-helps-retail-brands"></a>
+
+## How the platform Helps Retail Brands
 
 ### Omnichannel Measurement
 
-Simba models both online and brick-and-mortar outcomes in a single framework. Whether your target KPI is online revenue, in-store sales, or total blended revenue, Simba attributes marketing impact across all channels.
+The platform models both online and brick-and-mortar outcomes in a single framework. Whether your target KPI is online revenue, in-store sales, or total blended revenue, the platform attributes marketing impact across all channels.
 
 ### Promotional Impact Separation
 
-Simba's Bayesian approach can separate the impact of media from pricing and promotional effects. Include pricing data, discount depth, and promotional flags as control variables to ensure media attribution isn't inflated by sale periods.
+The platform’s Bayesian approach can separate the impact of media from pricing and promotional effects. Include pricing data, discount depth, and promotional flags as control variables to ensure media attribution isn't inflated by sale periods.
 
 ### Seasonal Modeling
 
-Retail is inherently seasonal. Simba automatically captures seasonal patterns so that you're measuring the true incremental impact of media — not confusing holiday demand with advertising effectiveness.
+Retail is inherently seasonal. The platform automatically captures seasonal patterns so that you're measuring the true incremental impact of media — not confusing holiday demand with advertising effectiveness.
 
 ### High-Frequency Optimization
 
@@ -48,7 +50,7 @@ See [Data Requirements](../data/data-requirements.md) for format details and CSV
 
 ## Example Retail Insights
 
-Simba helps retail brands answer questions like:
+The platform helps retail brands answer questions like:
 
 - What is the true incremental revenue from TV advertising after removing seasonal effects?
 - Is our Black Friday digital spend at peak efficiency, or are we past the saturation point?

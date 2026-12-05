@@ -1,6 +1,6 @@
 # Seasonality --- Modeling Seasonal Patterns in Marketing Data
 
-> **In brief:** Seasonality separates recurring patterns (holidays, weather, pay cycles) from marketing effects so channel contributions are not inflated by demand that would have happened anyway. In Simba, seasonality is opt-in via Advanced Options with configurable Fourier terms.
+> **In brief:** Seasonality separates recurring patterns (holidays, weather, pay cycles) from marketing effects so channel contributions are not inflated by demand that would have happened anyway. In the platform, seasonality is opt-in via Advanced Options with configurable Fourier terms.
 
 Sales do not happen in a vacuum. Retail spikes during the holidays. Ice cream sells more in summer. Tax software peaks in April. These predictable, recurring patterns are **seasonal effects**, and failing to account for them is one of the most common sources of error in marketing measurement.
 
@@ -41,7 +41,7 @@ In both cases, the root cause is the same: the model cannot distinguish between 
 
 ## The Model Equation
 
-To understand how seasonality fits into the full model, here is the additive structure Simba uses:
+To understand how seasonality fits into the full model, here is the additive structure the platform uses:
 
 > **outcome = intercept + trend + seasonality + media_contributions + control_variables + event_effects + noise**
 
@@ -54,7 +54,7 @@ Each component is estimated jointly in a single Bayesian model, meaning they are
 
 ## Fourier-Based Seasonality
 
-Simba models seasonal patterns using **Fourier features** --- pairs of sine and cosine functions at different frequencies that, when combined, can represent any periodic pattern.
+The platform models seasonal patterns using **Fourier features** --- pairs of sine and cosine functions at different frequencies that, when combined, can represent any periodic pattern.
 
 ### How Fourier Features Work
 
@@ -68,12 +68,12 @@ Where **t** is the normalized time variable and **p** is the period (365.25 days
 
 Each Fourier coefficient has an independent **Normal(0, 10)** prior, where 10 is the default `seasonality_prior_scale`. This weakly informative prior allows the model to learn the seasonal pattern from data without imposing a specific shape.
 
-![Seasonal components in Simba](./images/seasonality-components.png)
+![Seasonal components in the platform](./images/seasonality-components.png)
 *Top left: individual Fourier terms (cosine and sine pairs) at different frequencies. Top right: how the number of terms affects the fitted shape --- n=2 (default) captures broad annual trends, while higher values can fit sharper peaks. Bottom left: annual and weekly seasonality combined for daily data. Bottom right: event effects are GP-smoothed for realistic temporal spread.*
 
 ### Annual Seasonality
 
-Annual seasonality captures patterns that repeat on a yearly cycle. Simba uses:
+Annual seasonality captures patterns that repeat on a yearly cycle. The platform uses:
 
 - **Period:** 365.25 days (accounting for leap years), normalized by the training data span.
 - **Default terms:** n = 2, producing 4 features (2 cosine + 2 sine).
@@ -99,7 +99,7 @@ Weekly seasonality captures day-of-week patterns (e.g., higher sales on weekends
 
 ## Trend Modeling (Dynamic Baseline)
 
-In addition to seasonality, Simba can model long-term trends --- gradual shifts in the baseline that occur over months or years. In the UI, this is called **"Include Dynamic Baseline"** and is enabled via a checkbox in the model configuration.
+In addition to seasonality, the platform can model long-term trends --- gradual shifts in the baseline that occur over months or years. In the UI, this is called **"Include Dynamic Baseline"** and is enabled via a checkbox in the model configuration.
 
 ### Opt-In Behavior
 
@@ -107,7 +107,7 @@ Trend is **disabled by default**. When disabled, the model uses a fixed intercep
 
 ### Smooth HSGP Trend
 
-When trend is enabled, Simba uses a **Hilbert Space Gaussian Process** with a Matern52 kernel (`smooth_lltrend`). This is the only trend type available through the UI. It produces smooth, flexible trend curves that can capture gradual growth, plateaus, and gentle reversals without overfitting to noise.
+When trend is enabled, the platform uses a **Hilbert Space Gaussian Process** with a Matern52 kernel (`smooth_lltrend`). This is the only trend type available through the UI. It produces smooth, flexible trend curves that can capture gradual growth, plateaus, and gentle reversals without overfitting to noise.
 
 ![Trend modeling with HSGP](./images/seasonality-trend-types.png)
 *The smooth HSGP trend (center) is the approach used in the UI. It captures gradual baseline shifts without overfitting. The other trend types (Gaussian Random Walk and piecewise linear) exist in the backend but are not exposed in the UI.*
@@ -128,11 +128,11 @@ The backend supports two additional trend types that are not currently exposed i
 
 ## Event and Holiday Effects
 
-For known events with outsized impact (e.g., Black Friday, Prime Day, Christmas), Simba supports **event indicators** that capture sharp, short-duration effects that Fourier terms alone might smooth over.
+For known events with outsized impact (e.g., Black Friday, Prime Day, Christmas), the platform supports **event indicators** that capture sharp, short-duration effects that Fourier terms alone might smooth over.
 
 ### How Events Are Modeled
 
-Events are not simply binary dummy variables. Simba uses a more sophisticated approach:
+Events are not simply binary dummy variables. The platform uses a more sophisticated approach:
 
 1. **One-hot encoding:** Each event date is encoded as a one-hot vector aligned to the data's time periods.
 2. **Hierarchical weights:** Event effects share a hierarchical prior: each event's weight is drawn from Normal(mu_weight, sigma_weight), where mu_weight ~ Normal(0, 1) and sigma_weight ~ HalfNormal(1). This pools information across events while allowing individual variation.
@@ -145,9 +145,9 @@ The smoothing length depends on data frequency:
 
 ### Configuring Events in the UI
 
-Simba's holiday selector provides:
+The platform’s holiday selector provides:
 
-- **Country-based holiday lookup** using ISO 3166-1 country codes (powered by the `date-holidays` library). Select your country and Simba will populate standard holidays.
+- **Country-based holiday lookup** using ISO 3166-1 country codes (powered by the `date-holidays` library). Select your country and the platform will populate standard holidays.
 - **Custom event dates** that you can add manually for business-specific events (e.g., product launches, sales events).
 - **Automatic period alignment** --- holidays are "snapped" to the correct period boundary for your data frequency (daily or weekly).
 
@@ -155,7 +155,7 @@ Simba's holiday selector provides:
 
 ## Periodicity Detection
 
-Simba automatically detects the frequency of your data by analyzing the gaps between consecutive dates:
+The platform automatically detects the frequency of your data by analyzing the gaps between consecutive dates:
 
 | Detected Periodicity | Typical Gap | Annual Seasonality | Weekly Seasonality |
 |---|---|---|---|
@@ -201,7 +201,7 @@ Proper seasonality modeling is essential for accurate [incrementality](./increme
 
 ### Seasonality and Saturation
 
-Channels that ramp up spend during peak seasons may appear to saturate faster if the model does not account for the seasonal baseline. By modeling seasonality explicitly, Simba ensures that [saturation curves](./saturation-curves.md) reflect true diminishing returns rather than seasonal artifacts.
+Channels that ramp up spend during peak seasons may appear to saturate faster if the model does not account for the seasonal baseline. By modeling seasonality explicitly, the platform ensures that [saturation curves](./saturation-curves.md) reflect true diminishing returns rather than seasonal artifacts.
 
 ### Seasonality and Baseline
 
@@ -213,7 +213,7 @@ The seasonal component works together with the trend and intercept to define the
 
 - Seasonal effects are recurring, time-based patterns in demand that exist independently of marketing activity.
 - Failing to model seasonality leads to inflated channel contributions during peak seasons and underestimated contributions during off-peak periods.
-- Simba uses **Fourier-based seasonality** with default n=2 terms (4 features) and Normal(0, 10) priors. Configurable up to 25 terms. Weekly seasonality (default n=3) is available for daily data only.
+- The platform uses **Fourier-based seasonality** with default n=2 terms (4 features) and Normal(0, 10) priors. Configurable up to 25 terms. Weekly seasonality (default n=3) is available for daily data only.
 - Both seasonality and trend are **opt-in** --- disabled by default, enabled via checkboxes in the UI.
 - **Trend** uses smooth HSGP (Matern52 kernel) when enabled. Other trend types exist in the backend but are not exposed in the UI.
 - **Event effects** are modeled as GP-smoothed one-hot indicators with hierarchical Normal weights, not simple binary dummies.

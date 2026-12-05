@@ -35,10 +35,12 @@ Optimize budget allocation not just within a single brand, but across your entir
 
 Because the platform applies the same Bayesian methodology to every model, teams can compare results on a consistent basis.
 
-## How It Works in Simba
+<a id="how-it-works-in-simba"></a>
+
+## How It Works in the platform
 
 1. **Build individual models** for each brand or market
-2. **Link models** into a portfolio using Simba's portfolio modeling feature
+2. **Link models** into a portfolio using the platform’s portfolio modeling feature
 3. **Run cross-brand analyses** to compare channel effectiveness
 4. **Optimize at portfolio level** to allocate budget across brands and channels
 

@@ -1,6 +1,6 @@
 # Core Concepts
 
-These pages explain the statistical and marketing foundations behind Simba's Bayesian Marketing Mix Modeling platform. Whether you are a marketing analyst building your first model or a data scientist fine-tuning priors, these guides will give you the conceptual grounding you need.
+These pages explain the statistical and marketing foundations behind the platform’s Bayesian Marketing Mix Modeling platform. Whether you are a marketing analyst building your first model or a data scientist fine-tuning priors, these guides will give you the conceptual grounding you need.
 
 ---
 
@@ -10,16 +10,16 @@ These pages explain the statistical and marketing foundations behind Simba's Bay
 What Marketing Mix Modeling is, how it differs from multi-touch attribution, and why Bayesian MMM built on PyMC is the standard for measuring media effectiveness across channels.
 
 ### [Bayesian Modeling](./bayesian-modeling.md)
-The statistical foundation behind Simba. How prior distributions combine with observed data via the likelihood to produce posterior estimates, and why uncertainty quantification matters for marketing decisions.
+The statistical foundation behind the platform. How prior distributions combine with observed data via the likelihood to produce posterior estimates, and why uncertainty quantification matters for marketing decisions.
 
 ### [Incrementality](./incrementality.md)
-How Simba decomposes revenue into base demand, seasonality, controls, and incremental media contributions. Covers the contribution formula (`coefficient x tanh(adstocked / (scalar x alpha))`), lift test calibration, and the difference between causal and correlational attribution.
+How the platform decomposes revenue into base demand, seasonality, controls, and incremental media contributions. Covers the contribution formula (`coefficient x tanh(adstocked / (scalar x alpha))`), lift test calibration, and the difference between causal and correlational attribution.
 
 ### [Saturation Curves](./saturation-curves.md)
 Understanding diminishing returns in media spend. The tanh saturation function uses two parameters --- scalar (anchored to data scale) and alpha (shape, Gamma prior with mean 1.7) --- to model how each channel's effectiveness decreases as spend increases.
 
 ### [Adstock Effects](./adstock-effects.md)
-How advertising impact carries over time. Simba supports geometric decay (peak at exposure, exponential decline) and delayed adstock (bell-shaped peak at a configurable lag). Adstock is always applied before saturation.
+How advertising impact carries over time. The platform supports geometric decay (peak at exposure, exponential decline) and delayed adstock (bell-shaped peak at a configurable lag). Adstock is always applied before saturation.
 
 ### [Priors and Distributions](./priors-and-distributions.md)
 The four user-selectable distributions (Normal, InverseGamma, TruncatedNormal, TVP) plus internally used Beta and Gamma priors. Covers smart defaults derived from industry benchmarks, halo and trademark channel adjustments, and how lift tests enter as likelihood observations rather than priors.

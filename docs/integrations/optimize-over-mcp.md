@@ -36,7 +36,7 @@ The run is queued and the response is `202`:
 
 ## Per-channel and group bounds
 
-You send bounds as percentages of `total_budget`; Simba converts them to currency before solving and stores the currency form on the run. A missing `lower` means 0% and a missing `upper` means 100%. Group bounds use the same percent convention and constrain the sum of the members' spend.
+You send bounds as percentages of `total_budget`; the platform converts them to currency before solving and stores the currency form on the run. A missing `lower` means 0% and a missing `upper` means 100%. Group bounds use the same percent convention and constrain the sum of the members' spend.
 
 | Form | Where you see it | Example at a 500,000 budget |
 |---|---|---|

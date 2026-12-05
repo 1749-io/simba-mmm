@@ -4,7 +4,7 @@
 
 The server reports its version and its tool list when a client connects. The generated reference at [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) lists every tool of the current release with its parameters and whether it reads or writes; it is rendered from the running server, so no count or version is typed by hand. The connected backend determines which operations are supported; installing the package does not upgrade that backend.
 
-The [open-source MCP server](https://github.com/1749-io/simba-mcp) connects compatible AI clients to Simba's [Bayesian marketing mix models](../core-concepts/bayesian-modeling.md). Analysts and agents use the same backend services and persisted objects. Studies, recipe revisions, hashes, lineage, quality policies, evaluations and decisions live in the Simba database. MCP does not maintain another study store or run another modelling engine.
+The [open-source MCP server](https://github.com/1749-io/simba-mcp) connects compatible AI clients to the platform’s [Bayesian marketing mix models](../core-concepts/bayesian-modeling.md). Analysts and agents use the same backend services and persisted objects. Studies, recipe revisions, hashes, lineage, quality policies, evaluations and decisions live in the platform database. MCP does not maintain another study store or run another modelling engine.
 
 ## Connect a client
 
@@ -15,18 +15,18 @@ The hosted server for the demo deployment is `https://demo.simba-mmm.com/mcp`. K
 ### claude.ai (custom connector, OAuth)
 
 1. In claude.ai, open **Settings → Connectors** and choose **Add custom connector**.
-2. Name it (for example "Simba") and enter the server URL `https://demo.simba-mmm.com/mcp`. Leave the OAuth client fields empty: the connector registers itself.
-3. Click **Add**, then **Connect**. A Simba page opens. Sign in if you are not signed in (with your second factor, if you have one).
+2. Name it (for example "AI Agent MCP") and enter the server URL `https://demo.simba-mmm.com/mcp`. Leave the OAuth client fields empty: the connector registers itself.
+3. Click **Add**, then **Connect**. The platform opens. Sign in if you are not signed in (with your second factor, if you have one).
 4. On the consent screen, the client name shown is the one the client registered. On a first connection only the read scopes (`read:models`, `read:results`) start ticked; a client you approved before starts with the scopes it already has. Tick the others the connection needs, then click **Approve**.
-5. Back in claude.ai the connector shows as connected. In a new chat, enable it and try "List my Simba projects".
+5. Back in claude.ai the connector shows as connected. In a new chat, enable it and try "List my projects".
 
-To disconnect, revoke it under Profile → Connected apps in Simba, or remove the connector in claude.ai. Either way the client has to connect again.
+To disconnect, revoke it under Profile → Connected apps in the platform, or remove the connector in claude.ai. Either way the client has to connect again.
 
 ### ChatGPT (connector, OAuth)
 
 1. In ChatGPT, open **Settings → Connectors** and create a connector.
 2. Name it, enter the MCP server URL `https://demo.simba-mmm.com/mcp`, and choose **OAuth** as the authentication. No client ID or secret is needed.
-3. Save, then **Connect**. Sign in to Simba if asked, tick the scopes the connection needs on the consent screen (on a first connection only the read scopes start ticked), and click **Approve**.
+3. Save, then **Connect**. Sign in to the platform if asked, tick the scopes the connection needs on the consent screen (on a first connection only the read scopes start ticked), and click **Approve**.
 4. Start a new conversation with the connector enabled.
 
 After a server upgrade, start a new conversation so changed tool metadata is reloaded; if the tools still look stale, disconnect the connector and connect it again.
@@ -141,7 +141,7 @@ Releases so far have kept existing tool names, required inputs and default paylo
 
 ## Try a read-only check
 
-> Inspect my connected Simba backend capabilities and list my studies for the project I select. Summarize available workflow operations and any unknown capabilities. Do not upload data, create a model or launch a run.
+> Inspect my connected backend capabilities and list my studies for the project I select. Summarize available workflow operations and any unknown capabilities. Do not upload data, create a model or launch a run.
 
 For setup problems, include the server version and tool names in a [public MCP issue](https://github.com/1749-io/simba-mcp/issues), without credentials or private data, or contact [info@1749.io](mailto:info@1749.io).
 

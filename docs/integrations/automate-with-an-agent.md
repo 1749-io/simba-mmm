@@ -1,6 +1,6 @@
 # Recurring automation: a weekly refresh and report from an external agent
 
-An external scheduler can refresh a pipeline, freeze its output in a Studies recipe, launch an authorised fit and read its results. The scheduler supplies the cadence, credentials, durable job state and model-authoring rules. Simba does not automatically approve the resulting model or select it as Champion.
+An external scheduler can refresh a pipeline, freeze its output in a Studies recipe, launch an authorised fit and read its results. The scheduler supplies the cadence, credentials, durable job state and model-authoring rules. The platform does not automatically approve the resulting model or select it as Champion.
 
 This guide describes the current pipeline-version workflow. New pipeline runs store their output as a `PipelineVersion`; they do not create an uploaded-file dataset. Do not discover a fresh version by searching `list_uploads` for a generated filename.
 

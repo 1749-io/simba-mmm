@@ -1,6 +1,6 @@
 # VAR Models — Building and Interpreting Vector Autoregression
 
-This guide walks you through creating, fitting, and interpreting [Bayesian VAR](../core-concepts/var-modeling.md) models in Simba. VAR models capture how multiple time series variables influence each other over time, enabling you to trace how marketing spend flows through brand metrics (awareness, consideration, equity) to ultimately drive revenue.
+This guide walks you through creating, fitting, and interpreting [Bayesian VAR](../core-concepts/var-modeling.md) models in the platform. VAR models capture how multiple time series variables influence each other over time, enabling you to trace how marketing spend flows through brand metrics (awareness, consideration, equity) to ultimately drive revenue.
 
 For the detailed analysis of IRF, FEVD, and long-run effects results, see the [Long-Term Effects](./long-term-effects.md) guide.
 
