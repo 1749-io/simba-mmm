@@ -132,7 +132,7 @@ For VAR models, a variable selector dropdown lets you inspect residuals for each
 
 The Media Results tab is the primary performance dashboard for channel-level analysis. It contains several sections:
 
-**Executive Summary Cards**: KPI cards showing Total Revenue, Media Spend, Overall ROI (revenue / spend), and Profit ROI (when gross margin is configured). When a linked [VAR model](../core-concepts/var-modeling.md) provides long-run elasticities, a "Long Run Effects" toggle transforms metrics to include brand-building multipliers. These metrics feed directly into [budget optimization](../core-concepts/budget-optimization.md), **Experiment Priorities**, and **Test Design** workflows.
+**Executive Summary Cards**: KPI cards showing Total Revenue, Media Spend, Overall ROI (revenue / spend), and Profit ROI (when a model-level operating margin is configured). When a linked [VAR model](../core-concepts/var-modeling.md) provides long-run elasticities, a "Long Run Effects" toggle transforms metrics to include brand-building multipliers. These metrics feed directly into [budget optimization](../core-concepts/budget-optimization.md), **Experiment Priorities**, and **Test Design** workflows.
 
 Additional tabs and modeling features exposed in Active Model include:
 - **Campaigns tab**: Maps campaign-level platform facts onto MMM channel response curves and surfaces per-campaign marginal ROI recommendations (with calibration overrides when incrementality tests are attached).

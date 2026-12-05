@@ -60,7 +60,7 @@ The optimizer maximizes: **E[response] --- gamma x STD[response]** across all po
 
 **Objective & Marginal Engine:**
 
-In Step 1 you can optimize for **Maximize Revenue** or **Maximize Profit** (using channel/business gross margin and a `$1` marginal return hurdle so spend stops where marginal profit turns negative). You can also switch between the full posterior **SLSQP** solver and the **Marginal Engine** for fast marginal-return allocation.
+In Step 1 you can optimize for **Maximize Revenue** or **Maximize Profit** (using a model-level operating margin and a `$1` marginal return hurdle so spend stops where marginal profit turns negative). You can also switch between the full posterior **SLSQP** solver and the **Marginal Engine** for fast marginal-return allocation.
 
 **Channel Group Bounds & Saved Runs:**
 

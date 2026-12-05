@@ -27,7 +27,7 @@ A guided 6-step wizard designed for marketers who think in months. You set a tot
 
 A full AG Grid spreadsheet editor where you control every value for every period (week or day). Media channels appear in white cells, control variables in yellow italic cells, and proxy channels in blue cells.
 
-**Best for:** Detailed campaign planning, importing plans from CSV templates, users who need cell-level precision.
+**Best for:** Detailed campaign planning, importing plans from CSV or Excel templates, users who need cell-level precision.
 
 > Not sure which to choose? Start with **Monthly Planner** --- you can always switch to the Advanced Planner later, and the wizard output feeds directly into the advanced grid.
 
@@ -141,7 +141,7 @@ The Advanced Planner presents a full AG Grid spreadsheet with one row per period
 | # | Element | Description |
 |---|---------|-------------|
 | 1 | **Model info bar** | Shows last data date, variable count, periodicity, and total planning periods |
-| 2 | **Action buttons** | Download Template (export as CSV), Upload Template (import from CSV only; Excel `.xlsx` files are not accepted), and Predict Results (submit for Bayesian prediction) |
+| 2 | **Action buttons** | Download Template (export as CSV), Upload Grid (import from CSV, Excel `.xlsx`/`.xls`, or JSON; modeling-dataset uploads and the Data Validator remain CSV-only), and Predict Results (submit for Bayesian prediction) |
 | 3 | **Color-coded legend** | Media channels (white, editable), control variables (yellow italic, editable), proxy channels (blue, editable) |
 
 The grid is pre-filled using one of these sources (in priority order):
