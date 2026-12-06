@@ -47,12 +47,20 @@ BANNED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
         "Use '1749-io/*' organization repository links rather than personal 'nialloulton/*' slugs.",
     ),
     (
+        re.compile(r"\bgetsimba-ai/[A-Za-z0-9_.-]+", re.IGNORECASE),
+        "Use '1749-io/*' organization repository links rather than 'getsimba-ai/*' slugs.",
+    ),
+    (
         re.compile(r"Settings\s*>\s*Billing"),
         "Plan and usage live under Profile > Subscription (not Settings > Billing).",
     ),
     (
         re.compile(r"\bno approval step\b", re.IGNORECASE),
         "New accounts require team approval; do not claim there is no approval step.",
+    ),
+    (
+        re.compile(r"\bdoes(?:n't| not) design (?:or run )?tests\b", re.IGNORECASE),
+        "Simba can design a time holdout or geo split from a saved model; it does not run or analyze tests.",
     ),
 ]
 
