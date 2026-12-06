@@ -170,8 +170,8 @@ How different teams and industries use Simba.
 
 ```
  CSV Upload ──→ Data Validator ──→ Model Configuration ──→ Bayesian Fitting
-                 (10 checks)       (priors, adstock,        (PyMC)
-                                    saturation, trend)
+                 (8 modules,        (priors, adstock,        (PyMC)
+                  34 checks)         saturation, trend)
                                                                   │
                 ┌─────────────────────────────────────────────────┘
                 ▼
