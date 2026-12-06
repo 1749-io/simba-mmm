@@ -43,12 +43,8 @@ BANNED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
         "Plan name is Enterprise / Managed Services, not 'Managed tier'.",
     ),
     (
-        re.compile(r"nialloulton/simba-mmm", re.IGNORECASE),
-        "Use '1749-io/simba-mmm' (not 'nialloulton/simba-mmm').",
-    ),
-    (
-        re.compile(r"nialloulton/jellyfish", re.IGNORECASE),
-        "Do not reference the private legacy repository slug in public docs.",
+        re.compile(r"\bnialloulton/[A-Za-z0-9_.-]+", re.IGNORECASE),
+        "Use '1749-io/*' organization repository links rather than personal 'nialloulton/*' slugs.",
     ),
     (
         re.compile(r"Settings\s*>\s*Billing"),
