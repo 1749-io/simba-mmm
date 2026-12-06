@@ -27,7 +27,7 @@ BANNED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
         "Use 'Data Validator' (not 'AI Data Auditor').",
     ),
     (
-        re.compile(r"\b10 (?:specialized|automated) checks\b", re.IGNORECASE),
+        re.compile(r"\b10 (?:specialized |automated )?checks\b", re.IGNORECASE),
         "Data Validator has 8 modules and 34 checks (not 10).",
     ),
     (
@@ -61,6 +61,18 @@ BANNED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     (
         re.compile(r"\bdoes(?:n't| not) design (?:or run )?tests\b", re.IGNORECASE),
         "Simba can design a time holdout or geo split from a saved model; it does not run or analyze tests.",
+    ),
+    (
+        re.compile(r"\b50\s*MB\b", re.IGNORECASE),
+        "Modeling-dataset CSV upload limit is 10 MB (not 50 MB).",
+    ),
+    (
+        re.compile(r"\bdeleted after 90 days\b", re.IGNORECASE),
+        "Account data is not auto-deleted after 90 days when a trial expires.",
+    ),
+    (
+        re.compile(r"~?3,000\s+samples\b", re.IGNORECASE),
+        "Default MCMC posterior draws are 1,000 draws x 2 chains (2,000 samples, not ~3,000).",
     ),
 ]
 
@@ -150,7 +162,7 @@ def check_banned_claims(md_files: list[Path]) -> list[str]:
         if rel.startswith("notebooks/"):
             continue
         text = path.read_text(encoding="utf-8")
-        for lineno, line in strip_fenced_code(text.splitlines()):
+        for lineno, line in enumerate(text.splitlines(), start=1):
             for pattern, reason in BANNED_PATTERNS:
                 if pattern.search(line):
                     errors.append(f"CLAIM: {rel}:{lineno} matches {pattern.pattern!r} ({reason})")
