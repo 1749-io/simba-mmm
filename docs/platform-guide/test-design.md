@@ -39,7 +39,7 @@ The pause runs 2 November to 27 December, is measured through 17 January 2027 (3
 
 ## Supported models
 
-The designer works from what a saved model's artefact already holds, so it supports the models whose forward effect can be replayed exactly without rebuilding the model graph:
+The designer works from what a saved model's artifact already holds, so it supports the models whose forward effect can be replayed exactly without rebuilding the model graph:
 
 - a media mix model with saved posterior draws (a VAR model has no channel response to replay);
 - the identity link, which is the default Model Form; a model with no link stamped is treated as identity;
@@ -116,7 +116,7 @@ A named cumulative effect is fixed while the cumulative detectable effect grows 
 
 ## Geo split
 
-A geo split changes the channel's spend in some markets and compares them with the markets left alone. It needs a **market panel**: an uploaded file or a [pipeline version](../integrations/model-from-a-pipeline-version.md) you are authorised to read, with one row per market and period and columns you map for the date, the market, the outcome and, for iROAS, the channel's spend per market. The panel must be at the model's cadence and cover the three windows below without gaps for every eligible market. Its content hash is checked, so a panel that has changed since you chose it is refused.
+A geo split changes the channel's spend in some markets and compares them with the markets left alone. It needs a **market panel**: an uploaded file or a [pipeline version](../integrations/model-from-a-pipeline-version.md) you are authorized to read, with one row per market and period and columns you map for the date, the market, the outcome and, for iROAS, the channel's spend per market. The panel must be at the model's cadence and cover the three windows below without gaps for every eligible market. Its content hash is checked, so a panel that has changed since you chose it is refused.
 
 **Three windows.** The pre-period before the start date is split into three disjoint windows, counted back from the start date, with defaults of 26, 26 and 26 periods at any cadence. The validation window needs at least 26 periods: with fewer, the estimate of the forecast error is itself too noisy and the test would reject more often than its stated level, so the design is refused instead:
 
@@ -208,7 +208,7 @@ A failed calculation is not a result state and carries no numbers; it has an err
 
 | Code | What the app says |
 |---|---|
-| `artifact_unreadable` | The saved model's artefact could not be read. |
+| `artifact_unreadable` | The saved model's artifact could not be read. |
 | `timeout` | The calculation ran out of time before it finished. |
 | `worker_lost` | The worker running the calculation was lost. |
 | `owner_blocked` | The model's owner cannot run calculations at the moment. |
@@ -225,7 +225,7 @@ The record is built by Simba from the stored result, not sent by the client. It 
 - a name such as "TV pause, 8 weeks from 2 Nov 2026 (planned)", the status `planned`, the channel and model channel, the KPI;
 - the start and end dates and the measured-through date at the end of the carryover tail;
 - the signed incremental spend and its currency;
-- a source of "Designed from model …" carrying the calculation id, the model hash and artefact hash, the method and estimator version, and the whole design result under its own key, so no reader can mistake the model-implied effect for a measured lift;
+- a source of "Designed from model …" carrying the calculation id, the model hash and artifact hash, the method and estimator version, and the whole design result under its own key, so no reader can mistake the model-implied effect for a measured lift;
 - for a time holdout, the counterfactual (the model's forecast), the analysis method and the carryover periods; for a geo split, the method and partial coverage.
 
 **A planned record has no measured lift and cannot calibrate a model.** Its **Use with a model** card says "This test has no result yet, so it gives a model nothing. Record the result when the measurement window has closed." The record shows the design's detectable effect, model-implied effect and chance under a **Time-holdout design** section, with ids and hashes under **From the source, as reported**.
@@ -238,7 +238,7 @@ The lifecycle runs through the existing status changes, each saving a new versio
 4. **Completed.** The completed view puts the measured lift beside the design's model-implied effect, both intervals labeled: in the example minus £275,000 measured (94% HDI minus £410,000 to minus £140,000) against minus £310,000 implied at design time.
 5. **Use with a model.** A completed geo test calibrates a model exactly as any recorded geo test does (see [How the calibration row is derived](./incrementality-tests.md#how-the-calibration-row-is-derived)). A completed time holdout is kept and reported but does not calibrate: it compares the outcome with the model's own forecast, so its result is not an independent lift observation, and the derivation refuses it with `type_not_calibratable`.
 
-Saving is refused when the result is not available, when the model has been refitted since the calculation (its artefact no longer matches) and when you do not own the target project. A design saved from a model keeps its provenance through every later status change.
+Saving is refused when the result is not available, when the model has been refitted since the calculation (its artifact no longer matches) and when you do not own the target project. A design saved from a model keeps its provenance through every later status change.
 
 ## Over the API and MCP
 
@@ -283,7 +283,7 @@ Over [Simba MCP](../integrations/simba-mcp.md) the same three actions are three 
 | `get_incrementality_test_design` | Returns the calculation. `model_implied_effect.available` may be false |
 | `save_incrementality_test_design` | Writes the planned record. It has no measured lift and cannot calibrate a model |
 
-The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/getsimba-ai/simba-mcp/blob/main/docs/tools.md) for the exact parameters. `create_incrementality_test` and `import_incrementality_tests` cannot create a designed record; the `type` filters on `list_incrementality_tests` and `get_incrementality_test` include `time_holdout` so planned designs list and read like any other test.
+The MCP tool reference is generated from the running server: see [`docs/tools.md` in the simba-mcp repository](https://github.com/1749-io/simba-mcp/blob/main/docs/tools.md) for the exact parameters. `create_incrementality_test` and `import_incrementality_tests` cannot create a designed record; the `type` filters on `list_incrementality_tests` and `get_incrementality_test` include `time_holdout` so planned designs list and read like any other test.
 
 ## Validation
 
