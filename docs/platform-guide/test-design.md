@@ -67,7 +67,7 @@ Nothing about the other channels, the controls or the baseline changes between t
 
 ### The pre-specified analysis
 
-The design states in advance how the test will be analysed, and the detectable effect and power are properties of that analysis, not of some better one that might be chosen later. For a time holdout the counterfactual is the model's forecast of the KPI with the baseline schedule for the channel. The analysis is: observed KPI minus the posterior-mean counterfactual forecast, summed over the measurement window, tested against zero using the standard error fixed at design time, not one estimated from the test data. The result names it as `forecast_contrast_v1`.
+The design states in advance how the test will be analyzed, and the detectable effect and power are properties of that analysis, not of some better one that might be chosen later. For a time holdout the counterfactual is the model's forecast of the KPI with the baseline schedule for the channel. The analysis is: observed KPI minus the posterior-mean counterfactual forecast, summed over the measurement window, tested against zero using the standard error fixed at design time, not one estimated from the test data. The result names it as `forecast_contrast_v1`.
 
 ### The noise basis
 
@@ -234,8 +234,8 @@ The lifecycle runs through the existing status changes, each saving a new versio
 
 1. **Planned.** Saved from the dialog. "No result yet. Designed to detect £286,000 at 80% power from minus £240,000 incremental spend."
 2. **Running.** **Mark as running** when the test starts.
-3. **Record result.** When the measurement window has closed, analyse the test outside Simba or compare actuals with the model's forecast, and enter the measured cumulative lift in KPI units for the whole test plus carryover, with its interval or standard deviation and the measured-through date. Null and negative results are kept like any other.
-4. **Completed.** The completed view puts the measured lift beside the design's model-implied effect, both intervals labelled: in the example minus £275,000 measured (94% HDI minus £410,000 to minus £140,000) against minus £310,000 implied at design time.
+3. **Record result.** When the measurement window has closed, analyze the test outside Simba or compare actuals with the model's forecast, and enter the measured cumulative lift in KPI units for the whole test plus carryover, with its interval or standard deviation and the measured-through date. Null and negative results are kept like any other.
+4. **Completed.** The completed view puts the measured lift beside the design's model-implied effect, both intervals labeled: in the example minus £275,000 measured (94% HDI minus £410,000 to minus £140,000) against minus £310,000 implied at design time.
 5. **Use with a model.** A completed geo test calibrates a model exactly as any recorded geo test does (see [How the calibration row is derived](./incrementality-tests.md#how-the-calibration-row-is-derived)). A completed time holdout is kept and reported but does not calibrate: it compares the outcome with the model's own forecast, so its result is not an independent lift observation, and the derivation refuses it with `type_not_calibratable`.
 
 Saving is refused when the result is not available, when the model has been refitted since the calculation (its artefact no longer matches) and when you do not own the target project. A design saved from a model keeps its provenance through every later status change.
@@ -326,7 +326,7 @@ Stated with every result:
 - Under level B the noise basis is the model's own predictive distribution, its forecast-level term is a lower bound, and the power statement is posterior-averaged. It cannot detect misspecification.
 - A time holdout depends on the model's forecast: a change in the business after the training data or a biased forecast inflates false detections (see [Validation](#validation) for the measured sizes).
 
-And by scope: the designer proposes a design and does not run the experiment or analyse its result (record the result as described above, or in your own tool); it does not build synthetic controls; it offers no decision analysis beyond posterior-averaged assurance; and the log link, time-varying coefficients and VAR models are outside the supported family.
+And by scope: the designer proposes a design and does not run the experiment or analyze its result (record the result as described above, or in your own tool); it does not build synthetic controls; it offers no decision analysis beyond posterior-averaged assurance; and the log link, time-varying coefficients and VAR models are outside the supported family.
 
 ## References
 
