@@ -36,7 +36,7 @@ BANNED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     ),
     (
         re.compile(r"R-hat\s*>\s*1\.1\b"),
-        "Shipped R-hat threshold is 1.05 (not 1.1).",
+        "R-hat > 1.1 is not a shipped threshold; the legacy convergence screen is > 1.2 (values below 1.05 are ideal).",
     ),
     (
         re.compile(r"\bManaged tier\b", re.IGNORECASE),
@@ -51,8 +51,8 @@ BANNED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
         "Do not reference the private legacy repository slug in public docs.",
     ),
     (
-        re.compile(r"(?<!Account\s)\bSettings\s*>\s*Billing"),
-        "Billing lives under Account Settings > Billing (not Settings > Billing).",
+        re.compile(r"Settings\s*>\s*Billing"),
+        "Plan and usage live under Profile > Subscription (not Settings > Billing).",
     ),
     (
         re.compile(r"\bno approval step\b", re.IGNORECASE),
