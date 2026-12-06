@@ -112,6 +112,22 @@ The Messages API's MCP connector authenticates with a token passed in the reques
 
 Hosted clients cannot read a file from your computer through `csv_path`. Use the CSV content upload, or upload through the platform and select the existing dataset. Start with `get_data_schema` for the current CSV contract and limits.
 
+## Choose a tool profile
+
+Tool profiles filter which tools your assistant sees so it focuses on the workflows you use. Profiles only narrow the tool catalog; they never grant API key or OAuth scopes, unlock extra permissions, or bypass account limits.
+
+| Profile | Intended work |
+| --- | --- |
+| **Full** (default) | All available tools across modeling, Studies, review, and planning |
+| **Data scientist** | Same full tool set as **Full** |
+| **Marketer** | Reporting, saved model evidence, comparisons, budget/scenario planning, and run curation |
+| **Reviewer** | Scientific evidence, provenance, assessments, declarations, and evidence-bound recommendations (not read-only) |
+
+- **Hosted connections:** Open **Profile → Connected apps** in Simba, choose your **Preferred tool profile**, and select **Save preference**. Start a new conversation (or reconnect the connector) so your client reloads the updated tool list.
+- **Local stdio connections (such as Claude Desktop):** Pass `--profile marketer` (or set `SIMBA_TOOL_PROFILE=marketer`) in your MCP server configuration and restart the client.
+
+For exact per-profile tool counts and membership, see the [tool profiles guide in `1749-io/simba-mcp`](https://github.com/1749-io/simba-mcp/blob/main/docs/tool-profiles.md).
+
 ## Try a read-only check
 
 > List the models I can access. If you see **Sample model (synthetic data)**, show me its name. Use read-only tools.
